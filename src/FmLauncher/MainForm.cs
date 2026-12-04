@@ -43,10 +43,17 @@ internal sealed partial class MainForm : Form
     private readonly ToggleSwitch positionHighlights = new() { Name = "PositionHighlightsEnabled", Dock = DockStyle.Top };
     private readonly ToggleSwitch hiddenAttributes = new() { Name = "HiddenAttributesEnabled", Dock = DockStyle.Top };
     private readonly ToggleSwitch teamTalkReactions = new() { Name = "TeamTalkReactionsEnabled" };
+    private readonly ToggleSwitch newgenPositionalShaping = new() { Name = "NewgenPositionalShapingEnabled" };
     private readonly SkinGuidePage skinGuide;
     private readonly CommunityLinksPage communityLinks;
     private readonly LeagueReputationPage leagueReputation;
     private int legacyPaChance;
+    // Preserve the saved module request while the integrated backend and its
+    // visible card are being completed. Never drop an INI-only option on save.
+    private bool modernUefaRequested;
+    private readonly ToggleSwitch modernUefa = new() { Name = "ModernUefaEnabled" };
+    private readonly UefaLauncherPackage? uefaPackage;
+    private bool closeWhenGameEnds;
     private readonly Label paStatistics = new() { Name = "PaStatistics", AutoSize = true, Dock = DockStyle.Top };
     private readonly Label paLogStatus = new() { Name = "PaLogStatus", AutoSize = true, Dock = DockStyle.Top };
     private PaLogForm? paLogWindow;
@@ -82,6 +89,8 @@ internal sealed partial class MainForm : Form
     private readonly Button retryConfiguration = new() { Name = "RetryConfiguration", AutoSize = true, Visible = false };
     private bool configurationLoaded;
     private string? lastSavedConfiguration;
+    private readonly MatchViewerSession matchViewer = new();
+    private readonly Button matchViewerButton = new() { Name = "MatchViewerOpen", FlatStyle = FlatStyle.Flat };
     private readonly Button launch = new()
     {
         Name = "Play", Size = new Size(180, 44), FlatStyle = FlatStyle.Flat,
@@ -101,7 +110,12 @@ internal sealed partial class MainForm : Form
     private object[] statusArguments = [];
 
     public MainForm(string directory, Localizer localizer, Func<DisplayMode, IReadOnlyList<Resolution>> detectDisplay)
+        : this(directory, localizer, detectDisplay, null) { }
+
+    internal MainForm(string directory, Localizer localizer, Func<DisplayMode, IReadOnlyList<Resolution>> detectDisplay,
+        UefaLauncherPackage? uefaPackage)
     {
+        this.uefaPackage = uefaPackage;
         this.localizer = localizer;
         this.detectDisplay = detectDisplay;
         store = new ConfigurationStore(Path.Combine(directory, "FmLauncher.config.json"));
@@ -372,6 +386,10 @@ internal sealed partial class MainForm : Form
         wrappingLabels.Add(paStatistics);
         wrappingLabels.Add(paLogStatus);
         body.Controls.Add(Feature("PaFeature", paEnabled, paPanel));
+        var intakePanel = Stack();
+        captions.Add(newgenPositionalShaping, "NewgenPositionalShapingTitle");
+        intakePanel.Controls.Add(Notice("NewgenPositionalShapingNotice"));
+        body.Controls.Add(Feature("NewgenPositionalShapingFeature", newgenPositionalShaping, intakePanel));
         var agingPanel = Stack();
         agingPanel.Controls.Add(Notice("AgingDelayNotice"));
         body.Controls.Add(Feature("AgingFeature", agingDelay, agingPanel));
@@ -402,6 +420,16 @@ internal sealed partial class MainForm : Form
         openPlayerSkins.Name="PlayerPanelsOpenSkins";
         panelInformationSection.Controls.Add(openPlayerSkins);
         body.Controls.Add(Feature("TeamTalkFeature",teamTalkReactions,talks));
+        if (uefaPackage is not null)
+        {
+            captions.Add(modernUefa, "ModernUefaTitle");
+            var modernDetails = Stack();
+            modernDetails.Controls.Add(Notice("ModernUefaNotice"));
+            modernDetails.Controls.Add(Notice("ModernUefaDatabaseNotice"));
+            modernDetails.Controls.Add(Notice("ModernUefaSessionNotice"));
+            body.Controls.Add(Feature("ModernUefaFeature", modernUefa, modernDetails));
+        }
+        modernUefa.CheckedChanged += (_, _) => modernUefaRequested = modernUefa.Checked;
         body.Controls.Add(leagueReputation);
         BuildFeatureWorkspace(body);
         captions.Add(advancedMode, "AdvancedMode");
@@ -415,6 +443,22 @@ internal sealed partial class MainForm : Form
         preferencesBody.Controls.Add(advancedNotice);
         preferencesBody.Controls.Add(Notice("IniSettingsNotice"));
         preferencesBody.Controls.Add(Notice("AutomaticSaveHint"));
+        preferencesBody.Controls.Add(Notice("MatchViewerRequirementsNotice"));
+        var checkViewer = new Button { Name = "MatchViewerRequirementsCheck", AutoSize = true };
+        captions.Add(checkViewer, "MatchViewerRequirementsCheck");
+        checkViewer.Click += async (_, _) =>
+        {
+            checkViewer.Enabled = false;
+            try
+            {
+                var version = await MatchViewerSession.CheckRequirementsAsync();
+                if (!IsDisposed) MessageBox.Show(this, localizer.Text("MatchViewerRequirementsReady", version),
+                    localizer.Text("MatchViewerRequirementsCheck"), MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (LauncherException error) { if (!IsDisposed) ShowError(error); }
+            finally { if (!IsDisposed) checkViewer.Enabled = true; }
+        };
+        preferencesBody.Controls.Add(checkViewer);
         captions.Add(retryConfiguration,"RetryConfiguration");
         retryConfiguration.Click+=(_,_)=>Execute(LoadConfiguration);
         preferencesBody.Controls.Add(retryConfiguration);
@@ -423,6 +467,21 @@ internal sealed partial class MainForm : Form
         ApplyAdvancedMode();
         captions.Add(launch, "Play");
         launch.Click += (_, _) => Execute(LaunchGame);
+        captions.Add(matchViewerButton, "MatchViewerOpen");
+        matchViewerButton.Click += async (_, _) =>
+        {
+            matchViewerButton.Enabled = false;
+            try
+            {
+                var skins = SkinGuidePage.InitialSkinDirectory(gamePath.Text.Trim(), userDataPath.Text.Trim());
+                var graphics = Path.Combine(Path.GetDirectoryName(skins)!, "graphics");
+                var logos = Path.Combine(graphics, "pictures", "logos");
+                if (!Directory.Exists(logos)) logos = Path.Combine(graphics, "logos");
+                await matchViewer.OpenAsync(launcher.GameProcessId, logos, launcher.ViewerDisplayMode);
+            }
+            catch (LauncherException error) { if (!IsDisposed) ShowError(error); }
+            finally { if (!IsDisposed) matchViewerButton.Enabled = launcher.GameProcessId > 0; }
+        };
         var footer = new TableLayoutPanel
         {
             Name="LauncherActions",Dock=DockStyle.Bottom,AutoSize=true,ColumnCount=2,
@@ -437,6 +496,12 @@ internal sealed partial class MainForm : Form
         };
         var playArea=new Panel{Name="PlayArea",Dock=DockStyle.Fill,Padding=new Padding(4,8,12,4),MinimumSize=new Size(0,58),Margin=Padding.Empty};
         launch.Dock=DockStyle.Top;launch.Height=42;launch.Margin=Padding.Empty;
+        matchViewerButton.Dock = DockStyle.Top;
+        matchViewerButton.Height = 34;
+        matchViewerButton.Visible = false;
+        matchViewerButton.VisibleChanged += (_, _) =>
+            playArea.MinimumSize = new Size(0, matchViewerButton.Visible ? 92 : 58);
+        playArea.Controls.Add(matchViewerButton);
         playArea.Controls.Add(launch);footer.Controls.Add(playArea,0,0);
         var footerContents=Stack();footerContents.Name="FooterContents";footerContents.Margin=Padding.Empty;
         footerContents.SizeChanged+=(_,_)=>profileBanner.MaximumSize=new Size(Math.Max(160,footerContents.ClientSize.Width-8),0);
@@ -504,8 +569,10 @@ internal sealed partial class MainForm : Form
         {
             if (launcher.CheckExited())
             {
+                matchViewer.Dispose();
                 SetStatus("Exited");
                 UpdateActions();
+                if (closeWhenGameEnds) { Close(); return; }
             }
             else if (launcher.IsRunning && statusKey is "Running" or "PreparingDisplay")
                 SetStatus(launcher.IsDisplayReady ? "Running" : "PreparingDisplay");
@@ -517,7 +584,18 @@ internal sealed partial class MainForm : Form
         {
             try{SaveConfigurationOnClose();}
             catch(LauncherException error){args.Cancel=true;ShowError(error);return;}
+            if (launcher.MustKeepControllerAlive)
+            {
+                // Keep the existing UI-thread feature polling and the UEFA
+                // worker alive after closing the visible window. Exit once
+                // the user closes FM and its controller has finished.
+                closeWhenGameEnds = true;
+                args.Cancel = true;
+                Hide();
+                return;
+            }
             timer.Stop();
+            matchViewer.Dispose();
             launcher.Dispose();
         };
         body.ResumeLayout(true);
@@ -866,6 +944,9 @@ internal sealed partial class MainForm : Form
         positionHighlights.Checked = config.PositionHighlightsEnabled;
         hiddenAttributes.Checked = config.HiddenAttributesEnabled;
         teamTalkReactions.Checked = config.TeamTalkReactionsEnabled;
+        newgenPositionalShaping.Checked = config.NewgenPositionalShapingEnabled;
+        modernUefaRequested = config.ModernUefaEnabled;
+        modernUefa.Checked = config.ModernUefaEnabled;
         leagueReputation.ObservationEnabled = config.LeagueReputationEnabled;
         leagueReputation.DiagnosticsEnabled = config.LeagueDiagnosticsEnabled;
         leagueReputation.ChangesEnabled = config.LeagueChangesEnabled;
@@ -957,6 +1038,8 @@ internal sealed partial class MainForm : Form
             PositionHighlightsEnabled = positionHighlights.Checked,
             HiddenAttributesEnabled = hiddenAttributes.Checked,
             TeamTalkReactionsEnabled = teamTalkReactions.Checked,
+            NewgenPositionalShapingEnabled = newgenPositionalShaping.Checked,
+            ModernUefaEnabled = modernUefaRequested,
             LeagueReputationEnabled = leagueReputation.ObservationEnabled,
             LeagueDiagnosticsEnabled = leagueReputation.DiagnosticsEnabled,
             LeagueChangesEnabled = leagueReputation.ChangesEnabled,
@@ -967,7 +1050,7 @@ internal sealed partial class MainForm : Form
     }
 
     private static string ConfigurationFingerprint(LauncherConfiguration config) =>
-        System.Text.Json.JsonSerializer.Serialize(config,ConfigurationStore.JsonOptions)+"\n"+config.TeamTalkReactionsEnabled;
+        ConfigurationStore.Fingerprint(config);
 
     private void PersistConfiguration(LauncherConfiguration config)
     {
@@ -986,7 +1069,11 @@ internal sealed partial class MainForm : Form
     private void LaunchGame() => LaunchGame(
         config =>
         {
-            try { launcher.Launch(config, localizer); }
+            try
+            {
+                if (uefaPackage is not null) uefaPackage.Launch(launcher, config, localizer);
+                else launcher.Launch(config, localizer);
+            }
             finally { launchLog.RefreshJournal(); }
         });
 
@@ -1038,6 +1125,7 @@ internal sealed partial class MainForm : Form
     {
         retryConfiguration.Visible=configurationBlocked;
         launch.Enabled = !configurationBlocked && !launcher.IsRunning;
+        matchViewerButton.Visible = launcher.GameProcessId > 0;
     }
     private void ShowError(LauncherException error) =>
         MessageBox.Show(this, localizer.Error(error), localizer.Text("ErrorTitle"), MessageBoxButtons.OK, MessageBoxIcon.Error);

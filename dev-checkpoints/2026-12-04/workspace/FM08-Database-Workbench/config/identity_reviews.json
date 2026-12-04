@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "blocked": [
+    {"lineage":"FM08dev_TEST_X","uid":7740741,"reason":"Unresolved CLASSIC/EXT FirstName difference","evidence":"runs/PLAYER_INDEX_PAIR_REVIEW_20261130.json"}
+  ]
+}

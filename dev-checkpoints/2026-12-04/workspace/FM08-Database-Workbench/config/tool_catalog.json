@@ -1,0 +1,1156 @@
+{
+  "schema": 1,
+  "tools": [
+    {
+      "id": "quick-operations",
+      "path": "FM08-Database-Tools/operations/quick/quick_db.py",
+      "dependencies": [
+        "FM08-Database-Tools/operations/quick/QuickNative.cs",
+        "FM08-Database-Tools/FM08_Database_Editor.cs"
+      ],
+      "kind": "legacy-writer",
+      "evidence": "FM08-Database-Tools/operations/quick/VALIDATION.json",
+      "status": "PRIOR_NATIVE_TESTS_NEW_ADAPTER_PENDING",
+      "limits": "Siedem operacji po UID; transfer usuwa stare relacje loan/future; domyslne umowy wymagaja polityki. Nie uruchamiac przed audytem calego build_runtime i binarnych helperow."
+    },
+    {
+      "id": "editor",
+      "path": "FM08-Database-Tools/FM08_Database_Editor.cs",
+      "dependencies": [],
+      "kind": "legacy-editor",
+      "status": "BLOCKED_FILE_DELETION_PATH",
+      "limits": "File.Delete w sciezce zapisu XML; przygotowac nowy bezpieczny adapter bez modyfikowania starego zrodla."
+    },
+    {
+      "id": "roster-export",
+      "path": "FM08-Database-Tools/operations/ExportReadOnlyClubRosters.cs",
+      "dependencies": [
+        "FM08-Database-Tools/FM08_Database_Editor.cs"
+      ],
+      "kind": "read-only-source",
+      "status": "SOURCE_INSPECTED_BUILD_AUDIT_PENDING",
+      "limits": "Eksport referencji PERSON, nie kompletny eksport osob. Stary kod edytora jest zaleznoscia."
+    },
+    {
+      "id": "club-snapshot",
+      "path": "FM08-Database-Tools/scratch/ExportNativeClubSnapshot.cs",
+      "dependencies": [],
+      "kind": "read-only-source",
+      "status": "LEGACY_REVIEW_REQUIRED",
+      "limits": "Wymaga przypiecia dokladnych helperow i schematu wyjscia."
+    },
+    {
+      "id": "identity-guard",
+      "path": "FM08-Database-Tools/scratch/player_identity_guard.py",
+      "dependencies": [],
+      "kind": "validation",
+      "status": "REUSE_CANDIDATE",
+      "limits": "Blokuje CREATE przy kandydacie; nie scala osob i nie obejmuje automatycznie kazdego writera."
+    },
+    {
+      "id": "transfer-delta",
+      "path": "FmLauncher/data/research/TRANSFER_DELTA_UPDATES_20261119/transfer_delta.py",
+      "dependencies": [],
+      "kind": "offline-parser",
+      "evidence": "FmLauncher/data/research/TRANSFER_DELTA_UPDATES_20261119/REPORT.md",
+      "status": "PROTOTYPE_NO_FM_WRITER",
+      "limits": "Ruchy/revizje; brak globalnej gwarancji kompletnosci i brak zapisu FM."
+    },
+    {
+      "id": "tm-capabilities",
+      "path": "FM08-Database-Tools/docs/TRANSFERMARKT_CAPABILITIES.md",
+      "dependencies": [],
+      "kind": "source-evidence",
+      "status": "PRIOR_SMALL_LIVE_SAMPLE",
+      "limits": "Dokument mozliwosci i pulapek, nie importer."
+    },
+    {
+      "id": "ext-converter",
+      "path": "FmLauncher/documentation/FUTURE_CONVERTER_SCOPE_20261127.json",
+      "dependencies": [],
+      "kind": "scope-only",
+      "status": "NOT_IMPLEMENTED",
+      "limits": "Najpierw mapowanie UID i profil wymagan konkretnego modulu."
+    },
+    {
+      "id": "competition-map",
+      "path": "FmLauncher/documentation/03_COMPETITIONS_AND_SEASONS.md",
+      "dependencies": [],
+      "kind": "engine-evidence",
+      "status": "SCOPED_COUNTRY_EVIDENCE",
+      "limits": "Nie jest uniwersalnym wlacznikiem/wylacznikiem rozgrywek."
+    },
+    {
+      "id": "workbench-native-reader",
+      "path": "FM08-Database-Workbench/native_export.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/ExportPlayers.cs",
+        "FM08-Database-Workbench/native/ExportRelations.cs",
+        "FM08-Database-Workbench/workbench.py",
+        "FM08-Database-Workbench/native/TeamTail.cs"
+      ],
+      "kind": "isolated-native-reader",
+      "status": "PAIRED_NATIVE_STRUCTURED_TEAM_FAMILY_EXPORT_AND_MIXED_WRITER_PASS_PARTIAL_PERSON_SCOPE",
+      "evidence": "FM08-Database-Workbench/runs/RELATION_PAIR_VALIDATION_20261130.json",
+      "limits": "Build receipt pins all declared CORE sources and extracted future parser; metadata deletion and external launch disabled in new generated copies. Transitive system/compiler audit remains; staff/all PERSON layouts incomplete.",
+      "latest_native_tail_evidence": "FM08-Database-Workbench/runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json",
+      "latest_name_export_evidence": "FM08-Database-Workbench/runs/CONFIRMED_NAME_EXPORT_POST_SI_DELIVERY_20261201.json",
+      "name_display_scope": "No unconfirmed first/last fallback text;NameStatus and review guards unchanged;current paired indexes/export proof in name-readback-fix-20261201-a"
+    },
+    {
+      "id": "workbench-uid-queue",
+      "path": "FM08-Database-Workbench/queue_view.py",
+      "dependencies": [
+        "FM08-Database-Workbench/uid_queue.py",
+        "FM08-Database-Workbench/player_index.py",
+        "FM08-Database-Workbench/relation_index.py",
+        "FM08-Database-Workbench/identity_registry.py"
+      ],
+      "kind": "read-only-and-versioned-decisions",
+      "status": "SEARCH_AND_FIXTURE_DECISION_ROUNDTRIP_PASS",
+      "evidence": "FM08-Database-Workbench/runs/QUEUE_GUI_REGISTRY_VALIDATION_20261130.json",
+      "limits": "Sidecar panel, not completed old editor replacement. UID selection is not approval of a transfer. Historical real mappings pending.",
+      "latest_team_diagnostics_evidence": "FM08-Database-Workbench/runs/TEAM_IDENTITY_DELIVERY_20261130.json",
+      "latest_native_tail_evidence": "FM08-Database-Workbench/runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-mixed-plan",
+      "path": "FM08-Database-Workbench/batch_plan.py",
+      "dependencies": [
+        "FM08-Database-Workbench/transfer_fixture.py",
+        "FM08-Database-Workbench/release_fixture.py",
+        "FM08-Database-Workbench/loan_fixture.py",
+        "FM08-Database-Workbench/config/identity_reviews.json",
+        "FM08-Database-Workbench/config/transfer_cycle_policy.json",
+        "FM08-Database-Workbench/ability_fixture.py",
+        "FM08-Database-Workbench/transfer_team_gate.py"
+      ],
+      "kind": "paired-plan",
+      "status": "PAIRED_ELEVEN_OPERATION_TWENTY_ACTION_WITH_COMPOUND_TRANSFER_LOAN_PASS",
+      "evidence": "FM08-Database-Workbench/runs/COMPOUND_TIMELINE_DELIVERY_20261130.json",
+      "limits": "Canonical technical paired entry; explicit manager snapshots/prestate required. PERSON/displaced overlap refused before write. Global coverage, sameUIDchronology, SI/FM/production pending. One file read/write per branch transformation; independent checks separate.",
+      "latest_destination_gate_evidence": "FM08-Database-Workbench/runs/TRANSFER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "latest_evidence": "FM08-Database-Workbench/runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "latest_scope": "14operation technical executor;baseline-return/owner/new-loan atomic snapshot,paired24/full338421readback and8native refusals. General chronology and real/SI/FM admission pending.",
+      "latest_same_owner_reloan_evidence": "FM08-Database-Workbench/runs/BASELINE_RELOAN_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-mixed-fixture-writer",
+      "path": "FM08-Database-Workbench/batch_execute.py",
+      "dependencies": [
+        "FM08-Database-Workbench/batch_plan.py",
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Workbench/native/BatchWriter.cs",
+        "FM08-Database-Workbench/native/MixedBatch.cs",
+        "FM08-Database-Workbench/verify_mixed_fixture.py",
+        "FM08-Database-Workbench/verify_release_fixture.py",
+        "FM08-Database-Workbench/ability_fixture.py",
+        "FM08-Database-Workbench/transfer_team_gate.py"
+      ],
+      "kind": "technical-native-writer",
+      "status": "PAIRED_ELEVEN_OPERATION_TWENTY_ACTION_WITH_COMPOUND_TRANSFER_LOAN_PASS",
+      "evidence": "FM08-Database-Workbench/runs/COMPOUND_TIMELINE_DELIVERY_20261130.json",
+      "limits": "Canonical technical paired entry; explicit manager snapshots/prestate required. PERSON/displaced overlap refused before write. Global coverage, sameUIDchronology, SI/FM/production pending. One file read/write per branch transformation; independent checks separate.",
+      "latest_destination_gate_evidence": "FM08-Database-Workbench/runs/TRANSFER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "latest_evidence": "FM08-Database-Workbench/runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "latest_scope": "14operation technical executor;baseline-return/owner/new-loan atomic snapshot,paired24/full338421readback and8native refusals. General chronology and real/SI/FM admission pending."
+    },
+    {
+      "id": "workbench-movement-timeline",
+      "path": "FM08-Database-Workbench/movement_timeline.py",
+      "dependencies": [
+        "FM08-Database-Workbench/uid_queue.py",
+        "FM08-Database-Workbench/relation_index.py",
+        "FM08-Database-Workbench/workbench.py"
+      ],
+      "kind": "offline-planner",
+      "status": "THREE_EVENT_TO_COMPOUND_TRANSFER_LOAN_SOURCE_TRACE_AND_PAIRED_EXECUTOR_PASS",
+      "evidence": "FM08-Database-Workbench/runs/COMPOUND_TIMELINE_DELIVERY_20261130.json",
+      "limits": "Explicit optional --loan-terms perUID; preserves trace; no end/wage/contract or date-shift inference. Existing baseline loan dispositions/free-agent contracts/general samePERSON edits pending; real pilot still deferred.",
+      "latest_evidence": "FM08-Database-Workbench/runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "latest_scope": "14operation technical executor;baseline-return/owner/new-loan atomic snapshot,paired24/full338421readback and8native refusals. General chronology and real/SI/FM admission pending.",
+      "latest_same_owner_reloan_evidence": "FM08-Database-Workbench/runs/BASELINE_RELOAN_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-converter-intake",
+      "path": "FM08-Database-Workbench/database_inspect.py",
+      "dependencies": [
+        "FM08-Database-Workbench/verify_release_fixture.py",
+        "FM08-Database-Workbench/workbench.py"
+      ],
+      "kind": "read-only-intake",
+      "status": "REAL_TYPED_HEADERS_METADATA_COMPRESSION_PASS_FORMAT_CANDIDATE_ONLY",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_INTAKE_VALIDATION_20261130.json",
+      "limits": "Does not admit conversion: entity structures, full histories/language schema, older EXT declarations and versioned UEFA target profile pending. Own current sources recognized, FM07 refused; suffix is not compatibility evidence."
+    },
+    {
+      "id": "workbench-ext-target-profile",
+      "path": "FM08-Database-Workbench/ext_profile.py",
+      "dependencies": [
+        "FM08-Database-Workbench/config/uefa_targets.json",
+        "FM08-Database-Workbench/managed_profile_checks.py",
+        "FM08-Database-Workbench/managed/ProfileChecks.cs",
+        "FM08-Database-Workbench/workbench.py"
+      ],
+      "kind": "read-only-profile-producer",
+      "status": "EXACT_TARGET_AND_MANAGED_INPUT_PROFILE_ROUNDTRIP_PASS",
+      "evidence": "FM08-Database-Workbench/runs/EXT_TARGET_PROFILE_VALIDATION_20261130.json",
+      "limits": "One reviewed16-input target revision. Profile c is current; no conversion or foreign UID equivalence implied. New era/UID-bound input revisions require review. Old round-label script XML output must not be installed."
+    },
+    {
+      "id": "workbench-managed-input-checker",
+      "path": "FM08-Database-Workbench/managed_profile_checks.py",
+      "dependencies": [
+        "FM08-Database-Workbench/managed/ProfileChecks.cs"
+      ],
+      "kind": "isolated-managed-data-validator",
+      "status": "REUSED_EXISTING_TARGET_VALIDATORS_PASS_NOT_FM",
+      "evidence": "FM08-Database-Workbench/runs/EXT_TARGET_PROFILE_VALIDATION_20261130.json",
+      "limits": "Direct csc8.0.403 + Core/Desktop refs8.0.10 with3 reviewed desktop facades, hashes in build.json. No MSBuild/cleanup. Own checker invokes read-only data validators, not private Start, game process or memory."
+    },
+    {
+      "id": "workbench-typed-conversion-audit",
+      "path": "FM08-Database-Workbench/conversion_audit.py",
+      "dependencies": [
+        "FM08-Database-Tools/native_data_readers.py",
+        "FM08-Database-Tools/scratch/pol3_comp_schema_r8_20261107.py",
+        "FM08-Database-Workbench/ext_profile.py",
+        "FM08-Database-Workbench/relation_snapshot.py"
+      ],
+      "kind": "read-only-native-audit",
+      "status": "ACTUAL_PAIR_READ_ONLY_AND_COLLISION_TESTS_PASS_NO_CONVERSION",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_TYPED_UID_VALIDATION_20261130.json",
+      "limits": "No native/source writes or FM. Requires full pinned profile/audit rebuild. Native NATION/domestic coverage, explicit foreign era/identity policy, transforms/SI/package/runtime gates pending."
+    },
+    {
+      "id": "workbench-conversion-uid-plan",
+      "path": "FM08-Database-Workbench/conversion_plan.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/ext_profile.py",
+        "FM08-Database-Workbench/config/conversion_era_policy.json"
+      ],
+      "kind": "read-only-requirement-planner",
+      "status": "ACTUAL_PAIR_READ_ONLY_AND_COLLISION_TESTS_PASS_NO_CONVERSION",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_FOREIGN_ERA_APPROVED_20261130.json",
+      "limits": "No native/source writes or FM. Requires full pinned profile/audit rebuild. Native NATION/domestic coverage, explicit foreign era/identity policy, transforms/SI/package/runtime gates pending."
+    },
+    {
+      "id": "workbench-native-nation-export",
+      "path": "FM08-Database-Workbench/nation_export.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Workbench/native/ExportNations.cs",
+        "FM08-Database-Tools/NativeStaffCreation.cs"
+      ],
+      "kind": "isolated-read-only-native-reference",
+      "status": "BOTH_OWN_NATION_PRIMARY_ROLE_AND_RAW_READBACK_PASS",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_NATION_DOMESTIC_VALIDATION_20261130.json",
+      "limits": "Complete nation UID/index/name view and primary roles only, not opaque nation fields or whole runtime activation/senior/association eligibility. No source writes or FM."
+    },
+    {
+      "id": "workbench-native-domestic-refs",
+      "path": "FM08-Database-Workbench/domestic_refs.py",
+      "dependencies": [
+        "FM08-Database-Workbench/nation_export.py",
+        "FM08-Database-Workbench/conversion_plan.py",
+        "FM08-Database-Workbench/conversion_audit.py"
+      ],
+      "kind": "isolated-read-only-native-reference",
+      "status": "BOTH_OWN_NATION_PRIMARY_ROLE_AND_RAW_READBACK_PASS",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_NATION_DOMESTIC_VALIDATION_20261130.json",
+      "limits": "Complete nation UID/index/name view and primary roles only, not opaque nation fields or whole runtime activation/senior/association eligibility. No source writes or FM."
+    },
+    {
+      "id": "workbench-competition-resource-inventory",
+      "path": "FM08-Database-Workbench/competition_inventory.py",
+      "dependencies": [
+        "FM08-Database-Tools/scratch/pol3_efa_r8_20261107.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/ext_profile.py"
+      ],
+      "kind": "read-only-resource-and-native-inventory",
+      "status": "ORIGINAL_RESOURCE_NATIVE_UID_INVENTORY_PASS_PARTIAL_D02",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_RESOURCE_VALIDATION_20261130.json",
+      "limits": "No active/suppressed-world claim from XML/UID presence. Global factory/reset/callup map and runtime acceptance remain."
+    },
+    {
+      "id": "workbench-conversion-native-memory",
+      "path": "FM08-Database-Workbench/conversion_native.py",
+      "dependencies": [
+        "FM08-Database-Tools/scratch/pol3_comp_schema_r8_20261107.py",
+        "FM08-Database-Tools/operations/stage_uefa_round_names.py",
+        "FM08-Database-Workbench/conversion_audit.py"
+      ],
+      "kind": "in-memory-data-transform-not-db-writer",
+      "status": "OWN_PAIR_MEMORY_TRANSFORM_FULL_SOURCE_INVERSE_AND_NEW_REFERENCE_PAYLOAD_PASS",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_MEMORY_DELIVERY_20261130.json",
+      "limits": "No DAT outputs or FM. Existing source/reference baseline differences retained, not decoded/overwritten. Reuse helper functions only, never old XML-rewriting CLI. Whole copy/readback/SI/catalog/runtime and foreign era inputs pending."
+    },
+    {
+      "id": "workbench-conversion-language-memory",
+      "path": "FM08-Database-Workbench/conversion_language.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_native.py",
+        "FM08-Database-Tools/operations/stage_uefa_competition_names.py",
+        "FM08-Database-Tools/native_data_readers.py",
+        "FM08-Database-Tools/scratch/analyze_stadium_creation_b1_20261108.py"
+      ],
+      "kind": "in-memory-data-transform-not-db-writer",
+      "status": "OWN_PAIR_MEMORY_TRANSFORM_FULL_SOURCE_INVERSE_AND_NEW_REFERENCE_PAYLOAD_PASS",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_MEMORY_DELIVERY_20261130.json",
+      "limits": "No DAT outputs or FM. Existing source/reference baseline differences retained, not decoded/overwritten. Reuse helper functions only, never old XML-rewriting CLI. Whole copy/readback/SI/catalog/runtime and foreign era inputs pending."
+    },
+    {
+      "id": "workbench-conversion-memory-probe",
+      "path": "FM08-Database-Workbench/conversion_probe.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_native.py",
+        "FM08-Database-Workbench/conversion_language.py",
+        "FM08-Database-Workbench/ext_profile.py",
+        "FM08-Database-Workbench/config/conversion_era_policy.json"
+      ],
+      "kind": "in-memory-data-transform-not-db-writer",
+      "status": "OWN_PAIR_MEMORY_TRANSFORM_FULL_SOURCE_INVERSE_AND_NEW_REFERENCE_PAYLOAD_PASS",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_MEMORY_DELIVERY_20261130.json",
+      "limits": "No DAT outputs or FM. Existing source/reference baseline differences retained, not decoded/overwritten. Reuse helper functions only, never old XML-rewriting CLI. Whole copy/readback/SI/catalog/runtime and foreign era inputs pending."
+    },
+    {
+      "id": "workbench-conversion-copy-fixture",
+      "path": "FM08-Database-Workbench/conversion_stage.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_probe.py",
+        "FM08-Database-Workbench/database_inspect.py",
+        "FM08-Database-Workbench/workbench.py"
+      ],
+      "kind": "technical-copy-or-native-readback",
+      "status": "OWN_CLASSIC_TO_NEW_EXT_TECHNICAL_COPY_NATIVE_PASS_NOT_SI_OR_FM",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_COPY_DELIVERY_20261130.json",
+      "limits": "Workbench/runs only,own registered CLASSIC,no accepted/source/game/launcher writes. Does not support foreign era sporting inputs, new catalog/deployment or release. SI/FM pending; global legacy parser coverage remains explicit."
+    },
+    {
+      "id": "workbench-conversion-independent-readback",
+      "path": "FM08-Database-Workbench/verify_conversion_stage.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/nation_export.py",
+        "FM08-Database-Workbench/domestic_refs.py"
+      ],
+      "kind": "technical-copy-or-native-readback",
+      "status": "OWN_CLASSIC_TO_NEW_EXT_TECHNICAL_COPY_NATIVE_PASS_NOT_SI_OR_FM",
+      "evidence": "FM08-Database-Workbench/runs/CONVERTER_COPY_DELIVERY_20261130.json",
+      "limits": "Workbench/runs only,own registered CLASSIC,no accepted/source/game/launcher writes. Does not support foreign era sporting inputs, new catalog/deployment or release. SI/FM pending; global legacy parser coverage remains explicit."
+    },
+    {
+      "id": "workbench-club-overview",
+      "path": "FM08-Database-Workbench/club_overview.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/ExportClubOverview.cs",
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Workbench/nation_export.py",
+        "FM08-Database-Workbench/conversion_audit.py"
+      ],
+      "kind": "read-only-full-range-type10-native-export",
+      "status": "OWN_X54_FULL_RANGE_LEGACY_MATCH_24290_PASS_GLOBAL_TYPES_PENDING",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_CLUB_OVERVIEW_DELIVERY_20261130.json",
+      "limits": "No native/game writes. Identity candidates only; reserve hint cannot exclude. Staff/other TEAM types and foreign schemas unproved.",
+      "latest_native_tail_evidence": "FM08-Database-Workbench/runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-superleague-pilot-selection",
+      "path": "FM08-Database-Workbench/pilot_candidates.py",
+      "dependencies": [
+        "FM08-Database-Workbench/club_overview.py",
+        "FM08-Database-Workbench/config/superleague_pilot_policy.json",
+        "FM08-Database-Workbench/config/superleague_future_design.json",
+        "FM08-Database-Workbench/source_team_gate.py"
+      ],
+      "kind": "read-only-proposal-and-frozen-approval-check",
+      "status": "USER_APPROVED_EXPLICIT_20_UID_LIST_CHECK_PASS_NOT_APPLIED",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_CLUB_OVERVIEW_DELIVERY_20261130.json",
+      "limits": "Proposal only before approval; approved list validated without reranking. Host/parallel/runtime and sporting rules pending.",
+      "latest_source_gate_evidence": "FM08-Database-Workbench/runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-superleague-pilot-draft",
+      "path": "FM08-Database-Workbench/superleague_pilot.py",
+      "dependencies": [
+        "FM08-Database-Workbench/pilot_candidates.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/config/superleague_pilot_policy.json",
+        "FM08-Database-Workbench/source_team_gate.py"
+      ],
+      "kind": "source-bound-draft-and-count-model-not-native-writer",
+      "status": "ACTUAL_20_APPROVED_CLUB_DRAFT_380_MODEL_AND_UID_COLLISION_REFUSAL_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_PILOT_DRAFT_DELIVERY_20261130.json",
+      "limits": "Fragment not installable; candidate UID unallocated. Host/calendar/rules/DB membership and global suppression/SI/FM pending.",
+      "latest_source_gate_evidence": "FM08-Database-Workbench/runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-efa-override-copy",
+      "path": "FM08-Database-Workbench/efa_override.py",
+      "dependencies": [
+        "FM08-Database-Tools/scratch/pol3_efa_r8_20261107.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/competition_inventory.py"
+      ],
+      "kind": "new-archive-xml-override-copy-not-installer",
+      "status": "ACTUAL_ORIGINAL_UPDATE802_COPY_PAYLOAD_AND_MEMBER_READBACK_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_PILOT_DRAFT_DELIVERY_20261130.json",
+      "limits": "Explicit hash-pinned existing XML only,new output under runs,no deletion/overwrite/install. Original payload retained except index pointer; output index regenerated. Actual probe changes comment only,not sporting/suppression semantics."
+    },
+    {
+      "id": "workbench-superleague-native-copy",
+      "path": "FM08-Database-Workbench/superleague_native.py",
+      "dependencies": [
+        "FM08-Database-Workbench/superleague_pilot.py",
+        "FM08-Database-Workbench/conversion_stage.py",
+        "FM08-Database-Workbench/conversion_native.py",
+        "FM08-Database-Workbench/conversion_language.py",
+        "FM08-Database-Tools/scratch/pol3_comp_schema_r8_20261107.py",
+        "FM08-Database-Workbench/source_team_gate.py"
+      ],
+      "kind": "technical-native-copy-not-runtime-installer",
+      "status": "ACTUAL_ONE_COMP_20_CURRENT_DIVISIONS_FULL_INVERSE_AND_NATIVE_READBACK_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_NATIVE_COPY_DELIVERY_20261130.json",
+      "limits": "Own registered CLASSIC only,new Workbench copy. Scottish donor is technical candidate,not final host/rules. Previous/euro/other refs preserved; global activity suppression/hostXML/SI/FM pending. Not production paired data update.",
+      "latest_source_gate_evidence": "FM08-Database-Workbench/runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-superleague-native-readback",
+      "path": "FM08-Database-Workbench/verify_superleague_native.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Workbench/club_overview.py",
+        "FM08-Database-Workbench/nation_export.py",
+        "FM08-Database-Workbench/superleague_native.py"
+      ],
+      "kind": "independent-readonly-native-copy-verifier",
+      "status": "ACTUAL_ALL_338421_PLAYER_RELATION_EXPORTS_EXACT_24290_TEAM_ONLY20MEMBERSHIPS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_NATIVE_COPY_DELIVERY_20261130.json",
+      "limits": "One known native-format case. Not SI/FM support,all-team-type completeness or other competition suppression proof."
+    },
+    {
+      "id": "workbench-superleague-tv-model",
+      "path": "FM08-Database-Workbench/superleague_tv.py",
+      "dependencies": [
+        "FM08-Database-Workbench/config/premierleague_tv_source_2025_26.json",
+        "FM08-Database-Workbench/config/superleague_tv_approved_20261130.json"
+      ],
+      "kind": "approved-annual-entitlement-model-not-game-credit-writer",
+      "status": "USER_APPROVED_OFFICIAL_ROUNDED_POOL_PROJECT_ALLOCATION_3TESTS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_RULES_FINANCE_PROGRESS_20261130.json",
+      "limits": "Facility pool equal split explicitly approved approximation. Annual GBP only,source0.1mprecision;no schedule/native units/credits or multiple-league scaling implemented."
+    },
+    {
+      "id": "workbench-substitution-window-core",
+      "path": "FM08-Database-Workbench/native/SubstitutionWindowCore.cs",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SubstitutionWindowChecks.cs",
+        "FM08-Database-Workbench/config/superleague_match_policy_20261130.json"
+      ],
+      "kind": "pure-policy-core-no-fm08-hooks",
+      "status": "27_X86_PURE_CHECKS_PASS_5SUBS3WINDOWS_HALFTIMEFREE",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_RULES_FINANCE_PROGRESS_20261130.json",
+      "limits": "Requires verified native stoppage identities and both human/AI adapter;not tick-based. Snapshot in-memory only. Not FM gameplay or persistence proof. Existing getters cover5/12numbers only."
+    },
+    {
+      "id": "workbench-superleague-resource-copy",
+      "path": "FM08-Database-Workbench/superleague_resources.py",
+      "dependencies": [
+        "FM08-Database-Workbench/efa_override.py",
+        "FM08-Database-Workbench/superleague_pilot.py",
+        "FM08-Database-Workbench/superleague_tv.py",
+        "FM08-Database-Workbench/config/superleague_match_policy_20261130.json"
+      ],
+      "kind": "isolated-copy-or-pure-model-not-runtime",
+      "status": "NAMED_TESTS_AND_ACTUAL_OFFLINE_OUTPUT_READBACK_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_RESOURCE_SCHEDULE_DELIVERY_20261130.json",
+      "limits": "New runs copies only. Runtime blocked: stock3/7 carrier/zero fallback are not final rules/TV. No installer;global suppression/scoped5/12/3/native credits/SI/FM pending."
+    },
+    {
+      "id": "workbench-superleague-tv-schedule",
+      "path": "FM08-Database-Workbench/superleague_tv_schedule.py",
+      "dependencies": [
+        "FM08-Database-Workbench/superleague_tv.py",
+        "FM08-Database-Workbench/config/superleague_tv_approved_20261130.json",
+        "FM08-Database-Workbench/config/superleague_tv_schedule_20261130.json"
+      ],
+      "kind": "isolated-copy-or-pure-model-not-runtime",
+      "status": "NAMED_TESTS_AND_ACTUAL_OFFLINE_OUTPUT_READBACK_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_RESOURCE_SCHEDULE_DELIVERY_20261130.json",
+      "limits": "240equal obligations only;final merit needs matching completed full table. No paid receipts/native credits/bootstrap proof;stable event IDs are not exact-once native transaction proof."
+    },
+    {
+      "id": "workbench-superleague-native-money",
+      "path": "FM08-Database-Workbench/native/SuperleagueMoneyNative.c",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueMoneyNative.h",
+        "FM08-Database-Workbench/native/SuperleagueMoneyChecks.c"
+      ],
+      "kind": "injected-native-call-adapter-not-installer",
+      "status": "ABI_MOCK_PASS_WITH_NEW_REBIND_PATH_AND_YEAR_INTEGRATION",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_MONEY_YEAR_ARCHIVE_DELIVERY_20261130.json",
+      "limits": "Requires authenticated native scope/pointers/API,game-thread/lifecycle/save owner and paid archive. Partial retry flags in memory only;not actual FM or save receipts. Existing UEFA guards unchanged."
+    },
+    {
+      "id": "workbench-superleague-money-year",
+      "path": "FM08-Database-Workbench/native/SuperleagueMoneyYear.c",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueMoneyYear.h",
+        "FM08-Database-Workbench/native/SuperleagueMoneyNative.c",
+        "FM08-Database-Workbench/native/SuperleagueMoneyYearChecks.c"
+      ],
+      "kind": "technical-persistence-component-not-fm-save-owner",
+      "status": "NATIVE_AND_PYTHON_FILE_RESTART_CHECKS_PASS_NO_GAME",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_MONEY_YEAR_ARCHIVE_DELIVERY_20261130.json",
+      "limits": "4832byte per-season pure receipt/quote block;13groups. Fresh-process synthetic cash/receipt restore only,not actual FM save owner/atomicity. Do not reset old paid years or quote frozen groups again."
+    },
+    {
+      "id": "workbench-superleague-money-archive",
+      "path": "FM08-Database-Workbench/superleague_money_archive.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueMoneyYear.h",
+        "FM08-Database-Workbench/workbench.py"
+      ],
+      "kind": "technical-persistence-component-not-fm-save-owner",
+      "status": "NATIVE_AND_PYTHON_FILE_RESTART_CHECKS_PASS_NO_GAME",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_MONEY_YEAR_ARCHIVE_DELIVERY_20261130.json",
+      "limits": "Independent raw block parser and exact opaque native SHA binding;actual technical file roundtrip. Native save emission/cash consistency and FM channel not implemented;mock fingerprints not deployment policies."
+    },
+    {
+      "id": "workbench-ability-preflight",
+      "path": "FM08-Database-Workbench/ability_fixture.py",
+      "dependencies": [
+        "FM08-Database-Workbench/batch_plan.py",
+        "FM08-Database-Workbench/native/MixedBatch.cs",
+        "FM08-Database-Workbench/verify_mixed_fixture.py"
+      ],
+      "kind": "typed-existing-player-ability-preflight",
+      "status": "PAIRED_OWNED_FREE_LOANED_NATIVE_AND_BINARY_ORACLE_PASS",
+      "evidence": "FM08-Database-Workbench/runs/MIXED_ABILITY_DELIVERY_20261130.json",
+      "limits": "No new PERSON,wage/attribute changes or staff. Explicit expected CA/PA. Future chronology and remaining shared operations pending."
+    },
+    {
+      "id": "workbench-name-snapshot",
+      "path": "FM08-Database-Workbench/name_snapshot.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/NameTables.cs",
+        "FM08-Database-Workbench/native/ExportNameTables.cs",
+        "FM08-Database-Workbench/native_export.py"
+      ],
+      "kind": "source-bound-readonly-name-mirrors",
+      "status": "BOTH_OWN_SOURCES_THREE_TABLES_AND_SELECTED_REFS_INDEPENDENT_PASS",
+      "evidence": "FM08-Database-Workbench/runs/NAME_READER_AND_MIXED_DELIVERY_20261130.json",
+      "limits": "352658 NAME rows in each source;four selected typed PLAYER references. Not all PERSON reference completeness;no DB writes. Preserve duplicate existing NAME text references."
+    },
+    {
+      "id": "workbench-name-operation",
+      "path": "FM08-Database-Workbench/name_fixture.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/NameBatch.cs",
+        "FM08-Database-Workbench/native/MixedBatch.cs",
+        "FM08-Database-Workbench/batch_plan.py",
+        "FM08-Database-Workbench/batch_execute.py",
+        "FM08-Database-Workbench/verify_mixed_fixture.py"
+      ],
+      "kind": "typed-existing-player-name-operation",
+      "status": "PAIRED_TEN_ACTION_NATIVE_AND_NAME_CLIENT_INVERSE_PASS",
+      "evidence": "FM08-Database-Workbench/runs/NAME_READER_AND_MIXED_DELIVERY_20261130.json",
+      "limits": "Technical Workbench/runs only. Common append UIDs checked in BOTH source PEOPLE/SERVER/CLIENT;existing NAME identities may overlap namespaces. No PERSON creation,staff mutation,production or SI/FM admission."
+    },
+    {
+      "id": "workbench-retirement-operation",
+      "path": "FM08-Database-Workbench/retirement_fixture.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/MixedBatch.cs",
+        "FM08-Database-Workbench/verify_mixed_fixture.py",
+        "FM08-Database-Workbench/batch_plan.py"
+      ],
+      "kind": "typed-existing-player-retirement-operation",
+      "status": "PAIRED_OWNED_FREE_LOANED_FUTURE_NATIVE_AND_RAW_TABLE_DELTA_PASS",
+      "evidence": "FM08-Database-Workbench/runs/MIXED_RETIREMENT_DELIVERY_20261130.json",
+      "limits": "Explicit prior date/owner;clear selected contracts/roster/loans/futures only. Preserve -1 slots and all other raw retirement bytes. Unsupported ownership/rosters refuse. Workbench/runs only;not production/SI/FM."
+    },
+    {
+      "id": "workbench-club-name-operation",
+      "path": "FM08-Database-Workbench/club_names.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/ClubNameBatch.cs",
+        "FM08-Database-Workbench/native/MixedBatch.cs",
+        "FM08-Database-Workbench/batch_plan.py",
+        "FM08-Database-Workbench/name_fixture.py",
+        "FM08-Database-Tools/native_data_readers.py"
+      ],
+      "kind": "typed-family-club-name-snapshot-and-shared-operation",
+      "status": "PAIRED_ALL20LANG_NATIVE_AND_WHOLE_PREFIX_CLIENT_INVERSE_PASS",
+      "evidence": "FM08-Database-Workbench/runs/MIXED_CLUB_NAME_DELIVERY_20261130.json",
+      "limits": "Existing explicit matching TEAM/FAMILY UID only;reserved first family/differing identity refuse. Full+short names only. Technical snapshots/copies under Workbench/runs;not production or SI/FM."
+    },
+    {
+      "id": "workbench-manager-snapshot",
+      "path": "FM08-Database-Workbench/manager_snapshot.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/ManagerSnapshot.cs",
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Tools/NativeStaff.cs",
+        "FM08-Database-Tools/NativeStaffType1Publication.cs"
+      ],
+      "kind": "typed-selected-head-and-existing-type1-staff-reader",
+      "status": "BOTH_SOURCE_NINE_HEADS_477_ATTRIBUTES_AND_FULL8483_CONFIDENCE_INDEPENDENT_PASS",
+      "evidence": "FM08-Database-Workbench/runs/MANAGER_NATIVE_DELIVERY_20261130.json",
+      "limits": "Read-only selected type1 heads plus whole8483row confidence table;not allSTAFF. Both source inventories and raw tables checked. No assignment/new contract/person conversion.",
+      "previous_evidence": "FM08-Database-Workbench/runs/MANAGER_SNAPSHOT_DELIVERY_20261130.json"
+    },
+    {
+      "id": "workbench-manager-plan",
+      "path": "FM08-Database-Workbench/manager_plan.py",
+      "dependencies": [
+        "FM08-Database-Workbench/manager_snapshot.py",
+        "FM08-Database-Workbench/native/ManagerSnapshot.cs",
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Workbench/config/identity_reviews.json",
+        "FM08-Database-Workbench/manager_names.py"
+      ],
+      "kind": "paired-source-bound-explicit-manager-move-preflight",
+      "status": "PAIRED_EXPLICIT_PLAN_OPTIONAL_TYPED_NAME_UID_COMPARISON_AND_NATIVE_READBACK_PASS",
+      "evidence": "FM08-Database-Workbench/runs/MANAGER_NAME_UID_DELIVERY_20261130.json",
+      "limits": "Default historical raw-hash policy preserved. Optional source-bound type1 first/last UID comparison only; same-PERSON/team overlap and unsupported/free contracts remain guarded."
+    },
+    {
+      "id": "workbench-manager-execute",
+      "path": "FM08-Database-Workbench/manager_execute.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/ManagerBatch.cs",
+        "FM08-Database-Tools/NativeStaff.cs",
+        "FM08-Database-Workbench/manager_plan.py",
+        "FM08-Database-Workbench/manager_delta.py"
+      ],
+      "kind": "technical-paired-writer",
+      "evidence": "FM08-Database-Workbench/runs/MANAGER_NATIVE_DELIVERY_20261130.json",
+      "status": "STANDALONE_REGRESSION_ONLY_CANONICAL_MIXED_BATCH_AVAILABLE",
+      "limits": "Keep for isolated manager regression; use batch_plan.py +batch_execute.py for common packages. No production admission."
+    },
+    {
+      "id": "workbench-manager-delta",
+      "path": "FM08-Database-Workbench/manager_delta.py",
+      "dependencies": [
+        "FM08-Database-Workbench/relation_snapshot.py",
+        "FM08-Database-Workbench/manager_snapshot.py"
+      ],
+      "kind": "independent-whole-delta-verifier",
+      "evidence": "FM08-Database-Workbench/runs/MIXED_MANAGER_DELIVERY_20261130.json",
+      "status": "PAIRED_WHOLE_PEOPLE_COMPOSITION_AND_TYPED_MANAGER_CONFIDENCE_READBACK_PASS",
+      "limits": "Stream exact source-coordinate deltas, preserve unknown bytes; only four physical PLAYER offsets may relocate; not SI/FM acceptance."
+    },
+    {
+      "id": "workbench-movement-compound",
+      "path": "FM08-Database-Workbench/movement_compound.py",
+      "dependencies": [
+        "FM08-Database-Workbench/transfer_fixture.py",
+        "FM08-Database-Workbench/loan_fixture.py",
+        "FM08-Database-Workbench/release_fixture.py"
+      ],
+      "kind": "shared-source-preflight-and-projected-state",
+      "status": "PAIRED_NATIVE_TRANSFER_LOAN_AND_BASELINE_RETURN_TRANSFER_RELEASE_PASS",
+      "evidence": "FM08-Database-Workbench/runs/BASELINE_LOAN_SEQUENCE_DELIVERY_20261130.json",
+      "limits": "One explicit sequence per existing PLAYER: transfer+loan,baseline-return+transfer,baseline-return+release. No inferred loan cancellation,free-agent contracts or multiple baseline loans; technical snapshots only,not SI/FM/production.",
+      "latest_evidence": "FM08-Database-Workbench/runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "latest_scope": "14operation technical executor;baseline-return/owner/new-loan atomic snapshot,paired24/full338421readback and8native refusals. General chronology and real/SI/FM admission pending.",
+      "latest_same_owner_reloan_evidence": "FM08-Database-Workbench/runs/BASELINE_RELOAN_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-manager-name-identity",
+      "path": "FM08-Database-Workbench/manager_names.py",
+      "dependencies": [
+        "FM08-Database-Workbench/name_snapshot.py",
+        "FM08-Database-Workbench/native_export.py"
+      ],
+      "kind": "source-bound-comparison-only-name-identity",
+      "status": "PAIRED_ACTUAL_NATIVE_COMPARISON_AND_SOURCE_REFERENCE_PRESERVATION_PASS",
+      "evidence": "FM08-Database-Workbench/runs/MANAGER_NAME_UID_DELIVERY_20261130.json",
+      "limits": "Supported type1 first/last NAME slots only. Require exact UID and full NAME content except footer ordinal. Explicit optional snapshots, no source NAME rewrite, no fuzzy identity merge. SI/FM/production pending."
+    },
+    {
+      "id": "workbench-source-era-inputs",
+      "path": "FM08-Database-Workbench/season_inputs.py",
+      "dependencies": [
+        "FM08-Database-Workbench/club_overview.py",
+        "FM08-Database-Workbench/nation_export.py",
+        "FM08-Database-Workbench/domestic_refs.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/source_team_gate.py",
+        "FM08-Database-Workbench/team_identity.py"
+      ],
+      "kind": "source-bound-initial-season-candidate-compiler",
+      "status": "PASS_SOURCE_ERA_INPUT_CANDIDATE_COMPILER_AND_ACTUAL_SOURCE_BINDING_RUNTIME_PENDING",
+      "evidence": "FM08-Database-Workbench/runs/SOURCE_ERA_INPUT_COMPILER_DELIVERY_20261130.json",
+      "limits": "No runtime installation or target admission. Requires complete supplied country facts and explicit two-season mapping. Keep every source-bound draw row; source raw country is not senior eligibility. Actual foreign-era datasets and missing-result policy pending.",
+      "latest_source_gate_evidence": "FM08-Database-Workbench/runs/CONVERTER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "source_gate_limits": "Same-source source facts only;not observed runtime or final eligibility.84tests/4x245independent seed checks. Full tables preserved;old candidate schema1/producers refuse. C06 fresh review/actual SI/final package pending."
+    },
+    {
+      "id": "workbench-source-era-consumer",
+      "path": "FM08-Database-Workbench/era_consumer.py",
+      "dependencies": [
+        "FM08-Database-Workbench/season_inputs.py",
+        "FM08-Database-Workbench/runtime/SourceEra/UefaSourceEraBinding.cs",
+        "FM08-Database-Workbench/runtime/SourceEra/UefaInitialDomesticResults.cs",
+        "FM08-Database-Workbench/runtime/SourceEra/UefaNativeQualifyingImage.cs",
+        "FM08-Database-Workbench/runtime/SourceEra/UefaPrivateProgram.cs"
+      ],
+      "kind": "private-frozen-source-controller-build-and-versioned-readers",
+      "status": "PASS_PRIVATE_CONSUMER_AND_LEGACY_COMPATIBILITY_NOT_DEPLOYED",
+      "evidence": "FM08-Database-Workbench/runs/SOURCE_ERA_SEED_DELIVERY_20261130.json",
+      "limits": "Private complete130source controller now enforces source-paired bootstrap metadata and exact coefficients before starting FM.2577reader/82legacy/245seed checks per2variants;no target admission/native-pair proof,foreign dataset or FM acceptance. Previous consumer proof retained in immutable original build."
+    },
+    {
+      "id": "workbench-source-era-seed",
+      "path": "FM08-Database-Workbench/source_era_seed.py",
+      "dependencies": [
+        "FM08-Database-Workbench/season_inputs.py",
+        "FM08-Database-Workbench/ext_profile.py",
+        "FM08-Database-Workbench/era_consumer.py",
+        "FM08-Database-Workbench/managed/SourceEraSeedChecks.cs",
+        "FM08-Database-Workbench/source_team_gate.py",
+        "FM08-Database-Workbench/team_identity.py"
+      ],
+      "kind": "explicit-source-era-technical-bootstrap-json-native-xml",
+      "status": "PASS_TWO_SOURCE_SEASONS_108_CLUBS_396_FIXTURES_PRIVATE_PRESTART_GUARD_NOT_DEPLOYED",
+      "evidence": "FM08-Database-Workbench/runs/SOURCE_ERA_SEED_DELIVERY_20261130.json",
+      "limits": "Explicit108slot declaration within source retention and selected-year draw dataset;preserve structural XML graph,8256byteABI. No sporting selection,qualifier shortcut,club creation or modern-cohort fallback.44unit tests,3actual preoutputrefusals. PostSI final identity/new runtime pair/foreign facts/FM pending.",
+      "latest_source_gate_evidence": "FM08-Database-Workbench/runs/CONVERTER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "source_gate_limits": "Same-source source facts only;not observed runtime or final eligibility.84tests/4x245independent seed checks. Full tables preserved;old candidate schema1/producers refuse. C06 fresh review/actual SI/final package pending."
+    },
+    {
+      "id": "workbench-conversion-finalization",
+      "path": "FM08-Database-Workbench/conversion_finalize.py",
+      "dependencies": [
+        "FM08-Database-Workbench/source_era_seed.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/relation_snapshot.py",
+        "FM08-Database-Workbench/native_export.py",
+        "FM08-Database-Workbench/nation_export.py",
+        "FM08-Database-Workbench/domestic_refs.py",
+        "FM08-Database-Workbench/source_team_gate.py",
+        "FM08-Database-Workbench/team_identity.py"
+      ],
+      "kind": "isolated-si-review-copy-and-post-si-world-identity-bridge",
+      "status": "PRE_SI_REVIEW_COPY_AND_IDENTITY_PASS_ACTUAL_POST_SI_PENDING",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_FINALIZATION_AND_RUNTIME_PAIR_DELIVERY_20261130.json",
+      "limits": "Actual45file review copy,original C05/source preserved.51related tests;post-si path not actually run until real user editor-save-close confirmation. World identity is legacy canonical relative-file inventory hash,not SERVER hash. No catalog/runtime admission.",
+      "latest_source_gate_evidence": "FM08-Database-Workbench/runs/CONVERTER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "source_gate_limits": "Same-source source facts only;not observed runtime or final eligibility.84tests/4x245independent seed checks. Full tables preserved;old candidate schema1/producers refuse. C06 fresh review/actual SI/final package pending."
+    },
+    {
+      "id": "workbench-runtime-pair-checks",
+      "path": "FM08-Database-Workbench/runtime_pair_checks.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_finalize.py",
+        "FM08-Database-Workbench/era_consumer.py",
+        "FM08-Database-Workbench/managed/RuntimePolicySourceChecks.cs",
+        "FmLauncher/tests/UefaStateEnvelope.Checks/NativeStagePaymentChecks.c",
+        "FmLauncher/tests/UefaStateEnvelope.Checks/NativeStageFallbackChecks.c",
+        "FmLauncher/tests/UefaStateEnvelope.Checks/NativeFinancialWorld2Checks.c",
+        "FmLauncher/tests/UefaStateEnvelope.Checks/ModernMoneyMonitorChecks.cs",
+        "FmLauncher/tests/UefaStateEnvelope.Checks/ModernSaveLoadBarrierChecks.cs"
+      ],
+      "kind": "exact-private-native-controller-policy-owned-check-and-proof-builder",
+      "status": "PASS_NEW_OWNED_PROTOCOL_PAIR_NOT_FM_OR_TARGET_ADMISSION",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_FINALIZATION_AND_RUNTIME_PAIR_DELIVERY_20261130.json",
+      "limits": "Fresh x86 checks against verified actual DLL/57productionobjects:83stage,1150scope,2115Finance2. Managed5exact-policy/43money/14barrier. 331inputs/54outputs pinned,FX/credits/host mocked,not FM interprocess integration. Original proof not rewritten."
+    },
+    {
+      "id": "workbench-conversion-runtime-bundle",
+      "path": "FM08-Database-Workbench/conversion_bundle.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_finalize.py",
+        "FM08-Database-Workbench/runtime_pair_checks.py",
+        "FM08-Database-Workbench/managed/RuntimeBundleChecks.cs"
+      ],
+      "kind": "relative-source-era-runtime-input-assembler-and-verifier",
+      "status": "OWNED_RELOCATION_AND_CORRUPTION_CHECKS_PASS_NOT_FINAL_PACKAGE",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_RUNTIME_BUNDLE_DELIVERY_20261130.json",
+      "limits": "16relative runtime roles/19files,77actual-controller checks,7corruption refusals,55targeted tests. No final database identity/fullgame/apphost/outercatalog/INI/admission;original proof/matrix unchanged."
+    },
+    {
+      "id": "workbench-team-identity",
+      "path": "FM08-Database-Workbench/team_identity.py",
+      "dependencies": [
+        "FM08-Database-Workbench/club_overview.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/managed/TeamIdentityChecks.cs",
+        "FM08-Database-Workbench/club_team_source.py",
+        "FM08-Database-Workbench/family_team_tail.py"
+      ],
+      "kind": "source-bound-shared-team-evidence-model-and-readonly-preview",
+      "status": "SCHEMA2_SOURCE_ORDER_TYPE_GUI_CACHE_PASS_RUNTIME_UNKNOWN",
+      "evidence": "FM08-Database-Workbench/runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json",
+      "limits": "24290source rows each;first23586/nonfirst704,582empty clubs. SourceStructure never promotes runtime eligibility. Warm0.93s versus cold5.4-5.7s;hashes still checked;bounded thread-safe immutable cache. Current models runs/team-shared-model-20261201-b;old reports stale,regenerate.",
+      "latest_structured_tail_evidence": "FM08-Database-Workbench/runs/TEAM_TAIL_READBACK_DELIVERY_20261130.json",
+      "latest_native_tail_evidence": "FM08-Database-Workbench/runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json",
+      "latest_reader_refresh_evidence": "FM08-Database-Workbench/runs/CONFIRMED_NAME_EXPORT_POST_SI_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-structured-team-tail",
+      "path": "FM08-Database-Workbench/team_tail.py",
+      "dependencies": [
+        "FM08-Database-Tools/native_data_readers.py",
+        "FM08-Database-Workbench/managed/TeamTailChecks.cs",
+        "FM08-Database-Workbench/native/TeamTail.cs",
+        "FM08-Database-Workbench/native_export.py"
+      ],
+      "kind": "bounded-type10-team-tail-decoder-and-whole-byte-inverse",
+      "status": "DERIVED_NATIVE_READER_WRITER_GUI_PASS_FIRSTTEAM_SEMANTICS_PENDING",
+      "evidence": "FM08-Database-Workbench/runs/TEAM_TAIL_READBACK_DELIVERY_20261130.json",
+      "limits": "All24290FAMILY links per own source match independent reader;95checks actual final reader/writer each;50tests;22action pair. Original legacy code unchanged. Source firstTEAM/native-type/global consumers and production admission pending.",
+      "latest_native_tail_evidence": "FM08-Database-Workbench/runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-source-club-team-lists",
+      "path": "FM08-Database-Workbench/club_team_source.py",
+      "dependencies": [
+        "FM08-Database-Workbench/family_team_tail.py",
+        "FM08-Database-Workbench/team_identity.py",
+        "FM08-Database-Workbench/club_names.py",
+        "FM08-Database-Workbench/conversion_audit.py",
+        "FM08-Database-Workbench/managed/ClubTeamSourceChecks.cs",
+        "FM08-Database-Workbench/native/TeamSourceReadChecks.c"
+      ],
+      "kind": "source-bound-ordered-club-team-reader-and-whole-suffix-inverse",
+      "status": "BOTH_COMPLETE_SOURCE_LISTS_AND_NATIVE_TYPE_FIELD_CHECKS_PASS_NOT_RUNTIME_ADMISSION",
+      "evidence": "FM08-Database-Workbench/runs/TEAM_SOURCE_STRUCTURE_DELIVERY_20261201.json",
+      "limits": "24168CLUB/24290TEAM each,full suffix inverse. Current reports runs/team-shared-model-20261201-b/{CLASSIC,EXT}-lists.266346.NETchecks each,43targeted tests. Source-only,no live runtime/retention admission;other kinds and consumers pending.",
+      "latest_shared_model_evidence": "FM08-Database-Workbench/runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-source-team-gate",
+      "path": "FM08-Database-Workbench/source_team_gate.py",
+      "dependencies": [
+        "FM08-Database-Workbench/team_identity.py"
+      ],
+      "kind": "shared-source-only-senior-candidate-gate",
+      "status": "BOTH_SOURCE_MODELS_PILOT_NATIVE_PREPARATION_AND_REFUSALS_PASS_NOT_RUNTIME",
+      "evidence": "FM08-Database-Workbench/runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json",
+      "limits": "Preserves exact requested TEAMs;no parent substitution or table filtering. Model source/order/signed-type pins required. New pilot and native prepare rebuild matching evidence;old unguarded draft refuses. Does not approve current career or source retention."
+    },
+    {
+      "id": "workbench-transfer-team-gate",
+      "path": "FM08-Database-Workbench/transfer_team_gate.py",
+      "dependencies": [
+        "FM08-Database-Workbench/source_team_gate.py",
+        "FM08-Database-Workbench/club_team_source.py",
+        "FM08-Database-Workbench/native/MixedBatch.cs",
+        "FM08-Database-Workbench/native/BatchWriter.cs",
+        "FM08-Database-Workbench/native/TransferTeamGateChecks.cs"
+      ],
+      "kind": "source-bound-common-mixed-destination-gate-and-native-raw-frame-check",
+      "status": "ACTUAL_PAIRED_MIXED_22_ACTIONS_AND_DIRECT_NATIVE_REFUSALS_PASS_NOT_PRODUCTION",
+      "evidence": "FM08-Database-Workbench/runs/TRANSFER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "limits": "New explicit owner/borrower/manager destinations only;source facts not live eligibility.134tests/27actualnativechecks/6refusals,4DATs exactoldpair. Standalone legacy probes not admitted;nonfirst reviewed policy andruntime/retention remain. Cache2x8MiB,sourcepins rechecked.",
+      "latest_evidence": "FM08-Database-Workbench/runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "latest_scope": "14operation technical executor;baseline-return/owner/new-loan atomic snapshot,paired24/full338421readback and8native refusals. General chronology and real/SI/FM admission pending.",
+      "latest_same_owner_reloan_evidence": "FM08-Database-Workbench/runs/BASELINE_RELOAN_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-consumer-closure",
+      "path": "FM08-Database-Workbench/consumer_closure.py",
+      "dependencies": [
+        "FM08-Database-Workbench/era_consumer.py",
+        "FM08-Database-Workbench/source_era_seed.py"
+      ],
+      "kind": "fresh-seed-producer-full-private-controller-closure",
+      "status": "FOUR_MANAGED_SEEDS_PASS_UNCHANGED_CONTROLLER_NOT_FM",
+      "evidence": "FM08-Database-Workbench/runs/C06_SOURCE_GATES_SI_DELIVERY_20261201.json",
+      "limits": "Original nine pins enforced;only two Python producer changes allowed. Old guarded delivery is immutable history;cf producer pin changed later for user-location support,so a future prepare must refresh actual producer evidence rather than rewrite pins.",
+      "latest_reader_refresh_evidence": "FM08-Database-Workbench/runs/CONFIRMED_NAME_EXPORT_POST_SI_DELIVERY_20261201.json"
+    },
+    {
+      "id": "workbench-si-review-location",
+      "path": "FM08-Database-Workbench/review_location.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_finalize.py"
+      ],
+      "kind": "user-requested-normal-folder-copy-review-provenance",
+      "status": "ACTUAL_USER_SI_AND_FULL_PROTECTED_NATIVE_READBACK_PASS_NOT_RUNTIME_ADMITTED",
+      "evidence": "FM08-Database-Workbench/runs/CONFIRMED_NAME_EXPORT_POST_SI_DELIVERY_20261201.json",
+      "limits": "Exact prior user-confirmed inventory rechecked;no new editor action inferred,no database writes. Final metadata/runtime/catalog/FM pending."
+    },
+    {
+      "id": "workbench-final-database-copy",
+      "path": "FM08-Database-Workbench/conversion_database.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_finalize.py",
+        "FM08-Database-Workbench/conversion_plan.py"
+      ],
+      "kind": "actual-post-si-final-metadata-copy-and-canonical-world-inventory",
+      "status": "ACTUAL46FILE_COPY_AND_TAMPER_CHECKS_PASS_NOT_RUNTIME",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_FINAL_DATABASE_BINDING_DELIVERY_20261201.json",
+      "limits": "Known actual post-SI source only;old metadata preserved,newcopy and external inventory,originalSERVER distinct from finalworld. No active catalog/game admission."
+    },
+    {
+      "id": "workbench-final-source-runtime-binding",
+      "path": "FM08-Database-Workbench/conversion_binding.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_database.py",
+        "FM08-Database-Workbench/conversion_bundle.py",
+        "FM08-Database-Workbench/managed/FinalDatabaseBindingChecks.cs"
+      ],
+      "kind": "relative-copied-final-database-runtime-binding-candidate",
+      "status": "ACTUAL_CONTROLLER156CHECKS_2NEGATIVES_PASS_NOT_FM",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_FINAL_DATABASE_BINDING_DELIVERY_20261201.json",
+      "limits": "46DB/16runtimeinputs,actual codec finalworld roundtrip,source/world crossed hashes refused. Fullgame/catalog/target/deployment and FM acceptance stillpending;original active matrix untouched."
+    },
+    {
+      "id": "workbench-conversion-game-assets",
+      "path": "FM08-Database-Workbench/conversion_assets.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_binding.py",
+        "FM08-Database-Workbench/competition_inventory.py"
+      ],
+      "kind": "copied-reviewed-modern-stock-game-footprints",
+      "status": "BOTH590FILES_AND_ORIGINAL15_7EFA_PASS_NOT_FM",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_ASSETS_CATALOG_GUI_DELIVERY_20261201.json",
+      "limits": "Known relative game footprint only;unrelated source-root files excluded. No executable started,launcher/package admission pending."
+    },
+    {
+      "id": "workbench-converted-catalog-candidate",
+      "path": "FM08-Database-Workbench/conversion_catalog.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_binding.py",
+        "FM08-Database-Workbench/managed/ConvertedCatalogChecks.cs"
+      ],
+      "kind": "explicit-source-era46file-catalog-candidate",
+      "status": "ACTUAL_CONTROLLER_ON_ALLOW_OFF_DENY_4CHECKS_3REFUSALS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_ASSETS_CATALOG_GUI_DELIVERY_20261201.json",
+      "limits": "Candidate only;no active catalog/target change. Actual owned API contract,not native picker UI or game acceptance."
+    },
+    {
+      "id": "workbench-reviewed-gui-entrypoint",
+      "path": "FM08-Database-Workbench/source_era_gui.py",
+      "dependencies": [
+        "FM08-Database-Workbench/era_consumer.py",
+        "FM08-Database-Workbench/managed/GuiEntryChecks.cs"
+      ],
+      "kind": "existing-reviewed-assembly-gui-entrypoint-inspector",
+      "status": "ACTUAL_PROGRAM_MAIN_STATIC_STA_METADATA5CHECKS_PASS_NOT_INVOKED",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_ASSETS_CATALOG_GUI_DELIVERY_20261201.json",
+      "limits": "Reuses unchanged e2eb controller. Initial proposed private-entry rebuild correctly refused;no new controller or UI launch."
+    },
+    {
+      "id": "workbench-conversion-private-package",
+      "path": "FM08-Database-Workbench/conversion_package.py",
+      "dependencies": [
+        "FM08-Database-Workbench/conversion_binding.py",
+        "FM08-Database-Workbench/conversion_assets.py",
+        "FM08-Database-Workbench/conversion_catalog.py",
+        "FM08-Database-Workbench/managed/ConvertedPackageChecks.cs",
+        "FM08-Database-Workbench/managed/ConvertedPackageRuntimeChecks.cs"
+      ],
+      "kind": "private-machine-local-source-era-test-package",
+      "status": "ACTUAL_CONFIG_CATALOG_RUNTIME_PAIR_PREFLIGHT_PASS_NOT_FM",
+      "evidence": "FM08-Database-Workbench/runs/CONVERSION_PRIVATE_PACKAGE_DELIVERY_20261201.json",
+      "limits": "New physical DB child only;unchanged native user data root,own INI. No engine redirect,no current career access or production target admission. Initial configuration inventory is not a post-launch journal/config verifier."
+    },
+    {
+      "id": "workbench-superleague-registration-abi",
+      "path": "FM08-Database-Workbench/superleague_registration.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueRegistration.h",
+        "FM08-Database-Workbench/native/SuperleagueRegistration.c",
+        "FM08-Database-Workbench/native/SuperleagueRegistrationChecks.c",
+        "FM08-Database-Workbench/test_superleague_registration.py"
+      ],
+      "kind": "exact-original-registration-dispatch-caller-owned-x86-check",
+      "status": "129X86_6PYTHON_4NATIVE_REFUSALS_PASS_NOT_FM",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_REGISTRATION_ABI_DELIVERY_20261201.json",
+      "limits": "No native group reader/map lifecycle,hook installation or coherent global suppression. Original resolver is mocked;caller flag semantics unproven."
+    },
+    {
+      "id": "workbench-historical-duplicate-decisions",
+      "path": "FM08-Database-Workbench/duplicate_decisions.py",
+      "dependencies": [
+        "FM08-Database-Workbench/config/duplicate_decisions.json",
+        "FM08-Database-Workbench/uid_queue.py",
+        "FM08-Database-Workbench/queue_view.py",
+        "FM08-Database-Workbench/batch_plan.py",
+        "FM08-Database-Workbench/test_duplicate_decisions.py",
+        "FM08-Database-Workbench/history_receipts.py"
+      ],
+      "kind": "source-bound-historical-player-rejection-policy",
+      "status": "135_REAL_PAIRS_134_CONFIRMED_ONE_PAIR_HELD_BOTH_SOURCES_PASS",
+      "evidence": "FM08-Database-Workbench/runs/HISTORICAL_DUPLICATE_IMPORT_DELIVERY_20261201.json",
+      "limits": "Not globalPERSON/CREATE or native/legacy routing;no automatic TM mapping or database retirement edits"
+    },
+    {
+      "id": "workbench-historical-player-receipt-adapter",
+      "path": "FM08-Database-Workbench/history_receipts.py",
+      "dependencies": [
+        "FM08-Database-Workbench/test_history_receipts.py"
+      ],
+      "kind": "explicit-parent-approval-and-review-replay",
+      "status": "135_HISTORICAL_DIRECTIONS_VERIFIED_INPUT_SHA_AND_SETS",
+      "evidence": "FM08-Database-Workbench/runs/HISTORICAL_DUPLICATE_IMPORT_DELIVERY_20261201.json",
+      "limits": "Not new sporting/transfer approvals or externalID mapping;adapter only supports the reviewed receipt formats"
+    },
+    {
+      "id": "workbench-player-identity-revision",
+      "path": "FM08-Database-Workbench/identity_registry.py",
+      "dependencies": [
+        "FM08-Database-Workbench/uid_queue.py",
+        "FM08-Database-Workbench/test_identity_revision.py"
+      ],
+      "kind": "explicit-player-mapping-revision-preserving-prior-decisions",
+      "status": "BOTH_SOURCE_CLI_REVISION_REUSE_54TESTS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/IDENTITY_REGISTRY_REVISION_DELIVERY_20261201.json",
+      "limits": "Not realTM authenticity,transfer approval or native database edits;other entity registries remain pending"
+    },
+    {
+      "id": "workbench-superleague-bootstrap-abi",
+      "path": "FM08-Database-Workbench/superleague_bootstrap.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueBootstrapChecks.c",
+        "FM08-Database-Workbench/superleague_registration.py",
+        "FM08-Database-Workbench/test_superleague_bootstrap.py"
+      ],
+      "kind": "owned-x86-raw-callers-no-FM-access",
+      "status": "112_NATIVE_12_PYTHON_9_REFUSALS_PASS_NOT_GLOBAL_SUPPRESSION",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_BOOTSTRAP_ABI_DELIVERY_20261201.json",
+      "limits": "Two direct callers only;no DA12F0 body,current group map,lifecycle hooks or native process access"
+    },
+    {
+      "id": "workbench-superleague-group-map",
+      "path": "FM08-Database-Workbench/superleague_group_map.py",
+      "dependencies": [
+        "FM08-Database-Workbench/test_superleague_group_map.py",
+        "FmLauncher/native/UefaModern/read_annual_inputs.py"
+      ],
+      "kind": "bounded-read-callback-decoder-no-process-opening",
+      "status": "11_MEMORY_TESTS_AND61_GROUP_PASSIVE_EXISTING_UEFA_WORLD_NOT_SUPERLEAGUE_ADMISSION",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_MASTER_MAP_LIVE_DELIVERY_20261201.json",
+      "limits": "Caller must supply world lifecycle;no production policy adapter/hooks/global competition suppression"
+    },
+    {
+      "id": "workbench-superleague-registration-owner",
+      "path": "FM08-Database-Workbench/superleague_owner_checks.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueRegistrationOwner.h",
+        "FM08-Database-Workbench/native/SuperleagueRegistrationOwner.c",
+        "FM08-Database-Workbench/native/SuperleagueRegistrationOwnerChecks.c",
+        "FM08-Database-Workbench/native/SuperleagueRegistration.c",
+        "FM08-Database-Workbench/test_superleague_owner_checks.py"
+      ],
+      "kind": "owned-x86-map-generation-and-callback-lifetime-core",
+      "status": "48399_NATIVE_SHARED_REGISTRATION_AND_GROUP_SCOPE_LEASES_8STRESS_PLUS1HELD_WORKER_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_GROUP_SCOPE_DELIVERY_20261201.json",
+      "limits": "Identity/lifetime scope only;all group tickets with serial require release even callbackNULL;actual hooks/hold/global activity pending"
+    },
+    {
+      "id": "workbench-superleague-map-owner-bridge",
+      "path": "FM08-Database-Workbench/superleague_map_owner_checks.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueMapOwnerChecks.c",
+        "FM08-Database-Workbench/native/SuperleagueRegistrationOwner.c",
+        "FM08-Database-Workbench/test_superleague_map_owner_checks.py"
+      ],
+      "kind": "test-only-captured-map-to-native-owner-integration",
+      "status": "61GROUPS_51HOST_CANDIDATES_16954_ASSERTS_3111_SCOPED_LEASES_9PYTHON_12REFUSALS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_GROUP_SCOPE_DELIVERY_20261201.json",
+      "limits": "Numeric captured pointers never dereferenced;not deployable/live lifecycle admission or host selection"
+    },
+    {
+      "id": "workbench-superleague-empty-group-abi",
+      "path": "FM08-Database-Workbench/superleague_creation.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueEmptyGroupChecks.c",
+        "FM08-Database-Workbench/test_superleague_creation.py"
+      ],
+      "kind": "owned-x86-original-inactive-empty-initializer-ABI",
+      "status": "225_NATIVE_5_PYTHON_7_DIRECT_REFUSALS_PASS_NOT_DEACTIVATION",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_EMPTY_GROUP_ABI_DELIVERY_20261201.json",
+      "limits": "Empty/inactive path only;owned helper stubs;no native exception proof,active flag policy,archive restore or per-COMP/global suppression"
+    },
+    {
+      "id": "workbench-superleague-seeding-abi",
+      "path": "FM08-Database-Workbench/superleague_seeding.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueSeedingChecks.c",
+        "FM08-Database-Workbench/test_superleague_seeding.py"
+      ],
+      "kind": "owned-x86-original-seeding-dispatch-reset-edge",
+      "status": "20749_NATIVE_4096_CASES_5_PYTHON_8_DIRECT_REFUSALS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_SEEDING_ABI_DELIVERY_20261201.json",
+      "limits": "Original reset caller slice only;E47390 actual allocation not executed;no mode writes or suppression/lifecycle hook"
+    },
+    {
+      "id": "workbench-superleague-activity-adapter",
+      "path": "FM08-Database-Workbench/superleague_activity_checks.py",
+      "dependencies": [
+        "FM08-Database-Workbench/native/SuperleagueActivity.h",
+        "FM08-Database-Workbench/native/SuperleagueActivity.c",
+        "FM08-Database-Workbench/native/SuperleagueActivityChecks.c",
+        "FM08-Database-Workbench/native/SuperleagueActivityRawChecks.c",
+        "FM08-Database-Workbench/native/SuperleagueEmptyGroupChecks.c",
+        "FM08-Database-Workbench/test_superleague_activity_checks.py"
+      ],
+      "kind": "scoped-native-policy-core-and-original-raw-owned-integration",
+      "status": "84_POLICY_23CASES_333_RAW_52CASES_4PYTHON_7REFUSALS_PASS_NOT_FM",
+      "evidence": "FM08-Database-Workbench/runs/SUPERLEAGUE_ACTIVITY_ADAPTER_DELIVERY_20261201.json",
+      "limits": "Empty NEW creation and global E47D20 only;actual field/hook/hold transport,optional seeding object,archive/reset/callups/global suppression remain pending"
+    },
+    {
+      "id": "workbench-transfermarkt-sdk-source",
+      "path": "FM08-Database-Workbench/tm_source.py",
+      "dependencies": [
+        "FM08-Database-Workbench/config/transfermarkt_sdk.json",
+        "FM08-Database-Workbench/test_tm_source.py"
+      ],
+      "kind": "offline-sdk-source-binding-and-retained-http-fixture-reader",
+      "status": "SDK5_66PYTHON_FILES_60RAW_RESPONSES_32HISTORIES_6TESTS_PASS_NO_FETCH",
+      "evidence": "FM08-Database-Workbench/runs/TM_SDK_BINDING_DELIVERY_20261201.json",
+      "limits": "SDK/source fixture only;raw transport and restart replay have separate delivery;real collection still deferred"
+    },
+    {
+      "id": "workbench-transfermarkt-raw-transport",
+      "path": "FM08-Database-Workbench/tm_transport.py",
+      "dependencies": [
+        "FM08-Database-Workbench/tm_source.py",
+        "FM08-Database-Workbench/test_tm_transport.py"
+      ],
+      "kind": "offline-durable-cycle-scoped-HTTP-transport",
+      "status": "21_TRANSPORT_6_SOURCE_TESTS_36_RESPONSES_32_HISTORIES_FRESH_PROCESS36_CACHE_HITS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/TM_RAW_TRANSPORT_DELIVERY_20261201.json",
+      "limits": "Retained fixture only;no live backend/monthly collector/DB import;old header absence and source age explicit;production decompression bound pending"
+    },
+    {
+      "id": "workbench-transfermarkt-sdk-replay",
+      "path": "FM08-Database-Workbench/tm_replay.py",
+      "dependencies": [
+        "FM08-Database-Workbench/tm_source.py",
+        "FM08-Database-Workbench/tm_transport.py"
+      ],
+      "kind": "offline-actual-SDK-fresh-process-restart-proof",
+      "status": "21_TRANSPORT_6_SOURCE_TESTS_36_RESPONSES_32_HISTORIES_FRESH_PROCESS36_CACHE_HITS_PASS",
+      "evidence": "FM08-Database-Workbench/runs/TM_RAW_TRANSPORT_DELIVERY_20261201.json",
+      "limits": "Retained fixture only;no live backend/monthly collector/DB import;old header absence and source age explicit;production decompression bound pending"
+    },
+    {
+      "id": "workbench-transfermarkt-batch-collector",
+      "path": "FM08-Database-Workbench/tm_collect.py",
+      "dependencies": [
+        "FM08-Database-Workbench/tm_source.py",
+        "FM08-Database-Workbench/tm_transport.py",
+        "FM08-Database-Workbench/tm_replay.py",
+        "FM08-Database-Workbench/test_tm_collect.py",
+        "FM08-Database-Workbench/test_tm_transport.py",
+        "FM08-Database-Workbench/config/transfermarkt_retained_jobs.json",
+        "FM08-Database-Workbench/config/transfer_cycle_policy.json"
+      ],
+      "kind": "manual-offline-observation-batch-and-coverage-reporter",
+      "status": "10_TESTS_ACTUAL4JOBS45RESPONSES_RESTART49CACHEHITS_PARTIAL_EXIT2_PASS",
+      "evidence": "FM08-Database-Workbench/runs/TM_BATCH_COLLECTOR_DELIVERY_20261201.json",
+      "limits": "Retained source age/headers explicit;no FM UID mapping/import/releases;normalized observations need independent consumer authentication before movement planning"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "mode": "RETAINED_OFFLINE",
+  "cycle": "retained-20261109-sdk-batch",
+  "source_snapshot_date": "2026-11-09",
+  "jobs": [
+    {"job_id": "clubs-gb1-2026", "operation": "competition_clubs", "id": "GB1", "season_id": "2026"},
+    {"job_id": "squad-9510-2026", "operation": "club_players", "id": "9510", "season_id": "2026"},
+    {"job_id": "transfers-1061627", "operation": "player_transfers", "id": "1061627"},
+    {"job_id": "transfers-123220", "operation": "player_transfers", "id": "123220"}
+  ]
+}

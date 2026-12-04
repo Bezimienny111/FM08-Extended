@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "status": "USER_APPROVED_SUPERLEAGUE_TV_MODEL_V1_NOT_NATIVE_CREDIT_IMPLEMENTATION",
+  "source_season": "2025/26",
+  "currency": "GBP",
+  "clubs": 20,
+  "total_tv_pool_gbp": 2917700000,
+  "central_commercial_excluded_gbp": 224000000,
+  "per_match_win_draw_bonus_gbp": 0,
+  "rows": [
+    {
+      "position": 1,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 75200000,
+      "annual_tv_gbp": 181605000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 2,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 71440000,
+      "annual_tv_gbp": 177845000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 3,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 67680000,
+      "annual_tv_gbp": 174085000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 4,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 63920000,
+      "annual_tv_gbp": 170325000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 5,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 60160000,
+      "annual_tv_gbp": 166565000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 6,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 56400000,
+      "annual_tv_gbp": 162805000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 7,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 52640000,
+      "annual_tv_gbp": 159045000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 8,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 48880000,
+      "annual_tv_gbp": 155285000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 9,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 45120000,
+      "annual_tv_gbp": 151525000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 10,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 41360000,
+      "annual_tv_gbp": 147765000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 11,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 37600000,
+      "annual_tv_gbp": 144005000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 12,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 33840000,
+      "annual_tv_gbp": 140245000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 13,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 30080000,
+      "annual_tv_gbp": 136485000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 14,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 26320000,
+      "annual_tv_gbp": 132725000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 15,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 22560000,
+      "annual_tv_gbp": 128965000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 16,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 18800000,
+      "annual_tv_gbp": 125205000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 17,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 15040000,
+      "annual_tv_gbp": 121445000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 18,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 11280000,
+      "annual_tv_gbp": 117685000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 19,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 7520000,
+      "annual_tv_gbp": 113925000,
+      "win_draw_bonus_gbp": 0
+    },
+    {
+      "position": 20,
+      "equal_tv_gbp": 88400000,
+      "facility_pool_equal_share_gbp": 18005000,
+      "final_position_tv_gbp": 3760000,
+      "annual_tv_gbp": 110165000,
+      "win_draw_bonus_gbp": 0
+    }
+  ],
+  "equal_component": "Actual published UK/international equal-share pools divided equally",
+  "facility_component": "PROJECT_APPROXIMATION: actual published facility pool divided equally; no invented UK match-selection figures",
+  "merit_component": "Actual published UK/international merit pools distributed20..1 by final position",
+  "source_precision_gbp": 100000,
+  "no_fabricated_exact_contract_values": true,
+  "no_native_currency_conversion": true,
+  "payment_schedule": "PENDING",
+  "source_method": "Model uses rounded published pool totals",
+  "future_multiple_league_pools": "UNDECIDED_NOT_AUTOMATICALLY_MULTIPLIED",
+  "runtime_ready": false,
+  "game_accessed": false,
+  "native_credits": 0,
+  "source_facts_sha256": "0a3afbea3282d1276f7806a82d5a06352e9c9d2b537b5a363c83c7449a4cf7ab",
+  "builder_sha256": "313e2157f94f0105ca0942c580ef662312305dc93739fe0b297cc8c54a863fa1",
+  "source_article": "https://www.premierleague.com/en/news/4683702/premier-league-central-payments-to-clubs-202526",
+  "source_image": "https://resources.premierleague.pulselive.com/premierleague/photo/2026/11/26/3fcbb367-a91e-4cd7-aa98-f924933db300/PremierLeague_2526_PaymentsToClubs_1350x759.png",
+  "decision_date": "2026-11-30",
+  "user_reply": "Tak - zatwierdzam ten model",
+  "approved_proposal_sha256": "a84ec71368cd6bcd61a3ed5a6840adceda7d7a1e099fd49effafd512bf9d284c",
+  "approval_scope": "One20club pilot;facility pool equal approximation explicitly approved;annual GBP entitlements only,schedule/native currency/credits pending"
+}

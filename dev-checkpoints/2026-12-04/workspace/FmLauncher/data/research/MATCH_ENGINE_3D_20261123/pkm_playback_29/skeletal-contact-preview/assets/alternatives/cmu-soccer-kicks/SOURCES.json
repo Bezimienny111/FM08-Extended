@@ -1,0 +1,50 @@
+{
+  "source": "https://mocap.cs.cmu.edu/",
+  "acknowledgement": "Carnegie Mellon University Graphics Lab Motion Capture Database, NSF EIA-0196217.",
+  "terms": "CMU allows use in products and prohibits direct resale of the motion data even in converted form.",
+  "mirrorRevision": "3bc9c75c481ac6e622f3c378369b293d8de9be45",
+  "clips": {
+    "10_01": {
+      "source": "https://raw.githubusercontent.com/Shriinivas/cmubvh/3bc9c75c481ac6e622f3c378369b293d8de9be45/Sequence-010-014/10/Data/10_01.zip",
+      "zipSha256": "812c285d2912f1e7b97acf9f7310cd2f4fff94e455c21474843560fcd7654dd5",
+      "bvhSha256": "eae9408ca4e979439700a537ab488e95dfef6b9804936af792c6daafd1ad497d",
+      "frames": 802,
+      "fps": 120
+    },
+    "10_02": {
+      "source": "https://raw.githubusercontent.com/Shriinivas/cmubvh/3bc9c75c481ac6e622f3c378369b293d8de9be45/Sequence-010-014/10/Data/10_02.zip",
+      "zipSha256": "2b2c53cf5660a63c9c81fb5908938534f02c7009d079cce33a507a93d596cdf2",
+      "bvhSha256": "b1ab89efaaaed74bc9a74a73a3f37227dd471a67c0d035eb6f88d95ca226a136",
+      "frames": 591,
+      "fps": 120
+    },
+    "10_03": {
+      "source": "https://raw.githubusercontent.com/Shriinivas/cmubvh/3bc9c75c481ac6e622f3c378369b293d8de9be45/Sequence-010-014/10/Data/10_03.zip",
+      "zipSha256": "26cb1c263d52cfd396172003c39f0f19f74c93b06d9a2d9691cc62cbe6c7cdfb",
+      "bvhSha256": "f958f4a745c3bba254f006ce8fb78448d8ff71a3559ae9638703008fb84a2611",
+      "frames": 363,
+      "fps": 120
+    },
+    "10_05": {
+      "source": "https://raw.githubusercontent.com/Shriinivas/cmubvh/3bc9c75c481ac6e622f3c378369b293d8de9be45/Sequence-010-014/10/Data/10_05.zip",
+      "zipSha256": "081b19dcb8b646633197e2835b8e6fc1dda6b0596ebcf7afe559faefba417308",
+      "bvhSha256": "0bd83cf7231eb631bf07117ba7fd9c9007afdf13ea8ab4ac9ce7e90e8501e15f",
+      "frames": 437,
+      "fps": 120
+    },
+    "10_06": {
+      "source": "https://raw.githubusercontent.com/Shriinivas/cmubvh/3bc9c75c481ac6e622f3c378369b293d8de9be45/Sequence-010-014/10/Data/10_06.zip",
+      "zipSha256": "7aa71675ddf880aeb1bd36661ec8f877c187cb06521b21a4e874e5887f6061cf",
+      "bvhSha256": "338ef1adcf47bfd684b3474006829e2148b1cb31f424f9010e6f418a36caad04",
+      "frames": 573,
+      "fps": 120
+    },
+    "11_01": {
+      "source": "https://raw.githubusercontent.com/Shriinivas/cmubvh/3bc9c75c481ac6e622f3c378369b293d8de9be45/Sequence-010-014/11/Data/11_01.zip",
+      "zipSha256": "3a4426a4e97f596bdc5504185214b419a1587601c9d5efcb9991294e0f8bfd9c",
+      "bvhSha256": "edbc755b10237a9eb3b51076665531766db19eb5ad9f570ffd251395ab0572bd",
+      "frames": 598,
+      "fps": 120
+    }
+  }
+}

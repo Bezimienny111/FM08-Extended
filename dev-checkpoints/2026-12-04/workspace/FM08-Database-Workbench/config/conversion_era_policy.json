@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "status": "USER_APPROVED_FOREIGN_SOURCE_ERA_PRESERVATION",
+  "decision_date": "2026-11-30",
+  "scope": "FOREIGN_DATABASE_CONVERSION_ONLY",
+  "foreign_era": "PRESERVE_SOURCE_ERA_AND_CLUB_IDENTITIES",
+  "automatic_current_uefa_cohort_import": false,
+  "infer_era_from_folder_or_format_version": false,
+  "source_season_inputs_require_explicit_review": true,
+  "existing_own_x54_modern_inputs": "UNCHANGED",
+  "user_reply": "Zachowaj epokę i kluby źródłowej bazy"
+}

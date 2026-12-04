@@ -8,3 +8,6 @@ LICENSE text eol=lf
 
 # Preserve the built backup payload byte-for-byte, including JSON and hash receipts.
 dev-snapshots/** -text !eol whitespace=cr-at-eol
+
+# Preserve exact bytes in the dated source checkpoint.
+dev-checkpoints/2026-12-04/** -text

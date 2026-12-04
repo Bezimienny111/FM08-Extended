@@ -90,3 +90,10 @@ Historical R6025 experiments, unsupported layouts and unresolved extra retiremen
 ## Non-negotiable validation
 
 Resolve source identity and references before writing; check all planned UID collisions across relevant tables; write a new output; read it independently; prove the complete inverse and preservation of unrelated data. New source values do not require rebuilding an unchanged main editor. A validated CSV or policy JSON is not itself a universal importer.
+
+
+## Paired classic and modern-UEFA data correction - 18 November 2026
+
+User-approved naming is TEST_X44 / TEST_X44EXT, then45/45EXT: one shared data-patch version, separate competition variants. Always provide explicit branch-specific sources. Native outputs now exist: classicX44 from classicX39(parent acceptedX38), enhancedX44EXT fromX43. X39 contains the approved Ravenna Ronaldinho patch; its SI acceptance is not inferred from acceptedX38. Classic was not reconstructed from enhanced data.
+
+Shared patch: Kevin1616002232 gets FirstNameKevin / LastNameSantos Lopes de Macedo / CommonNameKevin; duplicate1602001197 retires2007-01-01 with contract/roster/loan/future release. Zero new persons. Existing quick01 and quick05 were used in each separate branch. Native compressed readback PASS; each final CLIENT/SERVER COMP table is byte-identical to its own input and LANG unchanged (1332classic versus1333enhanced including99000001). Original source file hashes unchanged. SI/new-career/season remain separate PENDING results. Both manifests now explicitly record original public source, actual intermediate path, variant and paired database; inherited historical reports are not current acceptance evidence. See `FmLauncher/data/research/PLAYER_REPEATED_NAMES_20261118/correction-20261118-204301455892/PAIRED_RESULT.json` and the output BRANCH_REPORT.json files. This is a database-format application of existing quick operations, not a newly discovered engine binding; see ENGINE_MAP.

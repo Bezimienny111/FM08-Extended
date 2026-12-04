@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "decision_date": "2026-11-30",
+  "status": "USER_CONFIRMED_PARALLEL_CLOSED_LEAGUE_DIRECTION_NOT_FULL_FORMAT_SPEC",
+  "parallel_leagues": true,
+  "promotion": false,
+  "relegation": false,
+  "example_league_count": 4,
+  "example_teams_per_league": 20,
+  "example_total_clubs": 80,
+  "membership_modes_under_consideration": ["FIXED_LEAGUE_MEMBERSHIP", "DRAW_FROM_COMMON_POOL"],
+  "membership_mode_decided": null,
+  "draw_frequency": null,
+  "future_custom_cup": {
+    "planned": true,
+    "qualification_basis": "LEAGUE_FINISHING_POSITIONS",
+    "qualifying_positions": null,
+    "format": null,
+    "enabled_in_first_pilot": false,
+    "is_uefa_cup": false
+  },
+  "first_pilot_remains_one_league_twenty_approved_clubs": true,
+  "user_reply": "tzn od razu powiem, nie planujemy tu awansów i spadków. ligi byłby by stałe, ewentualnie byłyby losowania zespołów z ogólnej puli na powiedzmy 4 ligi po 20 klubów, a potem docelowo dla różnych miejsc dodatkowy puchar"
+}

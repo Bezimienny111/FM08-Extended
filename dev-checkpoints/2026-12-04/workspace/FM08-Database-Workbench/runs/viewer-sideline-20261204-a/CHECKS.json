@@ -1,0 +1,265 @@
+{
+  "result": "PASS",
+  "geometricCases": 8,
+  "nativeGoal": {
+    "file": "WEBGL_NATIVE_SHOT_1254_532388973.json",
+    "frames": 42,
+    "heldFrames": 26,
+    "sourceUnmodified": true
+  },
+  "browser": {
+    "normal": {
+      "engine": "three.js r179",
+      "benchPlayers": "[4,4]",
+      "benchBuilds": "1",
+      "benchLabels": "none",
+      "benchFacing": "pitch:+X",
+      "medicalStaff": "2",
+      "sidelineSource": "presentation",
+      "warmingPlayers": "[3,3]",
+      "unusedReserves": "[7,7]",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "native",
+      "ballWorld": "[0,-0.4868421052631579,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "132",
+      "triangles": "956466",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "assistantFlags": "[{\"grip\":[-0.3297861943543913,-0.4889981283311867,0.007455581034286469],\"flag\":[-0.3297861943543913,-0.4889981283311867,0.007455581034286469],\"tip\":[-0.3297861943543913,-0.4889981283311867,0.0013152301570934864],\"anchor\":\"right-hand\"},{\"grip\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"flag\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"tip\":[0.3297861943543913,0.1056647949978534,0.0013152301570934864],\"anchor\":\"right-hand\"}]",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "1",
+      "referee": "true",
+      "tick": "1",
+      "animations": "[{\"actor\":93686512,\"modelForward\":[0.0028268753225760995,-0.00830394626006729],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.8134727585744876,\"ballFacing\":2.8134727585744876},{\"actor\":93691192,\"modelForward\":[-0.0044475448176212245,-0.007560826189956084],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.609868586330988,\"ballFacing\":-2.609868586330988},{\"actor\":93695872,\"modelForward\":[0.00638542543731578,-0.006014406833924345],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.326282154876032,\"ballFacing\":2.326282154876032},{\"actor\":93700552,\"modelForward\":[-0.002025239338292308,-0.008534937211374705],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9086134145126903,\"ballFacing\":-2.9086134145126903},{\"actor\":93705232,\"modelForward\":[0.006824731289717623,-0.00551087927672386],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.2500856457101728,\"ballFacing\":2.2500856457101728},{\"actor\":93709912,\"modelForward\":[-0.004228704383955453,-0.00768536315424269],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.6385741731869063,\"ballFacing\":-2.6385741731869063},{\"actor\":93714592,\"modelForward\":[0.0046778163512267885,-0.007420564787377747],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.5791299983779092,\"ballFacing\":2.5791299983779092},{\"actor\":93719272,\"modelForward\":[0.0009517561079506782,-0.008720143799872444],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.032878435152128,\"ballFacing\":3.032878435152128},{\"actor\":93723952,\"modelForward\":[0.0028929777822295348,-0.008281148901632042],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.805501491724339,\"ballFacing\":2.805501491724339},{\"actor\":93728632,\"modelForward\":[-0.00022898922074808604,-0.008768940159235692],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.115484915732226,\"ballFacing\":-3.115484915732226},{\"actor\":93733312,\"modelForward\":[0.0019158446487867983,-0.00856015694138783],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.921411612094094,\"ballFacing\":2.921411612094094},{\"actor\":93794152,\"modelForward\":[0.00016642031738182313,-0.008770350726022181],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.122619598469362,\"ballFacing\":3.122619598469362},{\"actor\":93798832,\"modelForward\":[0.0032151272441831597,-0.008161476850618795],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.766321830733836,\"ballFacing\":2.766321830733836},{\"actor\":93803512,\"modelForward\":[-0.002075714710491746,-0.008522802122548866],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9026952533908905,\"ballFacing\":-2.9026952533908905},{\"actor\":93808192,\"modelForward\":[0.0016636753279821765,-0.008612719197938512],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.950777828499809,\"ballFacing\":2.950777828499809},{\"actor\":93812872,\"modelForward\":[-0.00025512428072075515,-0.008768218700560678],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.112504382701321,\"ballFacing\":-3.112504382701321},{\"actor\":93817552,\"modelForward\":[0.004540496973718165,-0.007505373728944579],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.5975295788499713,\"ballFacing\":2.5975295788499713},{\"actor\":93822232,\"modelForward\":[-0.0032080344411382876,-0.008164267426042942],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.767190740901534,\"ballFacing\":-2.767190740901534},{\"actor\":93826912,\"modelForward\":[0.0009720845450505925,-0.008717901078628335],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.030546932046943,\"ballFacing\":3.030546932046943},{\"actor\":93831592,\"modelForward\":[-0.0006053077040419184,-0.008751019949863145],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.0725326916925333,\"ballFacing\":-3.0725326916925333},{\"actor\":93836272,\"modelForward\":[0.003955856989504933,-0.007829300291728519],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.6737433886421154,\"ballFacing\":2.6737433886421154},{\"actor\":93840952,\"modelForward\":[-0.0017203169160123599,-0.008601584580061803],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9441970937399127,\"ballFacing\":-2.9441970937399127},{\"actor\":0,\"modelForward\":[1.0742515414293369e-18,0.008771929524310787],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":0,\"ballFacing\":3.141592653589793},{\"actor\":-1,\"modelForward\":[0.008771929524310787,-1.9477596256558065e-18],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":1.5707963267948966,\"ballFacing\":1.5707963267948966},{\"actor\":-2,\"modelForward\":[-0.008771929524310787,-1.9477596256558065e-18],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":4.71238898038469,\"ballFacing\":-2.630968603492156}]",
+      "ball": "[365,15,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "inNet": {
+      "engine": "three.js r179",
+      "benchPlayers": "[4,4]",
+      "benchBuilds": "1",
+      "benchLabels": "none",
+      "benchFacing": "pitch:+X",
+      "medicalStaff": "2",
+      "sidelineSource": "presentation",
+      "warmingPlayers": "[3,3]",
+      "unusedReserves": "[7,7]",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "goal-net",
+      "ballWorld": "[0,-0.5297368421052632,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "132",
+      "triangles": "956466",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "assistantFlags": "[{\"grip\":[-0.3328395764413283,-0.5024797526491034,0.009559598437523822],\"flag\":[-0.3328395764413283,-0.5024797526491034,0.009559598437523822],\"tip\":[-0.3328395764413283,-0.5024797526491034,0.0034192475603308393],\"anchor\":\"right-hand\"},{\"grip\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"flag\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"tip\":[0.3297861943543913,0.1056647949978534,0.0013152301570934864],\"anchor\":\"right-hand\"}]",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "2",
+      "referee": "true",
+      "tick": "2",
+      "animations": "[{\"actor\":93686512,\"modelForward\":[0.001589747367626427,-0.008626670904039409],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.959716911862339,\"ballFacing\":2.959716911862339},{\"actor\":93691192,\"modelForward\":[-0.0037730608862462977,-0.007919012509660128],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.6971734436886945,\"ballFacing\":-2.6971734436886945},{\"actor\":93695872,\"modelForward\":[0.0056548868104864475,-0.006705893135150732],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.4413030844308703,\"ballFacing\":2.4413030844308703},{\"actor\":93700552,\"modelForward\":[-0.0016106590246414874,-0.008622791026449394],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9570498563991787,\"ballFacing\":-2.9570498563991787},{\"actor\":93705232,\"modelForward\":[0.005522847418575795,-0.006815049814242441],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.461071428922579,\"ballFacing\":2.461071428922579},{\"actor\":93709912,\"modelForward\":[-0.0037016048017331814,-0.007952664300173943],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.7061286528160347,\"ballFacing\":-2.7061286528160347},{\"actor\":93714592,\"modelForward\":[0.004130895733804579,-0.007738375024248334],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.651436104308518,\"ballFacing\":2.651436104308518},{\"actor\":93719272,\"modelForward\":[0.0007720539124666849,-0.008737887635791626],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.0535156276278124,\"ballFacing\":3.0535156276278124},{\"actor\":93723952,\"modelForward\":[0.002501495277048034,-0.008407691059879738],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.852524933064857,\"ballFacing\":2.852524933064857},{\"actor\":93728632,\"modelForward\":[-0.0002040053038584752,-0.008769556968027113],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.1183410307793302,\"ballFacing\":-3.1183410307793302},{\"actor\":93733312,\"modelForward\":[0.001709178074662437,-0.008603804849516781],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.945551739348571,\"ballFacing\":2.945551739348571},{\"actor\":93794152,\"modelForward\":[0.00015471278876283726,-0.008770565063464754],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.123957797590933,\"ballFacing\":3.123957797590933},{\"actor\":93798832,\"modelForward\":[0.0028600578120513537,-0.008292576010577127],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.8095812652814494,\"ballFacing\":2.8095812652814494},{\"actor\":93803512,\"modelForward\":[-0.0018502464031858062,-0.008574574964799905],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9291338672022,\"ballFacing\":-2.9291338672022},{\"actor\":93808192,\"modelForward\":[0.001492759015011748,-0.008643981611651915],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.970635091426664,\"ballFacing\":2.970635091426664},{\"actor\":93812872,\"modelForward\":[-0.0002273686978048839,-0.008768982327199309],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.115677583465954,\"ballFacing\":-3.115677583465954},{\"actor\":93817552,\"modelForward\":[0.004001717556460271,-0.007805959529602554],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.668051912263055,\"ballFacing\":2.668051912263055},{\"actor\":93822232,\"modelForward\":[-0.002779684529091608,-0.008319861867735787],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.819279353051092,\"ballFacing\":-2.819279353051092},{\"actor\":93826912,\"modelForward\":[0.0008530311452853797,-0.00873035425653784],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.0442270831620513,\"ballFacing\":3.0442270831620513},{\"actor\":93831592,\"modelForward\":[-0.0005231928129776083,-0.008756312971789202],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.081936561036265,\"ballFacing\":-3.081936561036265},{\"actor\":93836272,\"modelForward\":[0.0032210941716450674,-0.008159123722365623],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.7658188488117488,\"ballFacing\":2.7658188488117488},{\"actor\":93840952,\"modelForward\":[-0.001332912739294202,-0.00867006869689638],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9891611426600444,\"ballFacing\":-2.9891611426600444},{\"actor\":0,\"modelForward\":[1.0742515414293369e-18,0.008771929524310787],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":0,\"ballFacing\":3.141592653589793},{\"actor\":-1,\"modelForward\":[0.00003415442844611592,-0.008771863032132501],\"kind\":\"movement\",\"clip\":\"movement/sprint/000_idlelevel1\",\"time\":0.2142858378285788,\"speed\":12.96997075145081,\"gaitPhase\":0.44642883878800127,\"runBlend\":1,\"facing\":3.141592653589793,\"travelHeading\":3.141592653589793,\"ballFacing\":1.7415315382701795},{\"actor\":-2,\"modelForward\":[-0.008771929524310787,-1.9477596256558065e-18],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":4.71238898038469,\"ballFacing\":-2.6774139771933476}]",
+      "ball": "[365,-65,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "afterReset": {
+      "engine": "three.js r179",
+      "benchPlayers": "[4,4]",
+      "benchBuilds": "3",
+      "benchLabels": "none",
+      "benchFacing": "pitch:+X",
+      "medicalStaff": "2",
+      "sidelineSource": "presentation",
+      "warmingPlayers": "[3,3]",
+      "unusedReserves": "[7,7]",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "native",
+      "ballWorld": "[0,-0.4868421052631579,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "131",
+      "triangles": "956454",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "assistantFlags": "[{\"grip\":[-0.3297861943543913,-0.4889981283311867,0.007455581034286469],\"flag\":[-0.3297861943543913,-0.4889981283311867,0.007455581034286469],\"tip\":[-0.3297861943543913,-0.4889981283311867,0.0013152301570934864],\"anchor\":\"right-hand\"},{\"grip\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"flag\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"tip\":[0.3297861943543913,0.1056647949978534,0.0013152301570934864],\"anchor\":\"right-hand\"}]",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "24",
+      "referee": "true",
+      "tick": "1",
+      "animations": "[{\"actor\":93686512,\"modelForward\":[0.0028268753225760995,-0.00830394626006729],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.8134727585744876,\"ballFacing\":2.8134727585744876},{\"actor\":93691192,\"modelForward\":[-0.0044475448176212245,-0.007560826189956084],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.609868586330988,\"ballFacing\":-2.609868586330988},{\"actor\":93695872,\"modelForward\":[0.00638542543731578,-0.006014406833924345],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.326282154876032,\"ballFacing\":2.326282154876032},{\"actor\":93700552,\"modelForward\":[-0.002025239338292308,-0.008534937211374705],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9086134145126903,\"ballFacing\":-2.9086134145126903},{\"actor\":93705232,\"modelForward\":[0.006824731289717623,-0.00551087927672386],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.2500856457101728,\"ballFacing\":2.2500856457101728},{\"actor\":93709912,\"modelForward\":[-0.004228704383955453,-0.00768536315424269],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.6385741731869063,\"ballFacing\":-2.6385741731869063},{\"actor\":93714592,\"modelForward\":[0.0046778163512267885,-0.007420564787377747],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.5791299983779092,\"ballFacing\":2.5791299983779092},{\"actor\":93719272,\"modelForward\":[0.0009517561079506782,-0.008720143799872444],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.032878435152128,\"ballFacing\":3.032878435152128},{\"actor\":93723952,\"modelForward\":[0.0028929777822295348,-0.008281148901632042],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.805501491724339,\"ballFacing\":2.805501491724339},{\"actor\":93728632,\"modelForward\":[-0.00022898922074808604,-0.008768940159235692],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.115484915732226,\"ballFacing\":-3.115484915732226},{\"actor\":93733312,\"modelForward\":[0.0019158446487867983,-0.00856015694138783],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.921411612094094,\"ballFacing\":2.921411612094094},{\"actor\":93794152,\"modelForward\":[0.00016642031738182313,-0.008770350726022181],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.122619598469362,\"ballFacing\":3.122619598469362},{\"actor\":93798832,\"modelForward\":[0.0032151272441831597,-0.008161476850618795],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.766321830733836,\"ballFacing\":2.766321830733836},{\"actor\":93803512,\"modelForward\":[-0.002075714710491746,-0.008522802122548866],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9026952533908905,\"ballFacing\":-2.9026952533908905},{\"actor\":93808192,\"modelForward\":[0.0016636753279821765,-0.008612719197938512],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.950777828499809,\"ballFacing\":2.950777828499809},{\"actor\":93812872,\"modelForward\":[-0.00025512428072075515,-0.008768218700560678],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.112504382701321,\"ballFacing\":-3.112504382701321},{\"actor\":93817552,\"modelForward\":[0.004540496973718165,-0.007505373728944579],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.5975295788499713,\"ballFacing\":2.5975295788499713},{\"actor\":93822232,\"modelForward\":[-0.0032080344411382876,-0.008164267426042942],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.767190740901534,\"ballFacing\":-2.767190740901534},{\"actor\":93826912,\"modelForward\":[0.0009720845450505925,-0.008717901078628335],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.030546932046943,\"ballFacing\":3.030546932046943},{\"actor\":93831592,\"modelForward\":[-0.0006053077040419184,-0.008751019949863145],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.0725326916925333,\"ballFacing\":-3.0725326916925333},{\"actor\":93836272,\"modelForward\":[0.003955856989504933,-0.007829300291728519],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.6737433886421154,\"ballFacing\":2.6737433886421154},{\"actor\":93840952,\"modelForward\":[-0.0017203169160123599,-0.008601584580061803],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9441970937399127,\"ballFacing\":-2.9441970937399127},{\"actor\":0,\"modelForward\":[1.0742515414293369e-18,0.008771929524310787],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":0,\"ballFacing\":3.141592653589793},{\"actor\":-1,\"modelForward\":[0.008771929524310787,-1.9477596256558065e-18],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":1.5707963267948966,\"ballFacing\":1.5707963267948966},{\"actor\":-2,\"modelForward\":[-0.008771929524310787,-1.9477596256558065e-18],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":4.71238898038469,\"ballFacing\":-2.630968603492156}]",
+      "ball": "[365,15,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "afterSub": {
+      "engine": "three.js r179",
+      "benchPlayers": "[3,4]",
+      "benchBuilds": "2",
+      "benchLabels": "none",
+      "benchFacing": "pitch:+X",
+      "medicalStaff": "2",
+      "sidelineSource": "presentation",
+      "warmingPlayers": "[3,3]",
+      "unusedReserves": "[6,7]",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "native",
+      "ballWorld": "[0,-0.4868421052631579,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "132",
+      "triangles": "956306",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "assistantFlags": "[{\"grip\":[-0.33120439981691824,-0.48055309423677744,0.010048768971882059],\"flag\":[-0.33120439981691824,-0.48055309423677744,0.010048768971882059],\"tip\":[-0.33120439981691824,-0.48055309423677744,0.003908418094689076],\"anchor\":\"right-hand\"},{\"grip\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"flag\":[0.3297861943543913,0.1056647949978534,0.007455581034286469],\"tip\":[0.3297861943543913,0.1056647949978534,0.0013152301570934864],\"anchor\":\"right-hand\"}]",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "4",
+      "referee": "true",
+      "tick": "4",
+      "animations": "[{\"actor\":93691192,\"modelForward\":[-0.004447540771898621,-0.007560828569791456],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.609868586330988,\"ballFacing\":-2.609868586330988},{\"actor\":93695872,\"modelForward\":[0.0063854211973904335,-0.006014411335400347],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.326282154876032,\"ballFacing\":2.326282154876032},{\"actor\":93700552,\"modelForward\":[-0.0020252368045587054,-0.008534937812599229],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9086134145126903,\"ballFacing\":-2.9086134145126903},{\"actor\":93705232,\"modelForward\":[0.006824724163438813,-0.005510888101971373],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.2500856457101728,\"ballFacing\":2.2500856457101728},{\"actor\":93709912,\"modelForward\":[-0.004228701201905681,-0.007685364905095706],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.6385741731869063,\"ballFacing\":-2.6385741731869063},{\"actor\":93714592,\"modelForward\":[0.0046778130627076996,-0.007420566860411439],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.5791299983779092,\"ballFacing\":2.5791299983779092},{\"actor\":93719272,\"modelForward\":[0.0009517550049833785,-0.008720143920255236],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.032878435152128,\"ballFacing\":3.032878435152128},{\"actor\":93723952,\"modelForward\":[0.0028929753955539124,-0.008281149735404798],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.805501491724339,\"ballFacing\":2.805501491724339},{\"actor\":93728632,\"modelForward\":[-0.0002289890672470943,-0.008768940163244166],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.115484915732226,\"ballFacing\":-3.115484915732226},{\"actor\":93733312,\"modelForward\":[0.0019158433822737693,-0.008560157224845408],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.921411612094094,\"ballFacing\":2.921411612094094},{\"actor\":93794152,\"modelForward\":[0.0001664202454491708,-0.008770350727387124],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.122619598469362,\"ballFacing\":3.122619598469362},{\"actor\":93798832,\"modelForward\":[0.0032151250802791758,-0.008161477703065486],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.766321830733836,\"ballFacing\":2.766321830733836},{\"actor\":93803512,\"modelForward\":[-0.002075713329441541,-0.008522802458901297],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9026952533908905,\"ballFacing\":-2.9026952533908905},{\"actor\":93808192,\"modelForward\":[0.0016636742797727724,-0.008612719400415749],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.950777828499809,\"ballFacing\":2.950777828499809},{\"actor\":93812872,\"modelForward\":[-0.00025512411019212644,-0.00876821870552246],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.112504382701321,\"ballFacing\":-3.112504382701321},{\"actor\":93817552,\"modelForward\":[0.004540493729669015,-0.007505375691483515],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.5975295788499713,\"ballFacing\":2.5975295788499713},{\"actor\":93822232,\"modelForward\":[-0.0032080318346942344,-0.008164268450208114],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.767190740901534,\"ballFacing\":-2.767190740901534},{\"actor\":93826912,\"modelForward\":[0.0009720838140946418,-0.008717901160133126],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":3.030546932046943,\"ballFacing\":3.030546932046943},{\"actor\":93831592,\"modelForward\":[-0.0006053071996668261,-0.008751019984750738],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-3.0725326916925333,\"ballFacing\":-3.0725326916925333},{\"actor\":93836272,\"modelForward\":[0.003955852571204097,-0.007829302524131585],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.6737433886421154,\"ballFacing\":2.6737433886421154},{\"actor\":93840952,\"modelForward\":[-0.0017203145455543859,-0.008601585054153059],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":-2.9441970937399127,\"ballFacing\":-2.9441970937399127},{\"actor\":0,\"modelForward\":[1.0742515414293369e-18,0.008771929524310787],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":0,\"ballFacing\":3.141592653589793},{\"actor\":-1,\"modelForward\":[1.6911130293258033e-7,0.008771929522680664],\"kind\":\"movement\",\"clip\":\"movement/walk/000_accel\",\"time\":0.4285716756571576,\"speed\":1.9928479658991947,\"gaitPhase\":0.8928576775760025,\"runBlend\":0,\"facing\":0,\"travelHeading\":0,\"ballFacing\":1.5707963267948966},{\"actor\":-2,\"modelForward\":[-0.008771929524310787,-1.9477596256558065e-18],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":4.71238898038469,\"ballFacing\":-2.630968603492156},{\"actor\":93737992,\"modelForward\":[0.006670715404509449,-0.0056963412443002065],\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0,\"facing\":2.2775690329267113,\"ballFacing\":2.2775690329267113}]",
+      "ball": "[365,15,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "cachedBenches": true,
+    "slow": {
+      "actor": 93686512,
+      "modelForward": [
+        0.008771929524310787,
+        -1.9477596256558065e-18
+      ],
+      "kind": "movement",
+      "clip": "movement/walk/000_accel",
+      "time": 0.2321556277579357,
+      "speed": 1.9999983369425618,
+      "gaitPhase": 0.4836575686396218,
+      "runBlend": 0,
+      "facing": 1.5707963267948966,
+      "travelHeading": 1.5707963267948966,
+      "ballFacing": 2.952393631489825
+    },
+    "fast": {
+      "actor": 93686512,
+      "modelForward": [
+        0.008771929524310787,
+        -1.9477596256558065e-18
+      ],
+      "kind": "movement",
+      "clip": "movement/sprint/000_idlelevel1",
+      "time": 0.440000828604387,
+      "speed": 13.999988358597932,
+      "gaitPhase": 0.9166684134149419,
+      "runBlend": 1,
+      "facing": 1.5707963267948966,
+      "travelHeading": 1.5707963267948966,
+      "ballFacing": -2.52944015664471
+    },
+    "pausedPhase": 0.9166684134149419,
+    "slideStart": {
+      "actor": 93686512,
+      "modelForward": [
+        0.008771929524310787,
+        -1.9477596256558065e-18
+      ],
+      "kind": "slide",
+      "clip": "sliding/sprint/000",
+      "time": 0,
+      "speed": 13.999998424507554,
+      "gaitPhase": 0.33333532961707646,
+      "runBlend": 1,
+      "facing": 1.5707963267948966,
+      "travelHeading": 1.5707963267948966,
+      "ballFacing": -2.4364813054753616,
+      "pose": [
+        [
+          0.06866670786200783,
+          -0.40512830405527683,
+          0.0017836651712374008
+        ],
+        [
+          0.07048158204540325,
+          -0.40326071632983973,
+          0.0009583102994452429
+        ],
+        [
+          0.07289969215973857,
+          -0.4043859655170141,
+          0.013040386529159289
+        ]
+      ]
+    },
+    "slideEnd": {
+      "actor": 93686512,
+      "modelForward": [
+        0.008771929524310787,
+        -1.9477596256558065e-18
+      ],
+      "kind": "slide",
+      "clip": "sliding/sprint/000",
+      "time": 0.5625,
+      "speed": 13.999999996094745,
+      "gaitPhase": 0.58333607822348,
+      "runBlend": 1,
+      "facing": 1.5707963267948966,
+      "travelHeading": 1.5707963267948966,
+      "ballFacing": -2.2272837185083536,
+      "pose": [
+        [
+          0.11460135256510552,
+          -0.4055114009164372,
+          0.0012214978846174793
+        ],
+        [
+          0.11391019450394696,
+          -0.40087454047057064,
+          0.0010848897247526894
+        ],
+        [
+          0.10466303332266493,
+          -0.40478630111754565,
+          0.005349456142872804
+        ]
+      ]
+    },
+    "recovered": {
+      "actor": 93686512,
+      "modelForward": [
+        -0.006948604961998748,
+        -0.005353843167441653
+      ],
+      "kind": "movement",
+      "clip": "movement/idle/000_idlelevel1",
+      "time": 0.23250089585781097,
+      "speed": 0,
+      "gaitPhase": 0,
+      "runBlend": 0,
+      "facing": -2.2272837185083536,
+      "ballFacing": -2.2272837185083536
+    },
+    "cycles": [
+      {
+        "name": "movement/sprint/000_idlelevel1",
+        "sourceDuration": 0.23999999463558197,
+        "cycleDuration": 0.47999998927116394,
+        "seam": 0
+      },
+      {
+        "name": "movement/walk/000_accel",
+        "sourceDuration": 0.23999999463558197,
+        "cycleDuration": 0.47999998927116394,
+        "seam": 0
+      }
+    ],
+    "cameraOnlyNoPoseChange": true,
+    "glError": 0,
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "pageErrors": []
+}

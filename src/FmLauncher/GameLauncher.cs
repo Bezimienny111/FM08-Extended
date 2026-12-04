@@ -15,12 +15,19 @@ public sealed class GameLauncher : IDisposable
     private long nextRuleAudit;
     private TeamTalkUiController? teamTalk;
     private string teamTalkStatus="";
+    private UefaPrivateProgram.OwnedSession? modernSession;
+    private Thread? modernMonitor;
+    private Exception? modernMonitorFailure;
+    private bool modernFailureReported, standardFeaturesFaulted;
+    internal bool MustKeepControllerAlive => modernSession is not null
+        && (process is not null && !process.HasExited || modernMonitor?.IsAlive == true);
     internal AppliedRuleSnapshot? AppliedRules { get; private set; }
     internal bool RuleDisplayReady { get; private set; }
-    public bool IsRunning => process is not null && !process.HasExited;
+    public bool IsRunning => process is not null && !process.HasExited || MustKeepControllerAlive;
     public bool IsDisplayReady => display is null || display.Ready;
     internal IntPtr GameWindow => display?.Window ?? IntPtr.Zero;
     internal int GameProcessId => process?.Id ?? 0;
+    internal DisplayMode? ViewerDisplayMode => display is { Ready: true } ? display.Mode : null;
     internal Resolution? RenderResolution => display?.RenderResolution;
     internal PaStatistics? PaStatistics { get; private set; }
     internal PanelStatistics? PanelStatistics { get; private set; }
@@ -32,8 +39,36 @@ public sealed class GameLauncher : IDisposable
     public void Launch(string path) => Launch(path, null);
 
     public void Launch(LauncherConfiguration config, Localizer? localizer = null)
+        => LaunchConfigured(config, localizer, null, null);
+
+    // Explicit internal delivery path until the complete GUI package is ready.
+    // Catalog validation precedes any child; all ordinary patches and UEFA
+    // consumers share this launcher's ONE newly created suspended helper.
+    internal void LaunchPreparedUefa(LauncherConfiguration config, string deployment,
+        string catalog, string catalogHash, string databaseRoot, string rulesHash, Localizer? localizer = null)
+    {
+        if (!config.ModernUefaEnabled) throw new LauncherException("ModernUefaBackendUnavailable");
+        var selection = GameDatabaseCatalog.Read(catalog, catalogHash, databaseRoot, true, rulesHash);
+        if (selection.XmlPaths.Count == 0) throw new LauncherException("ModernUefaNoCompatibleDatabase");
+        LaunchConfigured(config, localizer, deployment, selection);
+    }
+
+    internal void LaunchPreparedClassic(LauncherConfiguration config, string catalog,
+        string catalogHash, string databaseRoot, Localizer? localizer = null)
+    {
+        if (config.ModernUefaEnabled) throw new LauncherException("ModernUefaBackendUnavailable");
+        var selection = GameDatabaseCatalog.Read(catalog, catalogHash, databaseRoot, false, null);
+        LaunchConfigured(config, localizer, null, selection);
+    }
+
+    private void LaunchConfigured(LauncherConfiguration config, Localizer? localizer,
+        string? modernDeployment, GameDatabaseCatalog.Selection? databaseSelection)
     {
         ConfigurationValidator.Validate(config);
+        // Do not silently start classic FM when a saved whole-module request
+        // cannot yet be fulfilled by this build. Storage remains compatible.
+        if (config.ModernUefaEnabled != (modernDeployment is not null && databaseSelection?.Mode == "EXT"))
+            throw new LauncherException("ModernUefaBackendUnavailable");
         if (config.DisplayOverride)
             ConfigurationValidator.ValidateDisplay(config, DisplayService.Detect(config.DisplayMode));
         var settings = config.DisplayOverride
@@ -60,13 +95,16 @@ public sealed class GameLauncher : IDisposable
         Launch(config.GamePath, config.MatchRulesEnabled ? config.Rules : null, settings, config.PaEnabled ? PaGrowthPolicy.Default : null, panels,
             config.LeagueDiagnosticsEnabled || config.LeagueChangesEnabled, config.AgingDelayEnabled,
             config.LeagueChangesEnabled, profileOptions, config.PanelInformationEnabled,
-            config.TeamTalkReactionsEnabled,talkLanguage?.Code=="pl");
+            config.TeamTalkReactionsEnabled,talkLanguage?.Code=="pl",modernDeployment,databaseSelection,
+            config.NewgenPositionalShapingEnabled);
     }
 
     private void Launch(string path, IReadOnlyList<RuleSettings>? rules, DisplayLaunchSettings? settings = null,
         PaGrowthPolicy? paPolicy = null, Localizer? panels = null, bool leagueDiagnostics = false, bool agingDelay = false,
         bool leagueChanges = false, PlayerProfilePanelOptions? profileOptions = null, bool legacyPanelInformation = true,
-        bool teamTalkEnabled = false,bool teamTalkPolish = false)
+        bool teamTalkEnabled = false,bool teamTalkPolish = false,
+        string? modernDeployment = null, GameDatabaseCatalog.Selection? databaseSelection = null,
+        bool newgenEnabled = false)
     {
         if (IsRunning) throw new LauncherException("AlreadyRunning");
         Release();
@@ -106,56 +144,72 @@ public sealed class GameLauncher : IDisposable
                     throw new LauncherException("AlreadyRunning");
             }
             finally { foreach (var candidate in candidates) candidate.Dispose(); }
-            if (teamTalkEnabled || agingDelay || leagueDiagnostics || panels is not null || settings is not null || paPolicy is not null
+            if (modernDeployment is not null)
+            {
+                if (databaseSelection is not { Mode: "EXT" } || databaseSelection.XmlPaths.Count == 0)
+                    throw new LauncherException("ModernUefaBackendUnavailable");
+                using var verified = MatchRulePatch.OpenVerifiedGame(path, out var imageHash);
+                using var intake = newgenEnabled ? NewgenNativeModule.Open(imageHash) : null;
+                SuspendedGameProcess? prepared = null;
+                modernSession = UefaPrivateProgram.Start(modernDeployment, helper =>
+                {
+                    prepared = helper as SuspendedGameProcess
+                        ?? throw new InvalidDataException("UEFA owner loaded a different ordinary-feature helper");
+                    talkData = InstallStandardFeatures(prepared, verified, imageHash, rules, effectiveRules,
+                        settings, paPolicy, panels, leagueDiagnostics, agingDelay, leagueChanges,
+                        profileOptions, legacyPanelInformation, teamTalkEnabled, teamTalkPolish, sharedUefaLoad: true);
+                }, dpiAware: settings is not null, prepareNativeEntry: owner =>
+                {
+                    owner.AssertOriginal(GameDatabaseFilterPatch.EnumerationCall, GameDatabaseFilterPatch.EnumerationOriginal.ToArray());
+                    owner.AssertOriginal(GameDatabaseFilterPatch.PreferredCall, GameDatabaseFilterPatch.PreferredOriginal.ToArray());
+                    _ = GameDatabaseFilterPatch.Install(databaseSelection.XmlPaths, owner.Read, owner.Write, owner.Allocate,
+                        owner.Protect, owner.Flush, owner.Install);
+                }, loadObservers: () => prepared is null ? default
+                    : (prepared.LeagueLoadBeginObserver, prepared.LeagueLoadReturnObserver),
+                    argumentsOverride: settings is null ? "" : GameDisplayPatch.Arguments(settings.Mode),
+                    intakeModule: intake?.Name);
+                process = modernSession.Process;
+                var session = modernSession;
+                var ownedGame = process;
+                modernMonitor = new Thread(() =>
+                {
+                    try { session.Run(); }
+                    catch (Exception error)
+                    {
+                        Interlocked.Exchange(ref modernMonitorFailure, error);
+                        // Retain the session; the user closes a blocked game.
+                        // No retry, attachment, shutdown or silent abandonment.
+                        while (!ownedGame.HasExited) Thread.Sleep(100);
+                    }
+                }) { Name = "FM08 UEFA session monitor", IsBackground = true };
+                modernMonitor.Start();
+                if (talkData != 0) teamTalk = new TeamTalkUiController(process, talkData, teamTalkPolish);
+            }
+            else if (databaseSelection is not null || teamTalkEnabled || agingDelay || leagueDiagnostics || panels is not null || settings is not null || paPolicy is not null || newgenEnabled
                 || Enum.GetValues<RuleLimit>().Any(effectiveRules.HasOverrides))
             {
                 using var verified = MatchRulePatch.OpenVerifiedGame(path, out var imageHash);
+                using var intake = newgenEnabled ? NewgenNativeModule.Open(imageHash) : null;
                 // Panel readiness was checked without writing skins before process creation.
-                using var suspended = new SuspendedGameProcess(path,
+                var suspended = new SuspendedGameProcess(path,
                     settings is null ? null : GameDisplayPatch.Arguments(settings.Mode), dpiAware: settings is not null);
-                if (rules is not null)
+                try
                 {
-                    AppliedRules = suspended.ApplyRuleLimits(effectiveRules, verified,
-                        suspended.CreateRuleSession(imageHash), LaunchJournal.Rule);
-                    ruleDisplayInstallation = suspended.ApplyRuleDisplay(AppliedRules, verified, imageHash);
-                    RuleDisplayReady = ruleDisplayInstallation is not null;
-                    if (Enum.GetValues<RuleLimit>().Any(effectiveRules.HasOverrides))
-                        LaunchJournal.Add(RuleDisplayReady ? "LaunchLogRulesDisplayVerified" : "LaunchLogRulesDisplayUnsupported");
+                    if (databaseSelection is not null) _ = suspended.ApplyDatabaseSelection(databaseSelection, verified, imageHash);
+                    talkData = InstallStandardFeatures(suspended, verified, imageHash, rules, effectiveRules,
+                        settings, paPolicy, panels, leagueDiagnostics, agingDelay, leagueChanges,
+                        profileOptions, legacyPanelInformation, teamTalkEnabled, teamTalkPolish);
+                    uint intakeState = intake is null ? 0 : suspended.ArmNewgen(intake.Name);
+                    process = suspended.Resume();
+                    if (intakeState != 0) suspended.CompleteNewgenStartup(process, intakeState);
+                    if (talkData != 0) teamTalk = new TeamTalkUiController(process, talkData, teamTalkPolish);
                 }
-                if (agingDelay) suspended.ApplyAgingDelay(verified);
-                if (settings is not null) display = new GameDisplayController(suspended.ApplyDisplay(settings, verified), settings);
-                if (paPolicy is not null)
+                catch (Exception error)
                 {
-                    paState = suspended.ApplyPaGrowth(paPolicy, verified);
-                    PaStatistics = new PaStatistics(0, 0, 0);
+                    throw new LauncherException("IntegrationError", "FM PID " + suspended.ProcessId,
+                        error.Message + "; close this fresh process manually if it remains open");
                 }
-                if (panels is not null)
-                {
-                    panelState = suspended.ApplyPanelInformation(verified, panels, profileOptions, legacyPanelInformation);
-                    PanelStatistics = new PanelStatistics(0, 0, 0, 0);
-                }
-                if(teamTalkEnabled)
-                {
-                    talkData=suspended.ApplyTeamTalkUi(verified,teamTalkPolish);
-                    LaunchJournal.Add("LaunchLogTeamTalkInstalled");
-                }
-                if (leagueDiagnostics)
-                {
-                    var state = suspended.ApplyLeagueDiagnostics(verified, leagueChanges);
-                    LeagueDiagnostics.Begin(state,
-                        (address, size) => SuspendedGameProcess.ReadMemory(
-                            (process ?? throw new LauncherException("LeagueGameRequired")).SafeHandle, address, size),
-                        Path.Combine(AppContext.BaseDirectory, "league-diagnostics"), suspended.ProcessId);
-                    if (leagueChanges)
-                        LeagueChanges.Begin(suspended.LeagueChangesState,
-                            (address, size) => SuspendedGameProcess.ReadMemory(
-                                (process ?? throw new LauncherException("LeagueGameRequired")).SafeHandle, address, size),
-                            (address, bytes) => SuspendedGameProcess.WriteMemory(
-                                (process ?? throw new LauncherException("LeagueGameRequired")).SafeHandle, address, bytes),
-                            LeagueDiagnostics, Path.Combine(AppContext.BaseDirectory, "league-changes"), suspended.ProcessId);
-                }
-                process = suspended.Resume();
-                if(talkData!=0)teamTalk=new TeamTalkUiController(process,talkData,teamTalkPolish);
+                finally { suspended.ReleaseHandlesOnly(); }
             }
             else
             {
@@ -182,11 +236,68 @@ public sealed class GameLauncher : IDisposable
         }
     }
 
+    // Shared preparation for one fresh suspended child. This method does not
+    // create, resume, attach to, close or terminate a game. The owning start
+    // path releases entry only after every selected module has been armed.
+    private uint InstallStandardFeatures(SuspendedGameProcess suspended, FileStream verified, string imageHash,
+        IReadOnlyList<RuleSettings>? rules, EffectiveRulePolicy effectiveRules,
+        DisplayLaunchSettings? settings, PaGrowthPolicy? paPolicy, Localizer? panels,
+        bool leagueDiagnostics, bool agingDelay, bool leagueChanges,
+        PlayerProfilePanelOptions? profileOptions, bool legacyPanelInformation,
+        bool teamTalkEnabled, bool teamTalkPolish, bool sharedUefaLoad = false)
+    {
+        uint talkData = 0;
+        suspended.ApplyTransferRefreshGuard(verified);
+        if (rules is not null)
+        {
+            AppliedRules = suspended.ApplyRuleLimits(effectiveRules, verified,
+                suspended.CreateRuleSession(imageHash), LaunchJournal.Rule);
+            ruleDisplayInstallation = suspended.ApplyRuleDisplay(AppliedRules, verified, imageHash);
+            RuleDisplayReady = ruleDisplayInstallation is not null;
+            if (Enum.GetValues<RuleLimit>().Any(effectiveRules.HasOverrides))
+                LaunchJournal.Add(RuleDisplayReady ? "LaunchLogRulesDisplayVerified" : "LaunchLogRulesDisplayUnsupported");
+        }
+        if (agingDelay) suspended.ApplyAgingDelay(verified);
+        if (settings is not null) display = new GameDisplayController(suspended.ApplyDisplay(settings, verified), settings);
+        if (paPolicy is not null)
+        {
+            paState = suspended.ApplyPaGrowth(paPolicy, verified);
+            PaStatistics = new PaStatistics(0, 0, 0);
+        }
+        if (panels is not null)
+        {
+            panelState = suspended.ApplyPanelInformation(verified, panels, profileOptions, legacyPanelInformation);
+            PanelStatistics = new PanelStatistics(0, 0, 0, 0);
+        }
+        if(teamTalkEnabled)
+        {
+            talkData=suspended.ApplyTeamTalkUi(verified,teamTalkPolish);
+            LaunchJournal.Add("LaunchLogTeamTalkInstalled");
+        }
+        if (leagueDiagnostics)
+        {
+            var state = suspended.ApplyLeagueDiagnostics(verified, leagueChanges, sharedUefaLoad);
+            LeagueDiagnostics.Begin(state,
+                (address, size) => SuspendedGameProcess.ReadMemory(
+                    (process ?? throw new LauncherException("LeagueGameRequired")).SafeHandle, address, size),
+                Path.Combine(AppContext.BaseDirectory, "league-diagnostics"), suspended.ProcessId);
+            if (leagueChanges)
+                LeagueChanges.Begin(suspended.LeagueChangesState,
+                    (address, size) => SuspendedGameProcess.ReadMemory(
+                        (process ?? throw new LauncherException("LeagueGameRequired")).SafeHandle, address, size),
+                    (address, bytes) => SuspendedGameProcess.WriteMemory(
+                        (process ?? throw new LauncherException("LeagueGameRequired")).SafeHandle, address, bytes),
+                    LeagueDiagnostics, Path.Combine(AppContext.BaseDirectory, "league-changes"), suspended.ProcessId);
+        }
+        return talkData;
+    }
+
     public bool CheckExited()
     {
         if (process is null) return false;
         if (process.HasExited)
         {
+            if (modernMonitor?.IsAlive == true) return false;
             var startupFailed = display is not null && !display.HasInitialized;
             var exitCode = process.ExitCode;
             LaunchJournal.Add("LaunchLogExited", exitCode);
@@ -194,6 +305,16 @@ public sealed class GameLauncher : IDisposable
             if (startupFailed) throw new LauncherException("DisplayStartupExited", exitCode);
             return true;
         }
+        string? modernProblem = modernSession?.Problem
+            ?? Volatile.Read(ref modernMonitorFailure)?.GetBaseException().Message;
+        if (!modernFailureReported && modernProblem is not null)
+        {
+            modernFailureReported = true;
+            var error = new LauncherException("IntegrationError", "UEFA monitor", modernProblem);
+            LaunchJournal.Failed(error);
+            throw error;
+        }
+        if (standardFeaturesFaulted) return false;
         UpdateAppliedRules();
         if(teamTalk is not null)
         {
@@ -252,6 +373,14 @@ public sealed class GameLauncher : IDisposable
             }
             catch (LauncherException ex)
             {
+                if (modernSession is not null)
+                {
+                    // A diagnostic/display fault cannot close FM or discard
+                    // the independent UEFA persistence monitor.
+                    standardFeaturesFaulted = true;
+                    LaunchJournal.Failed(ex);
+                    throw;
+                }
                 try
                 {
                     if (!process.HasExited)
@@ -308,9 +437,16 @@ public sealed class GameLauncher : IDisposable
 
     private void Release()
     {
+        if (MustKeepControllerAlive) return;
         teamTalk?.Dispose();teamTalk=null;teamTalkStatus="";
+        // The owned UEFA session and ordinary launcher borrow the SAME Process
+        // wrapper. Stop every ordinary consumer while that wrapper is valid;
+        // owner.Dispose closes it, so HasExited must never be read afterwards.
         LeagueChanges.End(process is not null && !process.HasExited);
         LeagueDiagnostics.End();
+        modernSession?.Dispose(); modernSession = null;
+        modernMonitor = null; modernMonitorFailure = null;
+        modernFailureReported = standardFeaturesFaulted = false;
         process?.Dispose();
         process = null;
         display = null;

@@ -1,0 +1,24 @@
+{
+  "Status": "INTERNAL_CONVERTER_FUTURE_SCOPE_RECORDED_CURRENT_SPONSOR_REVIEW_ONLY",
+  "Documents": [
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\13_RESEARCH_BACKLOG.md",
+      "Mirror": "J:\\FM08dev\\documentation\\13_RESEARCH_BACKLOG.md",
+      "SHA256": "71ab1c1676896ab37414f6b1a468349ba78cb292bbf46e24f260510167e2c111"
+    },
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\SESSION_CHECKPOINT_20261127_RESUME.md",
+      "Mirror": "J:\\FM08dev\\documentation\\SESSION_CHECKPOINT_20261127_RESUME.md",
+      "SHA256": "ccc161f8dab376643ee7d53b5f680dd5fd835cac853341011532509007271ce6"
+    },
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\ENGINE_MAP.md",
+      "Mirror": "J:\\FM08dev\\documentation\\ENGINE_MAP.md",
+      "SHA256": "59194866cef949cd181ec6185a9858610b936d418c07af4cbf67c9ba51448e40"
+    }
+  ],
+  "ConverterImplemented": false,
+  "PublicToolRequested": false,
+  "DatabaseImport": false,
+  "RuntimeAction": false
+}

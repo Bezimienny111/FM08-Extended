@@ -1,0 +1,1208 @@
+{
+  "schema": 1,
+  "plan": "FmLauncher/documentation/DATABASE_WORK_PACKAGES_20261130.md",
+  "stages": {
+    "A01": {
+      "status": "FIRST_READONLY_SNAPSHOT_PASS",
+      "evidence": "runs/20261130T080851Z-a5e6ac1a/sources.json",
+      "scope": "Both current SERVER hashes match post-SI evidence; other files pinned only, no new whole-database acceptance",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A01",
+        "title": "Rejestr baz źródłowych",
+        "section_sha256": "a1d3b5cee9d9bcad001d9d5b81fc76efc7a9869c1cc74b2f77067c76d91cabc8",
+        "requirements": [
+          "- Wejście: checkpoint, manifesty i zatwierdzone wyniki poprzednich prób. Wybrać konkretną parę źródeł, nie najwyższy numer katalogu.",
+          "- Prace: zapisać identyfikator linii bazy, wariant, ścieżkę, wersję, hashe, rodzica oraz oddzielne statusy SI/FM. Określić, czy pliki po SI różnią się od dawnych manifestów.",
+          "- Wynik: rejestr podstaw z jednoznacznym wskazaniem CLASSIC i EXT. Zapisy kariery pozostają osobną kategorią.",
+          "- Odbiór: obie podstawy istnieją i przechodzą kontrolę; brak dowodu akceptacji jest jawny. Nie zamieniać podstaw w razie problemu bez odnotowania decyzji."
+        ]
+      }
+    },
+    "A02": {
+      "status": "INITIAL_CATALOGUE_IMPLEMENTED",
+      "scope": "85catalogued components;transitive binary/full legacy audit remain",
+      "evidence": "runs/20261130T080851Z-a5e6ac1a/tools.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A02",
+        "title": "Inwentaryzacja rzeczywiście używanych narzędzi",
+        "section_sha256": "2fe70f31b8995a15c6daf20433bdc963bff445a8d04827443bf1c8f64590d676",
+        "requirements": [
+          "- Wejście: operations/quick, edytor, wykonawcy importów, eksportery, narzędzia sponsorów/reputacji i przygotowania UEFA.",
+          "- Prace: znaleźć rzeczywiste punkty wejścia, helpery, binaria, komendy builda i dowody. Sprawdzić skutki uboczne oraz obecność niedozwolonego kasowania także w wywoływanych skryptach.",
+          "- Wynik: katalog z polami: operacja, plik, wersja/hash, schemat, obsługiwany format, zapis/odczyt, dowód, ograniczenia i zalecany zamiennik starej wersji.",
+          "- Odbiór: każde zadanie bieżącego zakresu wskazuje jeden kanoniczny wykonawca albo jawna luka. Historyczne pliki zostają na miejscu."
+        ]
+      }
+    },
+    "A03": {
+      "status": "OPERATOR_RULES_SAVED",
+      "scope": "Read-only and isolated technical paired writers;production admission pending",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A03",
+        "title": "Instrukcja wyboru i używania narzędzi",
+        "section_sha256": "d3da7e5fc9e74bf0f0dfba96eb3591f84fbabcd0044db6b2debe2518ea6f61d3",
+        "requirements": [
+          "- Zależność: A01–A02.",
+          "- Prace: przygotować krótką tabelę „potrzeba → komenda → wymagane dane → sprawdzenie”; ustalić jawne source/output, zasady dwóch gałęzi i obsługi błędu. Starszy przykład nie może nadpisać aktualnej decyzji.",
+          "- Wynik: instrukcja operacyjna dla agenta oraz propozycja odsyłacza w AGENTS.md. Stare procedury zachowują historię, ale mają czytelny aktualny punkt wejścia.",
+          "- Odbiór: przejść instrukcję dla transferu, wypożyczenia i zmiany nazwy bez poszukiwania nowego adaptera. Nie wykonywać fikcyjnych zmian w bazie produkcyjnej."
+        ]
+      }
+    },
+    "A04": {
+      "status": "STARTED",
+      "scope": "Snapshot timings; native writer benchmark pending",
+      "first_snapshot_seconds": 0.8078,
+      "relation_preview_seconds": {
+        "csv": 3.1975,
+        "indexed": 0.5014,
+        "scope": "One actual Kevin lookup with source validation; not an FM simulation benchmark"
+      },
+      "batched_relation_seconds": {
+        "separate": 5.6777,
+        "batch": 0.4736,
+        "requests": 12,
+        "scope": "Same actual X54 requests and pinned source validation; not FM simulation",
+        "evidence": "runs/BATCH_RELATION_PERFORMANCE_20261130.json"
+      },
+      "source_model_timings": {
+        "evidence": "runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json",
+        "each_source": {
+          "CLASSIC": {
+            "cold_seconds": 5.3868,
+            "warm_load_seconds": 0.9313
+          },
+          "EXT": {
+            "cold_seconds": 5.7436,
+            "warm_load_seconds": 0.9339
+          }
+        },
+        "scope": "Actual source model rebuild versus hash-revalidated process cache;not FM simulation",
+        "cache_max_bytes": 67108864
+      },
+      "destination_binding_timings": {
+        "evidence": "runs/TRANSFER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+        "cold_warm_seconds": [
+          13.4038,
+          1.4818
+        ],
+        "paired_full_regression_seconds": 278.977,
+        "scope": "Current source validation included;not FM simulation or production throughput"
+      },
+      "queue_receipt_validation": {
+        "evidence": "runs/IDENTITY_REGISTRY_REVISION_DELIVERY_20261201.json",
+        "actions": 5000,
+        "previous_seconds": 2.691471099969931,
+        "current_seconds": 0.31714269996155053,
+        "scope": "Same isolated queue/source checks;not FM simulation or total import time"
+      },
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A04",
+        "title": "Pomiar kosztu obecnego procesu",
+        "section_sha256": "299219b0a97d04ece3e82a991a413294361fbc5e30fe0bb50baab258a8af5007",
+        "requirements": [
+          "- Zależność: A02; użyć kontrolowanych nowych kopii/eksportów po rozpoczęciu implementacji.",
+          "- Prace: zmierzyć odczyt, kompilację, indeksację, zapis, kompresję, walidację, rozmiary i pamięć szczytową. Oddzielić pierwsze wykonanie od wykonania z cache.",
+          "- Wynik: tabela kosztów dla tego samego zakresu danych. Wskazać dwa lub trzy dominujące koszty.",
+          "- Odbiór: porównanie ma tę samą bazę i operacje. Nie uznawać krótszego czasu dzięki pominięciu walidacji za optymalizację."
+        ]
+      }
+    },
+    "A05": {
+      "status": "PLAYER_INDEX_SCHEMA2_REAL_X54_PASS_GLOBAL_PERSON_SCOPE_PENDING",
+      "evidence": "runs/PLAYER_INDEX_LOOKUP_20261130.json",
+      "players": 338421,
+      "staff_included": false,
+      "native_owner_authority": false,
+      "missing_name_references": 1551,
+      "pair_differences_to_review": 1,
+      "next": "Complete typed identity/ownership coverage and use index in UID decision queue",
+      "relation_evidence": "runs/RELATION_PAIR_VALIDATION_20261130.json",
+      "native_relation_scope": {
+        "teams": 24290,
+        "loans": 6807,
+        "future_transfers": 239,
+        "retirements": 52611,
+        "typed_owned": 206342,
+        "typed_free": 121376,
+        "unresolved": 10703,
+        "multiple_contract_reviews": 121,
+        "verified_owner_uid": 198545,
+        "independent_raw_contract_checks": 206342,
+        "all_person_types_complete": false
+      },
+      "relation_index": "runs\\native-team-tail-integration-20261201-a\\CLASSIC-relation-index",
+      "full_range_club_overview": {
+        "evidence": "runs/SUPERLEAGUE_CLUB_OVERVIEW_DELIVERY_20261130.json",
+        "type10_rows": 24290,
+        "omitted_from_legacy_scan": 0,
+        "scope": "Own X54 only; not global TEAM/PERSON coverage; local index joins and uncertain identity refs explicit"
+      },
+      "name_tables": {
+        "evidence": "runs/NAME_READER_AND_MIXED_DELIVERY_20261130.json",
+        "tables": 3,
+        "records_per_source": 352658,
+        "selected_players": 4,
+        "status": "READ_ONLY_COMPLETE_NAME_TABLES_SELECTED_PLAYER_REFS_PASS",
+        "all_person_name_references_verified": false
+      },
+      "manager_snapshot": {
+        "evidence": "runs/MANAGER_NATIVE_DELIVERY_20261130.json",
+        "selected_teams": 9,
+        "selected_heads": 9,
+        "attributes_checked": 477,
+        "assignment_implemented": true,
+        "all_staff_covered": false,
+        "confidence_rows_per_source": 8483,
+        "assignment_scope": "Canonical technical mixed executor only; global STAFF index remains pending"
+      },
+      "current_relation_indexes": {
+        "CLASSIC": "runs\\native-team-tail-integration-20261201-a\\CLASSIC-relation-index",
+        "EXT": "runs\\native-team-tail-integration-20261201-a\\EXT-relation-index"
+      },
+      "current_player_indexes": {
+        "CLASSIC": "runs\\native-team-tail-integration-20261201-a\\CLASSIC-player-index",
+        "EXT": "runs\\native-team-tail-integration-20261201-a\\EXT-player-index"
+      },
+      "native_team_tail_evidence": "runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json",
+      "source_structure_evidence": "runs/TEAM_SOURCE_STRUCTURE_DELIVERY_20261201.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A05",
+        "title": "Jeden indeks źródła",
+        "section_sha256": "e87d24514bfaabf0915028abeb3db5e9d3c2fd2ece8da4cf0978a6c3ceb959fb",
+        "requirements": [
+          "- Zależność: A01–A02.",
+          "- Prace: oprzeć indeks na istniejącym czytniku. Indeksować UID/typ, imiona/aliasy, daty, klub właścicielski, klub gry, kontrakty, wypożyczenia, powiązania TEAM/FAMILY oraz rozgrywki. Obsłużyć różnicę UID i indeksu natywnego.",
+          "- Wynik: lokalny indeks wyszukiwania przypięty do hashów źródła, proponowany SQLite. Nie jest alternatywną bazą gry.",
+          "- Odbiór: wyniki wybranych wyszukiwań zgadzają się z niezależnym odczytem; zmiana źródła/SI unieważnia zależny cache. Nie używać dawnych offsetów do nowego pliku."
+        ]
+      }
+    },
+    "B04": {
+      "status": "SIDECAR_QUEUE_LOOKUP_GUI_PASS",
+      "scope": "Queue GUI now supports native owner/contract/loan/future/retirement preview via source-bound relation index; legacy WinForms not replaced",
+      "relation_evidence": "runs/INDEXED_RELATION_GUI_VALIDATION_20261130.json",
+      "latest_team_diagnostics_evidence": "runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B04",
+        "title": "Minimalne ulepszenia wyszukiwania w edytorze",
+        "section_sha256": "cff6f3293ec3c55c3ccd69b19ccbc53671e6be5c3bda89da9e1c0d98ebcf6ef8",
+        "requirements": [
+          "- Zależność: A05; niezależne od ukończenia sieci.",
+          "- Prace: pokazać bazę/gałąź, wyszukiwanie UID/nazwy/aliasu, przycisk kopiowania UID, właściciela i klub gry, datę urodzenia oraz kontrakt. Zapewnić responsywność interfejsu przy dużym zbiorze.",
+          "- Wynik: działający podgląd ułatwiający ręczne wskazanie osoby.",
+          "- Odbiór: wyszukiwanie nie wymaga ponownego wczytania bazy, a wybór osoby nie powoduje zapisu. Porównać wyniki z indeksem i natywnym odczytem."
+        ]
+      }
+    },
+    "C01": {
+      "status": "READONLY_TYPED_HEADER_METADATA_INTAKE_PASS_STRUCTURES_PENDING",
+      "evidence": "runs/CONVERTER_INTAKE_VALIDATION_20261130.json",
+      "scope": "Actual own CLASSIC/EXT recognized as observed FM08 8.0.2 format candidates; actual FM07 refused; main compression EOF/checksum and typed history/index headers checked. Does not prove native entity completeness, legacy EXT manifest compatibility, target UEFA profile or conversion safety.",
+      "conversion_ready": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C01",
+        "title": "Kontrakt obsługiwanego wejścia",
+        "section_sha256": "39f9800af7421fcb0c80db7ccd79be5099f19080403388a0c86354d7fb0022d6",
+        "requirements": [
+          "- Zależność: A01–A02.",
+          "- Prace: zdefiniować dokładny format FM08 8.0.2, wymagane tabele, języki i relacje. Rozpoznać źródło CLASSIC, wcześniejszą EXT i nieobsługiwany format.",
+          "- Wynik: polecenie inspect z konkretnym raportem przyjęcia/odmowy.",
+          "- Odbiór: FM07, zapis .fm lub niekompletne dane nie przechodzą jako poprawna baza. Nazwa folderu nie zastępuje rozpoznania formatu."
+        ]
+      }
+    },
+    "D01": {
+      "status": "PILOT_FORMAT_AND_EXPLICIT_20_UIDS_APPROVED_PARALLEL_DIRECTION_SAVED",
+      "evidence": "runs/SUPERLEAGUE_CLUB_OVERVIEW_DELIVERY_20261130.json",
+      "approved": "One20club league/38double-round matchdays; exact frozen club UIDs approved; no promotion/relegation also in expanded parallel design; no UEFA/national competitions",
+      "pending": [
+        "Host/init/eligibility and global suppression",
+        "Remaining registration and transfer rules",
+        "TV schedule/native units/receipt integration",
+        "Friendlies/training",
+        "Future parallel league count/pool/draw timing and custom cup format"
+      ],
+      "future_design": "config/superleague_future_design.json",
+      "match_policy": "config/superleague_match_policy_20261130.json",
+      "approved_tv": "config/superleague_tv_approved_20261130.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D01",
+        "title": "Zatwierdzony pilot i pozostałe reguły sportowe",
+        "section_sha256": "d06dfe15d7c58a7b2ed0ba119fe68da931d644c86b77786f6f00d40f1fbdfe36",
+        "requirements": [
+          "- Zatwierdzone: wyłącznie superligi, bez UEFA i rozgrywek reprezentacji. Pilot: jedna liga, zatwierdzona lista 20 klubów, mecz i rewanż, 38 kolejek. Obsada jest zamrożona po UID w `FM08-Database-Workbench/config/superleague_pilot_policy.json`; nie wybierać jej ponownie według reputacji.",
+          "- Późniejsze ligi mają być równoległe i zamknięte, bez awansów oraz spadków. Przykład 4 × 20 ze wspólnej puli 80 klubów jest kierunkiem, nie zatwierdzoną docelową liczebnością. Stała obsada lub losowanie z puli oraz termin/częstotliwość losowania pozostają do decyzji.",
+          "- Docelowo osobny własny puchar z kwalifikacją według miejsc w tych ligach; liczba miejsc, format i kalendarz pozostają do decyzji. To nie są puchary UEFA i nie włączamy tego pucharu w pierwszym pilocie.",
+          "- Przygotować propozycje rejestracji, finansów i losu klubów poza strukturą. Osobno mecze towarzyskie i treningowe. Gospodarz techniczny i jego zdolność do obsługi równoległych lig wymagają weryfikacji, nie zmiany narodowości klubów.",
+          "- Wynik: specyfikacja zatwierdzonego pilota oraz lista nierozstrzygniętych reguł rozszerzenia; decyzje zapisane także w `config/superleague_future_design.json`.",
+          "- Późniejsze zatwierdzenie 30 XI: limit według LM 2026/27 — 5 zmian, 12 rezerwowych, 3 przerwy w grze; przerwa meczu nie zużywa okna. Bez limitu narodowości w składzie. Wymagane pełne egzekwowanie okien; obecne gettery 5/12 nie wystarczają. Nie wdrażać wcześniejszej propozycji 3 z 7.",
+          "- Zatwierdzone finanse jednej ligi 20 klubów: współczesna pula TV Premier League 2025/26 w GBP, 2 917 700 000 rocznie, bez centralnych przychodów komercyjnych. Każdy klub 106 405 000 części równej plus udziały 20…1 po 3 760 000 według końcowej pozycji. Równy podział angielskiej puli wyboru transmisji jest jawnym zatwierdzonym uproszczeniem. Bez premii za wynik pojedynczego meczu; dotychczasowe umowy sponsorskie zachowane. Harmonogram, konwersja jednostek natywnych i brak powtórnej wypłaty wymagają wdrożenia. Szczegóły w `config/superleague_tv_approved_20261130.json`; zerowe TV odrzucone.",
+          "- Odbiór: użytkownik akceptuje zasady wpływające na rozgrywkę, a wybory techniczne zostają po naszej stronie."
+        ]
+      }
+    },
+    "B05": {
+      "status": "QUEUE_CLI_AND_GUI_SEARCH_SAVE_REOPEN_TESTS_PASS",
+      "evidence": "runs/QUEUE_GUI_REGISTRY_VALIDATION_20261130.json",
+      "real_capture_actions": 1,
+      "real_uid_assignments": 0,
+      "scope": "Identity selection only, no operation approval. Fixture registry reuse tested; historical real mappings/retired-duplicate evidence and final editor integration pending.",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B05",
+        "title": "Kolejka decyzji i import UID",
+        "section_sha256": "aa8dfa1f5e99ae356748b9984cc07e7cfb5f86c755bf6e6edb16acd3b82ab3f4",
+        "requirements": [
+          "- Zależność: A06, B03–B04.",
+          "- Prace: wczytywać propozycje z trwałym action_id. Pokazać gracza TM, źródło, datę, kluby i kandydatów FM. Przyjąć pojedynczy UID albo wiele par action_id;UID. Zapisać stan kolejki przy zamknięciu.",
+          "- Wynik: zakładka aktualizacji oraz ten sam format CSV/JSON do pracy poza GUI.",
+          "- Odbiór: sortowanie tabeli nie zmienia powiązania decyzji, błędny UID nie zatwierdza wiersza, ponowne otwarcie zachowuje decyzje. Wybranie UID nie zatwierdza brakujących dat lub warunków umowy."
+        ]
+      }
+    },
+    "A06": {
+      "status": "135_HISTORICAL_PLAYER_PAIRS_SOURCE_BOUND_134_CONFIRMED_ONE_HELD",
+      "scope": "135 historical directions preserved;270source endpoints each;pair83 nativeNAME held;other entities/TM revision pending",
+      "evidence": "runs/HISTORICAL_DUPLICATE_IMPORT_DELIVERY_20261201.json",
+      "revision": {
+        "status": "EXPLICIT_PLAYER_UID_REVISION_AND_HISTORY_BOTH_SOURCE_CLI_PASS",
+        "evidence": "runs/IDENTITY_REGISTRY_REVISION_DELIVERY_20261201.json",
+        "scope": "Synthetic external IDs only;no native edits;other entities pending"
+      },
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A06",
+        "title": "Rejestr tożsamości i decyzji",
+        "section_sha256": "1a601d67ae7de159534689bf68e996cfd7de8f868fccfafab7dba41b31f61758",
+        "requirements": [
+          "- Zależność: A05.",
+          "- Prace: zebrać zatwierdzone TM ID ↔ UID i historyczne decyzje o dublach. Klucz obejmuje typ encji i linię bazy. Odrzucony profil pozostaje oznaczony, a poprawienie mapowania zachowuje poprzednią decyzję.",
+          "- Wynik: trwały rejestr z pochodzeniem, statusem i datą decyzji. Osobne mapowania osób, klubów i rozgrywek.",
+          "- Odbiór: ten sam TM ID nie prowadzi do dwóch aktywnych profili w tej samej linii bez jawnego konfliktu; identyczny numer UID w obcej bazie nie daje automatycznego dopasowania."
+        ]
+      }
+    },
+    "A07": {
+      "status": "PAIRED_NATIVE_15OPS_26ACTIONS_SOURCE_DESTINATION_GATES_PASS_PARTIAL_NOT_PRODUCTION",
+      "evidence": "runs/BASELINE_LOAN_SEQUENCE_DELIVERY_20261130.json",
+      "scope": "15operation technical executor,26paired actions/full readback. Same-owner baseline return/new-loan plus all prior24;SI/FM/globalPERSON/general chronology/free-to-owned remain pending.",
+      "changed_rows_per_variant": 26,
+      "source_preserved": true,
+      "SI": "PENDING",
+      "new_career": "PENDING",
+      "manager_preflight": {
+        "status": "PAIRED_READ_ONLY_BOUND_PLAN_AND_REBUILD_PASS",
+        "evidence": "runs/MANAGER_PLAN_DELIVERY_20261130.json",
+        "actions": 2,
+        "writer_implemented": true,
+        "independent_written_delta": "PASS_FULL_PEOPLE_SERVER_AND_ALL_PLAYER_RELATIONS",
+        "writer_evidence": "runs/MANAGER_NATIVE_DELIVERY_20261130.json"
+      },
+      "manager_native": {
+        "status": "PASS_CANONICAL_MIXED_BATCH_MANAGER_COMPOSITION",
+        "evidence": "runs/MIXED_MANAGER_DELIVERY_20261130.json",
+        "changes_per_variant": 3,
+        "confidence_rows_removed_per_variant": 1,
+        "shared_binary": true,
+        "mixed_operation_composition": "PASS_TWENTYTWO_ACTIONS_THIRTEEN_OPERATIONS",
+        "source_name_reference_normalization": "PASS_OPTIONAL_SOURCE_BOUND_TYPE1_FIRST_LAST_NAME_UID",
+        "SI": "PENDING",
+        "new_career": "PENDING",
+        "name_comparison_evidence": "runs/MANAGER_NAME_UID_DELIVERY_20261130.json"
+      },
+      "name_identity_policy": {
+        "policy": "TYPE1_FIRST_LAST_NAME_UID_CONTENT_V1",
+        "evidence": "runs/MANAGER_NAME_UID_DELIVERY_20261130.json",
+        "scope": "Comparison only; per-source raw NAME refs remain exact; broader PERSON layouts pending"
+      },
+      "baseline_loan_sequences": {
+        "status": "PASS_RETURN_THEN_TRANSFER_OR_RELEASE",
+        "evidence": "runs/BASELINE_LOAN_SEQUENCE_DELIVERY_20261130.json",
+        "explicit_dates": true,
+        "legacy_negative_one_loan_uids": true
+      },
+      "native_team_tail_regression": {
+        "evidence": "runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json",
+        "actions": 22,
+        "operation_kinds": 13,
+        "paired_native": "PASS",
+        "SI": "PENDING",
+        "production_approved": false
+      },
+      "current_reader_writer_regression": "PASS_PAIRED26_15OPS_PRIOR24_PLUS_TWO_SAME_OWNER_RELOANS",
+      "current_reader_writer_evidence": "runs/BASELINE_RELOAN_DELIVERY_20261201.json",
+      "native_writer_sha256": "592c57ed77b4eb31cb7e21bdcae7b0209ea8dd9430c0255f9cb3d0352bc2f4c8",
+      "players_readback_each": 338421,
+      "latest_targeted_tests": 57,
+      "stage_label_correction": "Writer regression fields moved from B04 to A07;B04 is editor search per plan. Historical reports retained.",
+      "latest_evidence": "runs/BASELINE_RELOAN_DELIVERY_20261201.json",
+      "changed_rows_metric": "PLANNED_ACTION_ROWS_NOT_TOTAL_BINARY_RECORD_EDITS",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A07",
+        "title": "Wspólny plan i wykonawca paczki",
+        "section_sha256": "fc084e335d475cf64593d755638674a939aa23d6bb596ed54aaaadf445adcca1",
+        "requirements": [
+          "- Current 30 Nov: canonical paired executor supports 13 operations / 22 actions,including exact baseline-loan return before transfer/release,final-owner plus new loan and source-bound manager NAME UID comparison. Both own X54/EXT native copies/full independent readback PASS. General same-PERSON chains,global identity coverage and SI/FM/production gates remain open. Evidence: Workbench/runs/BASELINE_LOAN_SEQUENCE_DELIVERY_20261130.json.",
+          "- Zależność: A03, A05–A06.",
+          "- Historical checkpoint (superseded by current status above): Postęp 30 XI: wspólny plan/wykonawca obsługuje już pięć operacji relacji oraz CA/PA; próba 8 zmian w obu własnych gałęziach przeszła pełny odczyt i kontrolę bajtową. Nadal brakuje integracji pozostałych szybkich operacji, chronologii jednego UID i odbioru produkcyjnego. Aktualne dowody w STAGES.json; nie traktować tego częściowego wyniku jako ukończenia A07/A09.",
+          "- Prace: ustalić schemat planu z action_id, źródłem, oczekiwanym stanem przed, stanem po, zgodą, wersją i zależnościami. Wykorzystać QuickNative i istniejące helpery. Dodać obsługę wielu rodzajów zmian w jednym odczycie/zapisie każdej gałęzi.",
+          "- Available technical commands: batch_plan.py prepare/check and batch_execute.py. They share the native executor and independent readback. Production admission is still pending; isolated regression adapters remain for comparison only.",
+          "- Odbiór: błędny rekord zostaje wykryty przed zmianą wynikowej bazy; druga realizacja tej samej paczki nie mnoży zmian; awaria drugiej gałęzi nie daje statusu gotowej pary. Źródła niezmienne, nieudane wyniki i logi zachowane."
+        ]
+      }
+    },
+    "B06": {
+      "status": "CREATE_UPDATE_RETURN_RELEASE_NATIVE_PROBES_PASS_PARTIAL_SCOPE",
+      "evidence": "runs/LOAN_PROBE_VALIDATION_20261130.json",
+      "scope": "Create/update/return/release plus transfer+newloan,baseline-return+transfer/release,andbaseline-return+transfer+newloan pass paired native copies/full raw readback. Explicit existing contract preserved;SI/FM/free-contract/future scheduling/production pending.",
+      "release_evidence": "runs/PAIRED_RELEASE_PROBE_20261130.json",
+      "update_evidence": "runs/LOAN_UPDATE_PROBE_VALIDATION_20261130.json",
+      "mixed_evidence": "runs/MIXED_BATCH_DELIVERY_20261130.json",
+      "baseline_compound_evidence": "runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "latest_mixed_destination_evidence": "runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "destination_scope": "Canonical14operation executor;13owner/borrower/manager refs per actual24-action branch. Source-first/type0 gate,not runtime eligibility or legacy standalone admission.",
+      "same_owner_reloan_evidence": "runs/BASELINE_RELOAN_DELIVERY_20261201.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B06",
+        "title": "Pełna semantyka transferu i wypożyczenia",
+        "section_sha256": "8b7204eec0b0ccab36de7c7c9d4a359481ba71e7343b729d91064ef97a7d16b7",
+        "requirements": [
+          "- Zależność: A07–A08, B03.",
+          "- Prace: dodać jawne zakończenie kontraktu i powrót z wypożyczenia. Rozróżnić zmianę właściciela podczas pożyczki od jej zakończenia. W podglądzie pokazać usuwane/zastępowane relacje rekordów i przyszłe transfery. Nie stosować niejawnie starego domyślnego kontraktu.",
+          "- Wynik: minimalne brakujące operacje wspólnego wykonawcy oraz walidator ich warunków.",
+          "- Odbiór: właściciel, klub gry i rodzaj umowy są zgodne; return nie emerytuje osoby i nie przenosi własności. Nieznanych opłat, płac czy dat nie zastępować wymyślonymi faktami. Wymagana polityka braków ma być jawna."
+        ]
+      }
+    },
+    "B01": {
+      "status": "REAL_PILOT_DEFERRED_UNTIL_AFTER_WINTER_WINDOW_BY_USER",
+      "evidence": "config/transfer_cycle_policy.json",
+      "scope": "No current real pilot fetch/import. Exact cutoff, leagues and date mapping still to be decided before actual cycle. Offline/fictional tool work continues.",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B01",
+        "title": "Zakres i daty pierwszej aktualizacji",
+        "section_sha256": "21f2c0cd31ea1cb1dc7f316bd5bcb43c9e8bedcc7fbacc28d5647f4bc36068a3",
+        "requirements": [
+          "- Prace: przygotować propozycję lig, daty odcięcia oraz sposobu odwzorowania dat rzeczywistych na kalendarz FM08. Odróżnić aktualny stan kadry na start od przyszłego transferu w karierze.",
+          "- Decyzja użytkownika: zakres pilota i reguła dat, jeśli nie wynika jednoznacznie z zatwierdzonej paczki.",
+          "- Wynik: jeden opis danych wejściowych i polityki dat; w każdym rekordzie przechowywać obie daty.",
+          "- Odbiór: brak podwójnego przesunięcia 19 lat; transfer zapowiedziany na przyszłość nie staje się automatycznie bieżącym przypisaniem."
+        ]
+      }
+    },
+    "B03": {
+      "status": "SOURCE_TIMELINE_BASELINE_RETURN_TRANSFER_NEW_LOAN_CANONICAL_PAIR_PASS_PARTIAL_SCOPE",
+      "evidence": "runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "scope": "Full source trace and3explicit real-to-FM event-date mappings for one atomic baseline-return/owner/new-loan snapshot. Synthetic source events only;not historical/future-event import.",
+      "source_events_preserved": true,
+      "explicit_final_loan_terms": true,
+      "remaining": "Same-owner baseline return/new-loan;free-to-owned explicit contracts;general same-PERSON edits;real source coverage/post-winter pilot.",
+      "same_owner_reloan_evidence": "runs/BASELINE_RELOAN_DELIVERY_20261201.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B03",
+        "title": "Rejestr ruchów i wyznaczenie stanu końcowego",
+        "section_sha256": "c21266edf77e77d1276786626457405fcf907465dbb291a91b1ad71331ce4e7b",
+        "requirements": [
+          "- Zależność: B02.",
+          "- Prace: rozszerzyć transfer_delta.py. Zapisać zdarzenia, rewizje, kierunek, typ i daty. Obserwować obecnych i poprzednich zawodników klubów, również po odejściu poza zakres lig. Zbudować chronologiczną sekwencję ruchów jednej osoby.",
+          "- Wynik: surowy rejestr zdarzeń oraz osobno proponowany stan na datę paczki.",
+          "- Odbiór: poprawna obsługa transferu, wolnego transferu, pożyczki, powrotu, anulowania/korekکty i kilku zdarzeń. Brak pokrycia przyjścia i odejścia między migawkami pozostaje jawną luką do uzupełnienia, nie gwarancją kompletności."
+        ]
+      }
+    },
+    "C02": {
+      "status": "EXACT_TARGET_PROFILE_AND_REUSED_INPUT_VALIDATORS_PASS_DB_GATES_PENDING",
+      "evidence": "runs/EXT_TARGET_PROFILE_VALIDATION_20261130.json",
+      "requirements": "runs/EXT_TARGET_REQUIREMENT_GATES_20261130.json",
+      "profile": "runs/EXT_TARGET_TRANSFERGUARD_X54_V1_20261130-c.json",
+      "active_artifacts": 16,
+      "initial_teams": 359,
+      "stage_aliases": 14,
+      "source_native_seasons": [
+        2006,
+        2007
+      ],
+      "scope": "One exact reviewed TransferGuard controller/native/rules/policy/input revision. Source components identified, not blanket execution admission. Foreign UID/era data, native database records and conversion/finalization/runtime gates remain pending.",
+      "conversion_ready": false,
+      "new_source_era_pair": {
+        "status": "OWNED_PROTOCOL_TESTED_EXACT_TARGET_REVISION_STILL_PENDING",
+        "evidence": "runs/source-era-runtime-pair-20261130-b/RESULT.json",
+        "controller_sha256": "e2ebf801fd6be58705467ad87a2066e2cf8f71a9d557de2ded2df7ed0899eb44",
+        "native_sha256": "3f174909a50d8330be2d01c884ad73bbf949fdc4b793e341130b6c61c6dc0c7b",
+        "target_matrix_changed": false
+      },
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C02",
+        "title": "Profil wymagań konkretnej wersji UEFA",
+        "section_sha256": "7ceffdfca2ad79135ea83de5fcd502983833a175782fbd47cb2cfd9c7e894125",
+        "requirements": [
+          "- Zależność: C01 i katalog A02.",
+          "- Prace: zebrać wymagane COMP, nazwy i etykiety, dane dwóch sezonów wejściowych, retention, wersje polityki, pliki runtime i katalog launchera. Wskazać zapisujący komponent dla każdego elementu.",
+          "- Wynik: wersjonowany profil konwersji z macierzą zgodnych wersji modułu.",
+          "- Odbiór: każdy wymóg ma źródło i walidator; nie kopiujemy całego katalogu badań ani nie polegamy na plikach pozostałych w starym workspace."
+        ]
+      }
+    },
+    "C03": {
+      "status": "TYPED_COMP_STAGE_LANG_TEAM_AUDIT_AND_UID_PLAN_PASS_PARTIAL_SCOPE",
+      "evidence": "runs/CONVERTER_TYPED_UID_VALIDATION_20261130.json",
+      "plan": "runs/converter-uid-plan-20261130-b.json",
+      "required_clubs": 359,
+      "languages": 20,
+      "requirements": 465,
+      "scope": "Own pair complete typed COMP/STAGE/LANG/requiredTEAM and230NATION/71primary roles pass. Wider runtime canonical/senior/cross-border eligibility and explicit foreign era remain.",
+      "conversion_ready": false,
+      "nation_primary_roles_evidence": "runs/CONVERTER_NATION_DOMESTIC_VALIDATION_20261130.json",
+      "native_nations": 230,
+      "primary_role_matches": 71,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C03",
+        "title": "Audyt zaszytych identyfikatorów",
+        "section_sha256": "f8464a53afdcf35b5708e16a2cb2c4647740afdbda95d7695176143f31abd96b",
+        "requirements": [
+          "- Zależność: C02, A05–A06.",
+          "- Prace: przejrzeć UID używane przez generator wejść i runtime. Rozróżnić identyfikatory standardowe, projektowe i indeksy źródłowe. Sprawdzić konflikty nowej Conference oraz zależności klubów i nazw rund.",
+          "- Wynik: tabela: można mapować / wymaga parametryzacji / zarezerwowane / blokada.",
+          "- Odbiór: żaden niezgodny UID nie jest nadpisany; konflikt nie powoduje podmiany innego klubu czy rozgrywek. Parametryzacja, jeśli potrzebna, ma własny test zgodności starej paczki."
+        ]
+      }
+    },
+    "C04": {
+      "status": "BOTH_SOURCE_MODEL_CANDIDATES_FOUR_TECHNICAL_SEEDS_PASS_FOREIGN_AND_RUNTIME_PENDING",
+      "evidence": "runs/SOURCE_ERA_INPUT_COMPILER_DELIVERY_20261130.json",
+      "scope": "Full source-era candidate compiler,private paired readers and rebuilt108club396fixture technical seed JSON/8256bytebinary/XML pass both native2006/2007 reference input variants. Explicit slots,source coefficients and pre-start seed binding;no sporting allocation from template. Fresh owned native/controller/policy pair now passes C06 checks;final target,post-SI source-to-final identity,foreign facts/TEAM01/SI/FM remain open.",
+      "candidate": "runs/source-era-x54-inputs-20261130-c",
+      "conversion_ready": false,
+      "consumer_evidence": "runs/SOURCE_ERA_CONSUMER_DELIVERY_20261130.json",
+      "seed_evidence": "runs/SOURCE_ERA_SEED_DELIVERY_20261130.json",
+      "private_controller_sha256": "e2ebf801fd6be58705467ad87a2066e2cf8f71a9d557de2ded2df7ed0899eb44",
+      "latest_source_gate_evidence": "runs/CONVERTER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "current_candidates": {
+        "CLASSIC": "runs/converter-team-gate-20261201-a/CLASSIC-candidate/RESULT.json",
+        "EXT": "runs/converter-team-gate-20261201-a/EXT-candidate/RESULT.json"
+      },
+      "current_seed_reports": [
+        "runs/converter-team-gate-20261201-a/CLASSIC-seed-2007-b/RESULT.json",
+        "runs/converter-team-gate-20261201-a/CLASSIC-seed-2006-b/RESULT.json",
+        "runs/converter-team-gate-20261201-a/EXT-seed-2007-b/RESULT.json",
+        "runs/converter-team-gate-20261201-a/EXT-seed-2006-b/RESULT.json"
+      ],
+      "candidate_report_schema": 2,
+      "named_input_roles": 7,
+      "source_tables_preserved": true,
+      "runtime_admitted": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C04",
+        "title": "Uczestnicy i daty pierwszego sezonu",
+        "section_sha256": "a82e1f5e0ef27a2f834d0cff859d7467e0d77bd7b89ddf1b30809e1001a7bd19",
+        "requirements": [
+          "- Current 30 Nov: source-era compiler,private paired readers and rebuilt technical bootstrap JSON/native seed/XML graph PASS for both declared native-year variants.245managedseed checks each,2577reader/82legacy and44Python tests;3actual preoutputrefusals.108technicalclubs/396fixtures/8256byteABI;pre-start binding is not sporting allocation. C06original-to-final identity,new runtime/native proof and exact target,foreign facts/TEAM01/SI/FM remain pending. Existing deployed launcher and source inputs unchanged. Evidence: Workbench/runs/SOURCE_ERA_SEED_DELIVERY_20261130.json; earlier evidence preserved.",
+          "- Zależność: C02–C03.",
+          "- Prace: przygotować konkretny plan obsady i rozstawienia dla obcej bazy. Oddzielić profil historyczny od współczesnego. Rozwiązać brakujące kluby i znaczenie dat startu.",
+          "- Decyzja użytkownika: epoka/obsada oraz niejednoznaczne tożsamości. Nie wpisywać automatycznie współczesnych klubów do historycznej bazy.",
+          "- Wynik: kompletne, zamrożone wejścia sezonów związane z UIDs źródła.",
+          "- Odbiór: właściwa obsada na każdą deklarowaną datę, brak cichych zastępstw, współczynniki historii nie zmieniają się bez osobnego zlecenia."
+        ]
+      }
+    },
+    "D02": {
+      "status": "ORIGINAL_RESOURCE_NATIVE_ID_AND_PARTIAL_SOURCE_OWNER_INVENTORY_PASS",
+      "evidence": "runs/SUPERLEAGUE_RESOURCE_VALIDATION_20261130.json",
+      "matrix": "runs/SUPERLEAGUE_ACTIVITY_MATRIX_20261130.json",
+      "scope": "Base15/update7members,15unique paths,10standalone COMP XML identities vs1332native.53UEFAregistry only; Scottish XML source explicitly distinct. Global activation/reset/callup and suppression pending.",
+      "deactivation_ready": false,
+      "suppression_gate_evidence": "runs/SUPERLEAGUE_GROUP_SUPPRESSION_GATES_20261130.json",
+      "source_gate_evidence": "runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json",
+      "source_gate_scope": "20 approved fixed members checked in each own source;no reranking,source-only not live admission",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D02",
+        "title": "Inwentaryzacja aktywności rozgrywek",
+        "section_sha256": "849ed39af88169e0f09eeae995c4b82bfc732297614d66c22323ee021b9ba2d2",
+        "requirements": [
+          "- Prace: zbudować graf zależności dla lig, pucharów, superpucharów, regionalnych, rezerw/juniorów, kontynentalnych, światowych i reprezentacji. Wskazać inicjalizację, terminarz, kwalifikacje, zamknięcie sezonu i odtworzenie.",
+          "- Wynik: macierz mechanizmów „kto uruchamia / kto używa / jak sprawdzić brak działania”.",
+          "- Odbiór: każde pozostawione pole lub obiekt ma uzasadnienie; brak widoku i brak grywalności nie są dowodem dezaktywacji."
+        ]
+      }
+    },
+    "C05": {
+      "status": "OWN_CLASSIC_TO_TECHNICAL_EXT_COPY_AND_INDEPENDENT_NATIVE_READBACK_PASS_PARTIAL_SCOPE",
+      "evidence": "runs/CONVERTER_COPY_DELIVERY_20261130.json",
+      "run": "runs/conversion-stage-x54-20261130-a",
+      "scope": "One own registered CLASSIC source,new technical folder outside game. All seven source CSVs exact and full inverse/copy hashes. Foreign initial sporting inputs,SI,catalog/deployment,FM and wider global coverage remain pending.",
+      "conversion_ready": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C05",
+        "title": "Plan i nowa kopia EXT",
+        "section_sha256": "5188de28404e887b628df49448f60a673d437f2ad149dabd219780fea4e43c6c",
+        "requirements": [
+          "- Zależność: A07–A09, C04.",
+          "- Prace: wykonać przeglądalny plan, następnie użyć wspólnych writerów do nowej kopii. Dodać wyłącznie wymagane dane/relacje EXT i zachowanie klubów. Istniejące osoby, kadry, sponsorzy i ligi pozostają chronione zakresem.",
+          "- Wynik: kandydat EXT, raport rekordów old→new i pochodzenie.",
+          "- Odbiór: niezależny odczyt, brak kolizji; porównanie poza zakresem wykazuje brak niezamierzonych zmian. Druga konwersja nie dodaje drugiej Conference."
+        ]
+      }
+    },
+    "D03": {
+      "status": "STATIC_ORIGINAL_XML_HOST_SHAPES_COMPARED_HOST_AND_PARALLEL_RUNTIME_PENDING",
+      "evidence": "runs/SUPERLEAGUE_HOST_SHAPES_20261130.json",
+      "design": "FmLauncher/documentation/SUPERLEAGUE_HOST_DESIGN_20261130.md",
+      "scope": "Same-level Italian COMP has native co-owner; grouped COMP and Scottish generic host are candidates, not runtime proof",
+      "host_selected": false,
+      "static_followup_evidence": "runs/SUPERLEAGUE_PILOT_DRAFT_DELIVERY_20261130.json",
+      "group_stage_count_range": [
+        2,
+        100
+      ],
+      "one_group_rejected_statically": true,
+      "parallel_runtime_proven": false,
+      "host_gate_evidence": "runs/SUPERLEAGUE_HOST_GATES_20261130.json",
+      "resource_copy_evidence": "runs/superleague-resources-20261130-a/RESULT.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D03",
+        "title": "Wybór gospodarza superligi",
+        "section_sha256": "26fd600edb6b33a193aa96357f38747597f6d167824a000c74fb3c4ef4f864a0",
+        "requirements": [
+          "- Zależność: D01–D02.",
+          "- Prace: porównać istniejącą ligę jako gospodarza z osobnym modułem. Osobno sprawdzić kilka grup jednego COMP i osobne COMP na tym samym poziomie; cztery pozycje w liście poziomów nie dowodzą czterech równoległych lig. Zbadać wpływ federacji na obcokrajowców, pozwolenia, podatki, nabór, finanse i rejestrację.",
+          "- Wynik: jedna rekomendowana droga z zakresem niezbędnych zmian; jeśli żadna nie jest potwierdzona, mały eksperyment wykonalności.",
+          "- Odbiór: nie zmieniać narodowości klubów ani tożsamości kraju jako niejawnego skrótu. Możliwość objęcia wszystkich klubów musi być sprawdzalna."
+        ]
+      }
+    },
+    "D11": {
+      "status": "FUTURE_PARALLEL_CLOSED_LEAGUES_CUSTOM_CUP_DIRECTION_ONLY",
+      "evidence": "config/superleague_future_design.json",
+      "promotion": false,
+      "relegation": false,
+      "scope": "4x20 is example only; count, draw cadence and cup format not approved or implemented",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D11",
+        "title": "Równoległe ligi, losowanie obsady, własny puchar i wydajność",
+        "section_sha256": "616c3bc560aa703b9457d09ce13520a44541e3ce9c99f78f7524feeb0aa11bf9",
+        "requirements": [
+          "- Zależność: D10 i decyzje z D01.",
+          "- Prace: po zatwierdzeniu liczby lig dodać równoległe ligi tego samego poziomu, bez awansów i spadków. Najpierw stała obsada i osobne tabele/historie, następnie ewentualne losowanie wspólnej puli zgodnie z osobno zatwierdzoną częstotliwością. Losowanie utrwalać raz na sezon, bez powtórzenia po wczytaniu i bez zmiany dawnych obsad.",
+          "- Osobny późniejszy podetap: własny puchar według zatwierdzonych miejsc w zakończonych tabelach; jawne powiązanie sezonu, brak dublowania uczestnika, zatwierdzony format i terminy. Nie reaktywować UEFA ani turniejów reprezentacji.",
+          "- Zmierzyć czas symulacji i pamięć na porównywalnym scenariuszu oraz sporządzić instrukcję.",
+          "- Wynik: eksperymentalna paczka superlig do właściwej rozgrywki.",
+          "- Odbiór: brak przesunięć między ligami zależnych od wyniku, właściwe i rozłączne obsady, zachowane stare tabele/historie, trwały wynik ewentualnego losowania i prawidłowi uczestnicy własnego pucharu. Wynik pilota jednej ligi nie jest dowodem poprawności układu kilku lig."
+        ]
+      }
+    },
+    "D04": {
+      "status": "ACTUAL_TECHNICAL_NATIVE_COPY_ONE_COMP_20MEMBERSHIPS_INDEPENDENT_READBACK_PASS_RUNTIME_PENDING",
+      "evidence": "runs/SUPERLEAGUE_NATIVE_COPY_DELIVERY_20261130.json",
+      "run": "runs/superleague-native-copy-20261130-a",
+      "scope": "One COMP and20currentdivision fields in new data-only SUPERLEAGUE fixture;338421players/relations exact,20LANG full inverse,24290TEAM and230NATION retained. Technical SCO donor candidate only;hostXML/calendar/suppression/rules,SI/FM pending.",
+      "native_database_created": true,
+      "runtime_tested": false,
+      "native_readback": "PASS",
+      "resource_copy_evidence": "runs/superleague-resources-20261130-a/RESULT.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D04",
+        "title": "Ograniczony test utworzenia ligi",
+        "section_sha256": "67b5d78dc9fb143bd304048fe096083f04bd3aab099e2754025aabed996da978",
+        "requirements": [
+          "- Zależność: A07–A09, D03.",
+          "- Prace: przygotować osobną bazę i profil eksperymentalny, jedną obsadę, grupę, terminarz i dyscyplinę. Na tym izolowanym etapie inne rozgrywki mogą jeszcze działać, ale nie uznajemy go za gotowy eksperyment tylko-superligi.",
+          "- Wynik: pierwsza działająca superliga z meczami i tabelą.",
+          "- Odbiór: właściwa liczba zespołów i meczów, poprawne daty, brak podwójnego członkostwa, zapis/wczytanie."
+        ]
+      }
+    },
+    "D08": {
+      "status": "MATCH_TV_POLICY_APPROVED_27WINDOW_CORE_AND3FINANCIAL_CHECKS_PASS_RUNTIME_PENDING",
+      "evidence": "runs/SUPERLEAGUE_RULES_FINANCE_PROGRESS_20261130.json",
+      "scope": "5/12/3half-timefree,no lineup nationality limit;contemporaryPLTVapproved model. No FM08 native window hooks,money conversion/credits/schedule/persistence or global economics acceptance. Later approved12monthly equal installments plus final merit;9resource/schedule tests PASS;actual GBP obligation planner only,no native credits.",
+      "tv_pool_gbp": 2917700000,
+      "native_credits": 0,
+      "schedule": "config/superleague_tv_schedule_20261130.json",
+      "schedule_evidence": "runs/superleague-tv-schedule-20261130-a/PLAN.json",
+      "native_adapter_evidence": "runs/SUPERLEAGUE_NATIVE_MONEY_ADAPTER_20261130.json",
+      "native_adapter_scope": "177x86mock checks;no FM/paid archive/lifecycle owner;old source-unit gate narrows to explicit existing API GBP0->base0,actual FX/context proof pending",
+      "year_archive_evidence": "runs/SUPERLEAGUE_MONEY_YEAR_ARCHIVE_DELIVERY_20261130.json",
+      "year_archive_scope": "4832byte pointer-free year + exact snapshot bound file archive;1307x86checks,74fresh-process checks,6Python tests. No FM cash/save atomicity or runtime owner.",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D08",
+        "title": "Otoczenie sportowe i ekonomiczne",
+        "section_sha256": "0658ff23191e80c7b50df655e847d8e82b0aa5de0c9228f5bf150b81e698f438",
+        "requirements": [
+          "- Zależność: D01, D05–D07.",
+          "- Aktualizacja 30 XI: zatwierdzone 5 zmian/12 rezerwowych/3 okna, przerwa meczu bez zużycia okna; brak limitu narodowości. Zatwierdzona pula TV 2 917 700 000 GBP, część równa 106 405 000 GBP na klub w 12 miesięcznych ratach oraz premia za miejsce jednorazowo po zakończeniu ligi. Czyste modele i harmonogram należności sprawdzone poza FM; adaptery, natywne przelewy/pokwitowania i testy w grze nadal wymagane. Szczegóły w `DATABASE_WORKBENCH_PROGRESS_20261130.md`.",
+          "- Prace: ustawić zatwierdzone okna/rejestrację, zasady dyscypliny, nagrody i TV. Sprawdzić kontrakty, juniorów, kadry rezerw, rozwój, finanse i klubów poza ligą. Wyeliminować oczekiwane dochody z nieistniejących rozgrywek.",
+          "- Wynik: grywalny model, w którym przepisy odpowiadają realnemu działaniu.",
+          "- Odbiór: kluby nie są blokowane przez nieosiągalne kryteria powołań/pozwoleń; nie ma podwójnych nagród ani automatycznej kwalifikacji UEFA. Warunki finansowe wymagają jawnej decyzji, nie dowolnych wartości."
+        ]
+      }
+    },
+    "D09": {
+      "status": "TECHNICAL_FINANCIAL_BLOCK_AND_ARCHIVE_FILE_RESTART_PASS_NO_LAUNCHER_SAVE_CHANNEL",
+      "evidence": "runs/SUPERLEAGUE_MONEY_YEAR_ARCHIVE_DELIVERY_20261130.json",
+      "scope": "Separate SUPERLEAGUE component,no INI/CLASSIC/EXT/UEFA save changes. Actual native-save/frozen world/cash authentication and launcher integration pending.",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D09",
+        "title": "Profil bazy, zapisu i launchera",
+        "section_sha256": "45a570fef16d8a6e2dad5e2e919e24b59ffc406b74eba2db2e73c1bce3066cf3",
+        "requirements": [
+          "- Zależność: D04, następnie uzupełniany wraz z D05–D08.",
+          "- Prace: rozpoznać SUPERLEAGUE osobno od CLASSIC i UEFA EXT. Zaproponować wybór trybu w launcherze, zachowując znaczenie starego INI. Ustalić wymagane dane dodatkowe zapisu na podstawie rzeczywistych braków natywnej serializacji.",
+          "- Wynik: zgodny start i czytelna odmowa błędnej kombinacji bazy/zapisu/modułu.",
+          "- Odbiór: stare CLASSIC/EXT nie zmieniają działania, superliga nie ładuje przez przypadek kontrolera UEFA. Nie zakładać, że zapis musi używać .uefa."
+        ]
+      }
+    },
+    "D05": {
+      "status": "SCOPED_NEW_CREATION_AND_GLOBAL_SEED_ADAPTER_PASS_OWNED_RAW_NATIVE_HOOKS_PENDING",
+      "evidence": "runs/SUPERLEAGUE_GROUP_SUPPRESSION_GATES_20261130.json",
+      "scope": "Actual currentUEFA master map read;owned immutable owner/drain/leases and61value/51hypothetical-host bridge PASS. Captured pointers never called/dereferenced. Actual SUPERLEAGUE host,new/reset/load/hold/seeding/callup hooks and FM acceptance remain pending.",
+      "deactivation_ready": false,
+      "latest_evidence": "runs/SUPERLEAGUE_ACTIVITY_ADAPTER_DELIVERY_20261201.json",
+      "registration_x86_checks": 129,
+      "registration_python_tests": 6,
+      "registration_native_refusals": 4,
+      "bootstrap_x86_checks": 112,
+      "bootstrap_python_tests": 6,
+      "bootstrap_direct_native_refusals": 9,
+      "group_map_decoder_evidence": "runs/SUPERLEAGUE_MASTER_MAP_LIVE_DELIVERY_20261201.json",
+      "group_map_decoder_tests": 11,
+      "group_map_live_accepted": false,
+      "registration_owner_evidence": "runs/SUPERLEAGUE_GROUP_SCOPE_DELIVERY_20261201.json",
+      "registration_owner_checks": 48399,
+      "registration_owner_stress_workers": 8,
+      "registration_owner_held_workers": 1,
+      "registration_owner_callbacks": 8001,
+      "native_lifecycle_hooks_installed": false,
+      "group_map_existing_uefa_world_observed": true,
+      "observed_master_groups": 61,
+      "observed_country_groups": 51,
+      "bootstrap_evidence": "runs/SUPERLEAGUE_BOOTSTRAP_ABI_DELIVERY_20261201.json",
+      "map_owner_bridge_checks": 16954,
+      "map_owner_bridge_python_tests": 9,
+      "map_owner_bridge_native_refusals": 12,
+      "map_owner_candidate_hosts": 51,
+      "empty_group_native_checks": 225,
+      "empty_group_python_tests": 5,
+      "empty_group_direct_refusals": 7,
+      "empty_group_result_register": "AL",
+      "empty_group_return_pop": 4,
+      "seeding_x86_checks": 20749,
+      "seeding_cases": 4096,
+      "seeding_python_tests": 5,
+      "seeding_native_refusals": 8,
+      "seeding_dispatch_this": "Manager+5F4 owner,not rule group",
+      "seeding_group_argument": "stack1",
+      "seeding_return_pop": 4,
+      "map_owner_scoped_group_leases": 3111,
+      "group_scope_lifetime_implemented": true,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D05",
+        "title": "Wyłączenie ligi i pucharów kraju gospodarza",
+        "section_sha256": "6829b27158701c846bd0933e7ba349f3136469c26c10fb008afa8f6783f677f3",
+        "requirements": [
+          "- Zależność: D02, D04.",
+          "- Prace: odłączyć stare awanse/spadki, puchary, superpuchary i poboczne grupy gospodarza w zakresie potrzebnym superlidze. Zachować wymagane obiekty nieaktywne, jeśli silnik ich potrzebuje.",
+          "- Wynik: pilot nie jest dublowany przez dawną ścieżkę krajową.",
+          "- Odbiór: brak starych meczów/kwalifikacji/wypłat po pierwszym resecie, nie tylko puste menu."
+        ]
+      },
+      "creation_activity_adapter": true,
+      "activity_policy_checks": 84,
+      "activity_policy_cases": 23,
+      "activity_raw_checks": 333,
+      "activity_raw_cases": 52,
+      "activity_python_tests": 4,
+      "activity_raw_refusals": 7,
+      "optional_settings_seeding_owner_handled": false,
+      "native_hold_transport_installed": false,
+      "global_suppression_ready": false
+    },
+    "TEAM01": {
+      "status": "PARTIAL_COMMON_MIXED_NATIVE_DESTINATION_MODEL_SUPERLEAGUE_EXT_GATES_PASS_RUNTIME_OTHER_KINDS_PENDING",
+      "origin": "User30November2026; fresh TableReadFix load confirmed separately",
+      "dependencies": [
+        "A05",
+        "C03",
+        "D02"
+      ],
+      "consumers": [
+        "Runtime domestic table retention and UEFA eligibility",
+        "Workbench CLUB/TEAM export and indexes",
+        "Player/manager transfer target selection",
+        "EXT converter source cohort and retention",
+        "Superleague membership and exclusions"
+      ],
+      "scope": "Separate CLUB,canonicalTEAM,firstTEAMrelation,nativeType and competition eligibility. Full sporting tables retained; no UID/name/suffix heuristics,no parent substitution or autoCREATE. Unknown relations diagnosed with COMP/season/team/club/nativeType/source evidence.",
+      "acceptance": [
+        "Second/reserve/youth participant retained in completed table but independently tested for eligibility",
+        "Several TEAMs linked to one CLUB; owner versus actual roster target preserved",
+        "Missing senior relation,unknown type and malformed/duplicate canonical identity refuse affected unsafe operation",
+        "Current and retained tables,restart and old companion roundtrip agree",
+        "CLASSIC/EXT and small-database/foreign-source cases retain identities without creating duplicates"
+      ],
+      "evidence": "FmLauncher/documentation/LAUNCHER_TABLE_LOAD_FIX_20261130.md",
+      "runtime_generalization_complete": false,
+      "implementation": "Schema2 source model and async UID preview with source-only ordered first-TEAM/type facts;shared explicit source candidate gate in new superleague draft and native preparation",
+      "latest_evidence": "runs/TEAM_SHARED_SOURCE_MODEL_DELIVERY_20261201.json",
+      "source_rows_each": 24290,
+      "exact_source_family_fields": 24290,
+      "unproved_source_family_rows": 0,
+      "source_firstteam_and_runtime_type_mapping_complete": false,
+      "frozen_runtime_rows": 40855,
+      "frozen_runtime_sporting_rows": 72,
+      "current_game_adapter_modified": false,
+      "tests": 134,
+      "next": "Fresh writer/remaining standalone and reviewed nonfirst destinations;other TEAM kinds,initial runtime/retention,foreign facts,C06 final package,D05 activity",
+      "old_family_resolver_disagreements": 4,
+      "custom_named_team_rows": 701,
+      "source_family_readback_checks_each": 194083,
+      "latest_source_reports": {
+        "CLASSIC": "runs/team-shared-model-20261201-b/CLASSIC-teams/RESULT.json",
+        "EXT": "runs/team-shared-model-20261201-b/EXT-teams/RESULT.json"
+      },
+      "native_tail_integration_evidence": "runs/TEAM_NATIVE_TAIL_DELIVERY_20261201.json",
+      "current_source_models": {
+        "CLASSIC": "runs/name-readback-fix-20261201-a/CLASSIC-teams/RESULT.json",
+        "EXT": "runs/name-readback-fix-20261201-a/EXT-teams/RESULT.json"
+      },
+      "current_relation_indexes": {
+        "CLASSIC": "runs\\native-team-tail-integration-20261201-a\\CLASSIC-relation-index",
+        "EXT": "runs\\native-team-tail-integration-20261201-a\\EXT-relation-index"
+      },
+      "legacy_native_sources_modified": false,
+      "derived_writer_integration": true,
+      "firstteam_runtime_type_proved": false,
+      "production_approved": false,
+      "source_structure_evidence": "runs/TEAM_SOURCE_STRUCTURE_DELIVERY_20261201.json",
+      "source_structure_reports": {
+        "CLASSIC": "runs\\team-shared-model-20261201-b\\CLASSIC-lists\\RESULT.json",
+        "EXT": "runs\\team-shared-model-20261201-b\\EXT-lists\\RESULT.json"
+      },
+      "source_firstteam_order_proved": true,
+      "source_type_byte_to_native_field_proved": true,
+      "observed_runtime_correspondence_proved": false,
+      "shared_source_preview_verified": true,
+      "superleague_source_gate_verified": true,
+      "independent_source_readback_checks_each": 266346,
+      "source_cache_max_bytes": 67108864,
+      "latest_consumer_evidence": "runs/TRANSFER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "converter_source_gate_verified": true,
+      "converter_sporting_table_preservation_verified": true,
+      "mixed_destination_native_gate_verified": true,
+      "mixed_destination_refs_each": 9,
+      "actual_final_writer_checks": 27
+    },
+    "C06": {
+      "status": "PRIVATE_SINGLE_PACKAGE_NATIVE_DATA_PREFLIGHT_ACTUAL_CONTROLLER_PASS_FM_PENDING",
+      "dependencies": [
+        "C02",
+        "C04",
+        "C05"
+      ],
+      "scope": "Exact SI-verified finalized46file world and16role runtime assembled with full modern/stock assets and own compatible INI. Native existingDane root checked unchanged;no native data redirection. Private catalog only,not production target/runtime admission.",
+      "technical_input_evidence": "runs/CONVERSION_FINALIZATION_AND_RUNTIME_PAIR_DELIVERY_20261130.json",
+      "technical_copy_evidence": "runs/name-readback-fix-20261201-a/stage/RESULT.json",
+      "runtime_admitted": false,
+      "si_accepted": true,
+      "si_review": "runs/name-readback-fix-20261201-a/current-normal-review/REVIEW.json",
+      "native_protocol_evidence": "runs/conversion-final-runtime-pair-20261201-a/RESULT.json",
+      "runtime_binding_proof": "runs/conversion-final-runtime-pair-20261201-a/runtime-binding-proof.json",
+      "runtime_protocol_checks": "PASS_OWNED_NOT_FM",
+      "post_si_path": "PASS_ACTUAL_USER_DECLARATION_AND_FULL_PROTECTED_NATIVE_READBACK",
+      "runtime_bundle_evidence": "runs/CONVERSION_FINAL_DATABASE_BINDING_DELIVERY_20261201.json",
+      "runtime_bundle": "runs/conversion-final-runtime-inputs-20261201-a",
+      "relocation_checks": 77,
+      "corruption_refusals": 7,
+      "latest_seed_gate_evidence": "runs/CONVERTER_TEAM_SOURCE_GATE_DELIVERY_20261201.json",
+      "source_gate_reproduction": "ACTUAL_TWO_SEEDS_AND_SIX_FORGERY_REFUSALS_PASS",
+      "latest_review_requirement": "Current exact user-confirmed SI inventory verified;no repeated editor action required",
+      "latest_evidence": "runs/CONVERSION_PRIVATE_PACKAGE_DELIVERY_20261201.json",
+      "user_si_open_save_close_confirmed": true,
+      "post_si_structural_checks_pass": true,
+      "next": "C07 newsmall own converted-source summer career only when user test finished;continue independent globalPERSON/chronology/TEAM and exclusively-superleague D05",
+      "si_acceptance_scope": "Actual USER open/save/close plus independent native format/protected-field readback;not FM/runtime/catalog",
+      "post_si_result": "runs/name-readback-fix-20261201-a/post-si-native/RESULT.json",
+      "final_database": "runs/conversion-final-database-20261201-a",
+      "final_database_metadata_verified": true,
+      "copied_final_binding": "runs/conversion-final-binding-20261201-a",
+      "final_binding_managed_checks": 156,
+      "final_binding_negative_cases": 2,
+      "candidate_target_revision": "UEFA_SOURCE_ERA_V1_ab6395dbe39e7e682db41b5071e20919b7f81f89a421b4c603b7cdee75740dc2",
+      "active_target_revision_admitted": false,
+      "full_game_assets": "runs/conversion-full-game-assets-20261201-a",
+      "game_asset_files_each": 590,
+      "catalog_candidate": "runs/conversion-catalog-20261201-a",
+      "catalog_owned_checks": 4,
+      "catalog_negative_cases": 3,
+      "gui_entrypoint": "FmLauncher.Program.Main",
+      "gui_metadata_evidence": "runs/conversion-gui-entrypoint-20261201-a/verified/RESULT.json",
+      "controller_rebuilt": false,
+      "private_package": "runs/conversion-private-package-20261201-a",
+      "private_database": "Dane/db/WorkbenchConvertedEXT_C06_20261201",
+      "private_package_files": 1206,
+      "private_config_checks": 12,
+      "private_config_rechecks": 11,
+      "private_runtime_checks": 65,
+      "private_runtime_negative_cases": 5,
+      "private_deployment_preflight_pass": true,
+      "isolated_native_user_data": false,
+      "native_preferences_written": false,
+      "remaining_writer_regression": "CLOSED_CURRENT_NAME_READER_AND14OP24ACTION_SCOPE;globalPERSON/chronology/otherTEAMscope remains",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C06",
+        "title": "SI i końcowe powiązanie z launcherem",
+        "section_sha256": "0e9712d11463dbf78f4b120bbe11c7790bdce7e08716b599f284833b05c7be38",
+        "requirements": [
+          "- Latest owned input-bundle delivery: relative16roles/19files,77real-controller checks after relocation,7corruption refusals,55targeted tests. Original sources/target untouched;no fullgame/finaldatabase/launcher admission. Actual SI/post-SI and final package still pending. Evidence Workbench/runs/CONVERSION_RUNTIME_BUNDLE_DELIVERY_20261130.json.",
+          "- Current 30 Nov: isolated45file SI-review copy prepared; original/source-era and final canonical inventory identities distinguished. Fresh exact owned native/controller/policy checks PASS83/1150/2115native +5/43/14managed;51Python tests. Actual SI/post-SI flow,final portable metadata/catalog/deployment,new target revision and FM acceptance PENDING. Existing target matrix and launcher unchanged. Evidence Workbench/runs/CONVERSION_FINALIZATION_AND_RUNTIME_PAIR_DELIVERY_20261130.json.",
+          "- Zależność: C05.",
+          "- Prace: przeprowadzić zapis SI, odczyt po SI i wyliczyć końcowe hashe. Zbudować osobny katalog kompatybilności oraz przenośny komplet zasobów.",
+          "- Wynik: baza wskazana jednoznacznie jako zgodna z konkretnym modułem.",
+          "- Odbiór: zmiana źródła po finalizacji jest wykrywana. Filtr ON i OFF zachowuje dotychczasowe reguły. Do momentu osobnego dowodu nie obiecujemy konwersji bez SI."
+        ]
+      }
+    },
+    "UCL-QA01": {
+      "status": "CASH_QA_NOT_STARTED_SEPARATE_FROM_USER_CLARIFIED_INDIVIDUAL_AWARDS",
+      "scope": "Actual Champions League award/TV credits versus approved policy;cash/category/FX,no native/module duplicate,reload and next-season behavior.",
+      "evidence": "FmLauncher/documentation/DATABASE_WORK_PACKAGES_20261130.md",
+      "game_accessed": false
+    },
+    "UCL-QA02": {
+      "status": "CURRENT_PERIOD_FM_REPAIR_AND_SAVE_RELOAD_PASS_CANDIDATES_WINNERS_PENDING",
+      "scope": "Individual LM awards and global annual/European Golden Boot; user clarification supersedes treating this report as club cash only. UCL-QA01 remains separate.",
+      "evidence": "runs/ucl-awards-audit-20261201-a/DAILY_REPAIR_RUNTIME_PASS.json",
+      "runtime_capture": "runs/ucl-awards-audit-20261201-a/runtime-20261201T082414520647Z/RESULT.json",
+      "core_x86_checks": 31,
+      "hook_abi_checks": 21,
+      "native_fix_fm_verified": true,
+      "global_awards_verified": false,
+      "production_database_writes": 0,
+      "save_reload_verified": true,
+      "new_save_authenticated": true,
+      "new_save_evidence": "runs/ucl-awards-audit-20261201-a/SAVE_A_AUTHENTICATED.json",
+      "reload_evidence": "runs/ucl-awards-audit-20261201-a/SAVE_RELOAD_RUNTIME_PASS.json"
+    },
+    "B08": {
+      "status": "TECHNICAL_PAIRED24_14OPERATIONS_PASS_REAL_PILOT_DEFERRED_SI_FM_PENDING",
+      "evidence": "runs/RETURN_TRANSFER_RELOAN_DELIVERY_20261201.json",
+      "real_transfer_pilot": false,
+      "SI": "PENDING",
+      "new_career": "PENDING",
+      "scope": "Technical copied own sources only;no approval of synthetic moves in production.",
+      "same_owner_reloan_evidence": "runs/BASELINE_RELOAN_DELIVERY_20261201.json",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B08",
+        "title": "Pilot zapisu na obu bazach",
+        "section_sha256": "845fb2683fccde65429929333997074172a27f797549647a6f8962c82e0fcc8a",
+        "requirements": [
+          "- Zależność: A09, B07.",
+          "- Prace: wykonać małą paczkę obejmującą różne typy ruchów; niezależnie odczytać zmienione osoby i ich relacje, porównać chronione pola i zgodność CLASSIC/EXT.",
+          "- Wynik: nowa testowa para, raport, instrukcja sprawdzenia w SI i grze.",
+          "- Odbiór: UID zachowane, brak nowych dubli, źródła niezmienne, poprawna ponawialność. SI i nowa kariera mają osobne statusy; testować zakończenie pożyczki i zaplanowane zdarzenie, jeśli występują w pilocie."
+        ]
+      }
+    },
+    "UCL-AWARDS01": {
+      "status": "FIRST_LM_CYCLE_UI_AND_SAME_PROCESS_RELOAD_PASS_COLD_SECOND_CYCLE_SCOPE_PENDING",
+      "evidence": "runs/ucl-awards-deferral-20261201-a/DELIVERY.json",
+      "core_checks": 87,
+      "hook_checks": 25,
+      "installed": true,
+      "history_2009_10_reconstructed": false,
+      "scope": "First2007/08cycle/UI/countermatch only;old2009/10 recovery,persistence,qualifier andBestPlayerweights/generalGoldenBoot remain pending",
+      "resume_evidence": "runs/ucl-awards-deferral-resume-20261201-a/DELIVERY.json",
+      "fresh_native_winner_acceptance": false,
+      "winner_verified": false,
+      "stats_scope": "NONEMPTY_RUNTIME_AND_SAMPLE_ANNUAL_TRANSFER_OBSERVED_FULL_FINAL_SCOPE_PENDING",
+      "latest_evidence": "runs/ucl-awards-deferral-resume-20261201-a/C_RELOAD_UI_AND_NATIVE_PASS.json",
+      "first_live_winners_verified": true,
+      "first_cycle_same_process_persistence": true,
+      "general_european_golden_boot_2008_ui_verified": true,
+      "general_boot_native_score_scope_fully_verified": false,
+      "general_boot_evidence": "runs/ucl-awards-deferral-resume-20261201-a/GENERAL_EUROPEAN_GOLDEN_BOOT_2008_UI_AND_CANDIDATES.json"
+    },
+    "A08": {
+      "status": "PARTIAL135_HISTORICAL_PLAYER_REACTIVATION_GUARD_PASS_ALL_CREATE_PENDING",
+      "evidence": "runs/HISTORICAL_DUPLICATE_IMPORT_DELIVERY_20261201.json",
+      "scope": "Canonical queue/reuse/batch135rejected per source;pair83 both endpoints blocked;not globalPERSON/CREATE/directlegacy admission",
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A08",
+        "title": "Jedna obowiązkowa kontrola dubli",
+        "section_sha256": "de833b476ab040a8bc6b68b630df894a64f55be9973c4deb3b3fea9bba29cb11",
+        "requirements": [
+          "- Zależność: A06–A07.",
+          "- Prace: podłączyć istniejący guard do wszystkich wspieranych CREATE; aktualizacje istniejących osób nie mogą tworzyć PERSON. Sprawdzać obie podstawy i nowe rekordy bieżącej paczki. Przy bliskim kandydacie pytać o decyzję, nie scalać.",
+          "- Wynik: wspólna bramka tożsamości i lista konfliktów, z zabezpieczeniem przed reaktywacją wycofanych dubli.",
+          "- Odbiór: przypadki identycznej nazwy, aliasu, daty przesuniętej kalendarzem, dwóch graczy o tej samej nazwie i dwóch CREATE tej samej osoby dają właściwy wynik. Brak danych identyfikacyjnych nie obchodzi bramki."
+        ]
+      }
+    },
+    "A09": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "A09",
+        "title": "Odbiór warsztatu",
+        "section_sha256": "2dceb7de6ec112ebb4c10aa21d19d93cff543b655692af72be260d20942a7099",
+        "requirements": [
+          "- Zależność: A04, A07–A08.",
+          "- Prace: porównać nowy przebieg ze starymi sprawdzonymi operacjami na tej samej próbce. Zweryfikować niezmienione pola i wspólny zakres CLASSIC/EXT.",
+          "- Wynik: pierwsza wspierana wersja warsztatu, instrukcja i dowody. Nie trzeba w tym etapie przepisywać każdego dawnego skryptu.",
+          "- Odbiór: funkcjonalna zgodność i jawny pomiar oszczędności. Kolejne narzędzia przenosić do katalogu, gdy potrzebuje ich konkretne zadanie."
+        ]
+      }
+    },
+    "B02": {
+      "status": "MANUAL_OFFLINE_BATCH_COVERAGE_RESTART_PASS_LIVE_AND_UID_BRIDGE_PENDING",
+      "scope": "Pinned SDK/raw cache plus manual retained job plans for league clubs/squads/player histories;10collector tests andactual4jobs/45responses/49cache-only reads pass",
+      "next": "Authenticate/rebuild collection observations before source movement and UID review;live backend/resource admission and real post-winter pilot remain separate",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B02",
+        "title": "Wspólne pobieranie i cache źródeł",
+        "section_sha256": "7c6008ac983a3fb254cb44b9ac2283db13f9d350e09c0d0c786733739c6b6925",
+        "requirements": [
+          "- Zależność: A02, B01. Użyć istniejącego SDK i wcześniejszych surowych odpowiedzi jako materiału testowego.",
+          "- Prace: przypiąć wersję biblioteki; zachować każdą odpowiedź przed uproszczeniem, także historie pobierane wewnętrznie przez SDK. Dodać ograniczenie tempa, timeouty, liczbę prób i wznowienie po przerwaniu.",
+          "- Wynik: kolektor z raportem pokrycia, kosztu żądań i błędów. Ręczne uruchamianie cyklu miesięcznego/dwumiesięcznego, bez automatycznej publikacji.",
+          "- Odbiór: brak odpowiedzi i pusta kadra są rozróżniane; ponowienie korzysta z poprawnego cache; żaden błąd HTTP nie generuje odejścia gracza."
+        ]
+      },
+      "evidence": "runs/TM_BATCH_COLLECTOR_DELIVERY_20261201.json",
+      "raw_http_cache_implemented": true,
+      "manual_offline_collector_implemented": true
+    },
+    "B07": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B07",
+        "title": "Podgląd całej paczki przed zapisem",
+        "section_sha256": "fca37c4041cc58aad04e97481eadec2a9c76a0e38140e383c423bd0e290b7c5c",
+        "requirements": [
+          "- Zależność: B05–B06.",
+          "- Prace: zestawić old→new, listę zmian kontraktów, liczbę osób/umów, obie gałęzie i odłożone konflikty. Zatwierdzone podzbiory muszą mieć własny manifest, bez zgubienia zależnych ruchów.",
+          "- Wynik: konkretna paczka do oceny, bez potrzeby ręcznego wprowadzania danych klubów przez użytkownika przy każdym graczu.",
+          "- Odbiór: przed wykonaniem dokładnie wiadomo, co się zmieni; osoba o znanym UID nie otrzymuje nowego profilu."
+        ]
+      }
+    },
+    "B09": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "B09",
+        "title": "Druga aktualizacja i normalna praca",
+        "section_sha256": "f698ab01ea31f1d44c6616eea6d3febfc4f213b4b560ad8b9890ce5d05e80ce3",
+        "requirements": [
+          "- Zależność: B08.",
+          "- Prace: przeprowadzić następny cykl z nowymi i skorygowanymi danymi. Zmierzyć liczbę ponownie wykorzystanych mapowań i liczbę pytań do użytkownika.",
+          "- Wynik: procedura miesięcznej/dwumiesięcznej aktualizacji z możliwością wznowienia.",
+          "- Odbiór: stare poprawne ruchy nie są ponownie nakładane, użytkownik nie wyszukuje drugi raz zatwierdzonych UID, korekta źródła daje widoczną rewizję. Pełny zakres lig rozszerzać dopiero po pilocie."
+        ]
+      }
+    },
+    "C07": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C07",
+        "title": "Próby na trzech klasach baz",
+        "section_sha256": "e898091b6fbc3555713dffc48226b54405007bf63597dc850fd1c356b6f4c616",
+        "requirements": [
+          "- Zależność: C06.",
+          "- Prace: kolejno nasza CLASSIC, jedna obca baza standardowa, potem baza z niestandardowymi klubami/UID. Nie wybierać od razu najbardziej złożonej bazy jako jedynej próbki.",
+          "- Wynik: raporty osobno dla każdej klasy wejścia i instrukcja obsługi wyjątków.",
+          "- Odbiór: nowa kariera, poprawna obsada, utrzymanie klubów w małej bazie, zapis/wczytanie, eliminacje i następny sezon. Alternatywny start sprawdzić tam, gdzie jest deklarowany jako obsługiwany."
+        ]
+      }
+    },
+    "C08": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "C08",
+        "title": "Powtarzalna produkcja wewnętrzna",
+        "section_sha256": "71aea3fc38995effd56aa368fc2a7d9e0a4f40f02711dc615a348a55a0b01606",
+        "requirements": [
+          "- Zależność: C07.",
+          "- Prace: zamrozić wersję profilu, listę obsługiwanych wejść i instrukcję wznowienia. Rozstrzygnięcia tożsamości zachować dla danej linii bazy.",
+          "- Wynik: komenda przygotowująca znaną bazę bez ponownej analizy jej struktur.",
+          "- Odbiór: identyczne wejścia i decyzje dają identyczne znaczenie danych; nieznana klasa źródła ma jasny raport zamiast zgadywania. Zmiana obecnej produkcji dwóch własnych gałęzi wymaga osobnej akceptacji po tym etapie."
+        ]
+      }
+    },
+    "D06": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D06",
+        "title": "Wyłączenie pozostałych rozgrywek klubowych",
+        "section_sha256": "7fbe43f7e48e697d74c8f4e1c399cac0c13009be3f8c1c33f3e3853bfb071045",
+        "requirements": [
+          "- Zależność: D05.",
+          "- Prace: rozszerzać wyłączenie kategoriami: inne ligi krajowe, puchary, rezerwy/juniorzy, pozostałe kontynenty i turnieje światowe. Testować punkty natywnej automatycznej reaktywacji.",
+          "- Wynik: jedynie zatwierdzone superligi planują oficjalne mecze klubowe.",
+          "- Odbiór: porównać harmonogramy, wydarzenia i liczniki symulacji; uwzględnić mecze uproszczone i kalendarze doładowywane na żądanie. Brak danych w jednym odczycie nie jest dowodem braku rozgrywek."
+        ]
+      }
+    },
+    "D07": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D07",
+        "title": "Reprezentacje i powołania",
+        "section_sha256": "66a437cb1c02f8cf469dd740c87b5e0472325bb6bcfb80759abab9f0d5d1de90",
+        "requirements": [
+          "- Zależność: D02, częściowo równoległe do D06 po poznaniu właścicieli obiektów.",
+          "- Prace: wyłączyć seniorów, młodzież, kwalifikacje, turnieje i automatyczne powołania związane z wyłączonymi rozgrywkami. Rozstrzygnąć reprezentacyjne mecze towarzyskie według zatwierdzonego zakresu.",
+          "- Wynik: brak aktywnych rozgrywek i powołań reprezentacyjnych w eksperymencie.",
+          "- Odbiór: brak wyjazdów, meczów i blokujących oczekiwań na reprezentację przez pełny cykl sezonu. Narodowość graczy pozostaje zachowana."
+        ]
+      }
+    },
+    "D10": {
+      "status": "PLANNED_ACCEPTANCE_NOT_YET_PROVEN",
+      "scope": "Explicit original plan stage;do not infer completion from partial neighboring deliveries",
+      "next": "Implement and verify original work/output/acceptance criteria",
+      "completion_verified": false,
+      "original_plan_specification": {
+        "plan": "FmLauncher\\documentation\\DATABASE_WORK_PACKAGES_20261130.md",
+        "stage_id": "D10",
+        "title": "Pierwszy pełny sezon i dwa przejścia",
+        "section_sha256": "2958eee862d242c12eb9c1864098dceb3fb5c7ee9553314ea6aa7f802f4ee3a1",
+        "requirements": [
+          "- Zależność: D06–D09.",
+          "- Prace: sprawdzić pierwszy sezon, zapis w świeżym procesie, zamknięcie sezonu, kolejny terminarz i dojście do trzeciego sezonu. Po ustabilizowaniu używać większych odcinków urlopu, zamiast zapisu przy każdej rundzie.",
+          "- Wynik: raport wszystkich dozwolonych i nieoczekiwanych aktywności oraz krótka lista pozostałych błędów.",
+          "- Odbiór: tylko superligi pozostają aktywne po resetach, wszystkie mecze się odbywają, mistrzowie/historia/finanse zachowane, brak powrotu starych rozgrywek."
+        ]
+      }
+    }
+  },
+  "validation": {
+    "tests_passed": 16,
+    "database_writes": 14,
+    "launcher_started": "No launcher/FM actions in this delivery; user career continues independently",
+    "next": "Integrate remaining existing-entity operations/historical identities;C06foreign-era andsuperleague owner/hooks/global suppression remain active.",
+    "tests_scope": "Earlier16 tests PASS; two new RelationIndexTests PASS after dependency audit, actual hidden native preview PASS; full discovery refused then replaced by verified targeted tests",
+    "relation_index_tests_passed": 3,
+    "pre_state_tests_passed": 4,
+    "native_pair_scope": "Five different fictional technical operations on each own X54/X54EXT source; full338421 PLAYER export and exact binary/owner/roster/loan readback each.",
+    "production_writer_approved": false,
+    "loan_pre_state_tests_passed": 4,
+    "production_database_writes": 0,
+    "protected_source_writes": 0,
+    "release_preflight_and_binary_tests_passed": 3,
+    "latest_targeted_tests_passed": 80,
+    "latest_tests_scope": "Baseline loan chronology/identity plus all mixed manager/name/ability/retirement/loan/release guards; actual paired22-action native fixture and three direct native pre-output refusals",
+    "database_writes_scope": "Native technical fixtures only; zero accepted/source/production edits",
+    "latest_conversion_transformed_dat_files": 3,
+    "latest_conversion_copied_other_dat_files": 7,
+    "latest_superleague_native_copy": "runs\\superleague-native-copy-20261130-a",
+    "latest_window_model_checks": 27,
+    "latest_native_money_checks": 177,
+    "latest_native_year_checks": 1307,
+    "latest_fresh_process_checks": 74,
+    "latest_native_pair": "runs/baseline-loan-paired-executor-20261130-a"
+  },
+  "pending_user_decisions": [
+    {
+      "uid": 1683001569,
+      "topic": "Ronaldinho wage difference CLASSIC1500/EXT2649 GBP/week",
+      "proposal": 1500,
+      "scope": "Future new paired copies only",
+      "status": "ASKED_PENDING_REPLY"
+    },
+    {
+      "topic": "Foreign EXT initial results absent from source",
+      "proposal": "Use source data first;explicit reputation plus small saved random fallback for missing tables",
+      "alternative": "Stop conversion until full historical facts are supplied",
+      "scope": "Foreign conversion initial sporting facts only; current X54 inputs unchanged",
+      "status": "ASKED_ASYNC_PENDING_REPLY"
+    }
+  ],
+  "verification": {
+    "latest_manager_native_pair": "runs/manager-confidence-native-pair-20261130-a",
+    "latest_native_pair": "runs/baseline-loan-paired-executor-20261130-a",
+    "latest_targeted_tests": 80,
+    "manager_name_identity": "runs/MANAGER_NAME_UID_DELIVERY_20261130.json",
+    "latest_source_era_input_candidate": "runs/source-era-x54-inputs-20261130-c",
+    "latest_converter_targeted_tests": 92,
+    "latest_runtime_bundle": "runs/source-era-runtime-inputs-20261130-c",
+    "latest_runtime_bundle_evidence": "runs/CONVERSION_RUNTIME_BUNDLE_DELIVERY_20261130.json",
+    "latest_runtime_bundle_checks_scope": "77complete-controller checks,7corruption refusals;owned copies,no FM",
+    "latest_team_identity_evidence": "runs/TEAM_TAIL_READBACK_DELIVERY_20261130.json",
+    "latest_team_identity_tests": 18,
+    "current_name_export_evidence": "runs/CONFIRMED_NAME_EXPORT_POST_SI_DELIVERY_20261201.json",
+    "current_indexes": {
+      "CLASSIC": {
+        "players": "runs/name-readback-fix-20261201-a/CLASSIC-players.sqlite",
+        "relations": "runs/name-readback-fix-20261201-a/CLASSIC-relations.sqlite"
+      },
+      "EXT": {
+        "players": "runs/name-readback-fix-20261201-a/EXT-players.sqlite",
+        "relations": "runs/name-readback-fix-20261201-a/EXT-relations.sqlite"
+      }
+    },
+    "latest_final_database_binding": "runs/CONVERSION_FINAL_DATABASE_BINDING_DELIVERY_20261201.json",
+    "latest_assets_catalog_gui": "runs/CONVERSION_ASSETS_CATALOG_GUI_DELIVERY_20261201.json"
+  },
+  "goal_resume_20261201": {
+    "status": "USER_RESUMED_ACTIVE_INCOMPLETE",
+    "previous_goal_turn_classification": "progress",
+    "current_delivery": "runs/CONVERSION_ASSETS_CATALOG_GUI_DELIVERY_20261201.json",
+    "current_career_access": false
+  }
+}

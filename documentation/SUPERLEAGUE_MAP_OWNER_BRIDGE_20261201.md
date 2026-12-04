@@ -1,0 +1,22 @@
+# Master map to registration owner — 1 December2026
+
+The full61-group snapshot from the current user's paused UEFA world now passes through an integrity-checked test bridge into the compiled registration owner. All51 observed country groups are tested as hypothetical hosts. None is selected or approved as the actual superleague host.
+
+`superleague_map_owner_checks.py` verifies producer/capture pins,the exact passive report hash,its declared world-tag inputs,and count/epoch/scope. It encodes only bounded numeric values in a new780-byte `SGMTEST1` fixture. The explicit `TESTONLY` filename/magic belongs solely to the owned checker;no FM payload loader accepts it. The native checker does NOT dereference captured addresses and never calls their callbacks. It compares their numeric values while invoking only its own known callback.
+
+For each of51 hypothetical hosts,the complete61-entry map is published. Exactly that host retains registration,all other known groups are suppressed,and an unknown pointer refuses. The test holds a callback while requesting another world,requires drain completion,then republishes the SAME pointer values with a new owner generation. Old acquisitions/releases refuse despite address reuse. The observed FM epoch2 is INPUT EVIDENCE;the owned test starts at generation1. These counters belong to different owners and are never silently equated.
+
+Final build -b passes7,621 native assertions and153 owned callbacks. Seven Python tests check wire order,strict types/world/epoch/count,source/report pins,passive scope and refusal before output. Twelve direct compiled forgeries refuse BEFORE owner initialization:truncation,trailing bytes,wrong magic,count overflow,zero epoch/world,duplicate pointer,unknown kind,zero/negative/duplicate country UID and duplicate shared kind. Build -a is retained;the final -b adds signed country-UID bounds and the independent world-tag consistency guard. No warning suppression;MSVC /W4 /WX remains enabled.
+
+Source CLASSIC41/EXT40,8legacy sources,16runtime roles+matrix and userSI45 files rehash unchanged. This bridge accesses no running FM process. The previous map observation was separately passive. Captured pointers are not portable artifacts and this fixture is NOT deployable. It does not choose the host,install actual new/reset/load/seeding/callup hooks or native hold transport,or prove global deactivation.
+
+Evidence: `FM08-Database-Workbench/runs/SUPERLEAGUE_MAP_OWNER_BRIDGE_DELIVERY_20261201.json`. Next bind the owner/decoder to the actual verified pre-registration lifecycle boundary and refusal mechanism before building a superleague FM test package. The separate converted-source C06 acceptance,other tooling entities/globalPERSON/CREATE,actual host season,substitutions and TV/save acceptance remain open.
+
+
+## Shared group lifetime for scoped activity adapters - 1 December2026
+
+The existing native registration owner now exposes sg_owner_enter_group for identity/lifetime leases used by initializer/seeding adapters. It returns OFF/HOST/OTHER only after current immutable map/generation checks. It does NOT classify a TEAM kind or mutate a native group. HOST and OTHER both obtain a serial/lease with callback=NULL:release is mandatory whenever serial is nonzero,even without a callback. Registration and group scopes share one64-slot lease pool and world drain;OFF/unrelated resolver behavior remains unchanged. One private locked allocator serves both.
+
+Final owner48,399assertions with8stressworkers holding mixed registration/group tickets plus1heldworker;captured61numeric groups tested under all51hypothetical hosts:16,954assertions/3,111scoped group leases. NinePython guards and12direct compiled malformed captured-input refusals PASS. Existing owner sources and harnesses preserved under runs/superleague-group-scope-20261201-a/before. Previous owner/bridge reports retain their original code pins and are historical;do not rewrite them. Current delivery:runs/SUPERLEAGUE_GROUP_SCOPE_DELIVERY_20261201.json.
+
+No actual init/reset/load/seeding/callup hooks or native hold transport installed. Every future adapter must honor DRAINING and release on every normal/error/exception exit;classification alone never authorizes mode/active writes or COMP removal. Captured pointers remain numeric test data,never dereferenced. Protected41/40,8legacy,16roles+matrix,userSI45 exact. Catalogue remains80,full goal ACTIVE.

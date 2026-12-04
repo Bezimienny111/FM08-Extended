@@ -41,6 +41,12 @@ public sealed class LauncherConfiguration
     // Keep the schema1 JSON mirror readable by those releases.
     [JsonIgnore]
     public bool TeamTalkReactionsEnabled { get; set; }
+    // One whole-module setting. Optional INI-only key keeps strict schema1
+    // JSON readers compatible; a missing key selects the classic mode.
+    [JsonIgnore]
+    public bool ModernUefaEnabled { get; set; }
+    [JsonIgnore]
+    public bool NewgenPositionalShapingEnabled { get; set; }
     public bool LeagueReputationEnabled { get; set; }
     public bool LeagueDiagnosticsEnabled { get; set; }
     public bool AgingDelayEnabled { get; set; }
@@ -150,6 +156,12 @@ public sealed class ConfigurationStore(string path)
         UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow,
         Converters = { new JsonStringEnumConverter<DisplayMode>(allowIntegerValues: false) }
     };
+
+    // JSON intentionally omits the optional INI-only settings. Include them
+    // in dirty detection so changing only a module flag is still persisted.
+    internal static string Fingerprint(LauncherConfiguration config) =>
+        JsonSerializer.Serialize(config, JsonOptions) + "\n" + config.TeamTalkReactionsEnabled
+        + "\n" + config.ModernUefaEnabled + "\n" + config.NewgenPositionalShapingEnabled;
 
     public LauncherConfiguration? Load()
     {
@@ -264,6 +276,8 @@ internal static class IniConfiguration
         config.PositionHighlightsEnabled = B("Features", "PositionHighlightsEnabled", config.PositionHighlightsEnabled);
         config.HiddenAttributesEnabled = B("Features", "HiddenAttributesEnabled", config.HiddenAttributesEnabled);
         config.TeamTalkReactionsEnabled = B("Features", "TeamTalkReactionsEnabled", config.TeamTalkReactionsEnabled);
+        config.ModernUefaEnabled = B("Features", "ModernUefaEnabled", config.ModernUefaEnabled);
+        config.NewgenPositionalShapingEnabled = B("Features", "NewgenPositionalShapingEnabled", false);
         config.LeagueReputationEnabled = B("Features", "LeagueReputationEnabled", config.LeagueReputationEnabled);
         config.LeagueDiagnosticsEnabled = B("Features", "LeagueDiagnosticsEnabled", config.LeagueDiagnosticsEnabled);
         config.AgingDelayEnabled = B("Features", "AgingDelayEnabled", config.AgingDelayEnabled);

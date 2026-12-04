@@ -1,0 +1,12 @@
+{
+  "status": "IMPLEMENTED_OFFLINE_PASS_LIVE_PAUSED_VIEW_CONFIRMED_GOAL_PENDING",
+  "fmPid": 9548,
+  "viewerPid": 11644,
+  "activeLauncherPackageUnchanged": true,
+  "originalNativeAndGameUntouched": true,
+  "assistants": "presentation-derived",
+  "netDepthNativeDisplayUnits": 35,
+  "checks": "CHECKS.json",
+  "preflight": "PACKAGE_PREFLIGHT.json",
+  "windowCorrection": "LIVE_WINDOW_CORRECTION.json"
+}

@@ -18,3 +18,9 @@ This English record summarizes explicit session instructions; it is not an engin
 -14November: X22 test completed through2011; X23 SI save and new career confirmed, editor closed.
 -14November: begin separate X24 to set project-scheduled retirements to1January2007 and verify every affected player's contract/loan cancellation.
 -14November: create this English documentation and push it to the already created backup branch; notify the user with its link.
+
+
+18 November2026: user approved no separate bonus for the new modernCL/EL playoff round. Retain classical financial rates fromR16; Conference future-rate prototype remains disabled. Current structural runtime still has zero diagnostic money and is not the final promised gameplay package.
+
+
+18November2026 session close: CLfinalEUR7m winner/EUR4m loser approved; full classic TV in first concrete3cup package required, not deferred. User requested future realistic prize andTVincreases but approved no new values yet. Seven UI/qualification/finance follow-ups are recorded in NEXT_SESSION_TASKS_20261118.json; user-confirmed frozen second-season entrants is priority0. Stop/pause goal on explicit session end; no automatic game close.

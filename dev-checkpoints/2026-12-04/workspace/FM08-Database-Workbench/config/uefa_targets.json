@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "UEFA_MODERN_TRANSFERGUARD_X54_V1",
+      "controller_sha256": "0d669157287b93c880c400b5a39dca1458e4b480bd1703ee355ffbea9aebecf5",
+      "native_module_sha256": "dc7be22e666d9dd1ce83e74d2ee41f0c8a45495f9212aa5ca96b109784cd804d",
+      "game_sha256": "157f484be2ead4ab27006d1002c2c666a7228197b88b14c8d026e76f31b1d62d",
+      "rules_sha256": "be3569c66bea24488514224cc0f92f483a0670983d1c8fb5c5f7454a485813d7",
+      "rates_sha256": "e6a58f905874939019224a8272294feface71355390f62311c8d3d3ab357db1b",
+      "approval_sha256": "c1c7ec3d6b9978042eab86af07386e7ceda46f87a1d67a0e127d719f4159993d",
+      "scope": "Observed admitted controller/native/rules/policy pair, not arbitrary future builds or foreign database acceptance",
+      "active_input_sha256": {
+        "Game": "157f484be2ead4ab27006d1002c2c666a7228197b88b14c8d026e76f31b1d62d",
+        "Module": "dc7be22e666d9dd1ce83e74d2ee41f0c8a45495f9212aa5ca96b109784cd804d",
+        "Seed": "c232e3af1e091a8e454f472735f18fc17e4abba5d7ec3bcc9c73ceb45799975c",
+        "SeedJson": "6f1ecc7e7b0d58b36f627d06bf0e128c3def2847b44e2b0f74025dddee6b61d5",
+        "Helper": "0d669157287b93c880c400b5a39dca1458e4b480bd1703ee355ffbea9aebecf5",
+        "Resources": "c243eaa80ea436601d2dfd5a743e0d0706ab7b85fb532c0a7074212a29867e33",
+        "Cup:1301394": "028aca8965ee04ee061ff398765f8a2837eb7a0eac226f0cd781b08bffb1b6b3",
+        "Cup:1301396": "0225fb989107c6a944e37517c930996c6a15eeb57eebb3e3d0cd0a224762c6c9",
+        "Cup:99000001": "95eab2776f0dd1859bdde71ace9558f0e442c209b3421169dded572d02877201",
+        "Annual:ReferenceData": "1ba073b8e9505aae8ce4df6a2e57a3f15525b46d9f1ea8b02f0f132773c4e42b",
+        "Annual:CountryRegistry": "5b9a8db52186f1f63c0077622c7313448e97ee83b4ed6526ffbbb053be86ee2e",
+        "Annual:FirstDraw": "a0fc8c786aa0f749d2e93c68f7629475b7b00eceaca0ab09ece7ff325027ec5f",
+        "Annual:InitialDomesticResults": "bd6fb5447c8c954d3453709efe790324d5313e280a9a7edcf05398397130bf5b",
+        "ModernMoney:Rates": "e6a58f905874939019224a8272294feface71355390f62311c8d3d3ab357db1b",
+        "ModernMoney:Approval": "c1c7ec3d6b9978042eab86af07386e7ceda46f87a1d67a0e127d719f4159993d",
+        "ModernMoney:RuntimeProof": "30a169b6a169d3daddae6e9336238d43c448a47bce85c09cd59db61f437b31ca"
+      },
+      "source_input_policy": "Exact reviewed reference inputs; UID/era-rebound datasets require a new reviewed target input revision"
+    }
+  ]
+}

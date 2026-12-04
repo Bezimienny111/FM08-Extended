@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "status": "REAL_TRANSFER_PILOT_DEFERRED_BY_USER",
+  "decision_date": "2026-11-30",
+  "target_period": "AFTER_WINTER_TRANSFER_WINDOW",
+  "exact_cutoff_date": null,
+  "leagues": null,
+  "real_pilot_collection_now": false,
+  "real_pilot_import_now": false,
+  "offline_and_fictional_fixture_work_allowed": true,
+  "automatic_schedule": false,
+  "user_reply": "na razie nei robimy pilota, myślę że najbliższy termin to będzie koniec zimowego kienka"
+}

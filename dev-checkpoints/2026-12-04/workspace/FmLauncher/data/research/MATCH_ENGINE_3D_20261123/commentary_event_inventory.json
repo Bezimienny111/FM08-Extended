@@ -1,0 +1,6001 @@
+{
+  "source": "J:\\FM08dev\\data\\match events\\events.cfg",
+  "sha256": "d6670624c5a6331ad3c17834650aca8f1ffe9d9f89a14d58fde54c906ed65a52",
+  "limitation": "commentary vocabulary only; no proof of physics/decision formula, motion field or action-to-event mapping",
+  "events": [
+    {
+      "symbol": "EVENT_WAIT",
+      "id": 0,
+      "line": 7,
+      "config": "= 0, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_BALL_GOES_LOOSE",
+      "id": 1,
+      "line": 542,
+      "config": "= 1, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_LOSE_CONTROL_OF_BALL",
+      "id": 2,
+      "line": 989,
+      "config": "= 2, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_GROANS"
+    },
+    {
+      "symbol": "EVENT_FINDS_A_GAP",
+      "id": 3,
+      "line": 1740,
+      "config": "= 3, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_GREAT_FIRST_TOUCH",
+      "id": 4,
+      "line": 2155,
+      "config": "= 4, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_CLEAN_THROUGH",
+      "id": 5,
+      "line": 2906,
+      "config": "= 5, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_CLEAN_THROUGH_ILLEGAL",
+      "id": 6,
+      "line": 3681,
+      "config": "= 6, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_MOVE_ONTO_PASS",
+      "id": 7,
+      "line": 4220,
+      "config": "= 7, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TURN",
+      "id": 8,
+      "line": 4947,
+      "config": "= 8, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TURN_OPPONENT",
+      "id": 9,
+      "line": 5526,
+      "config": "= 9, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_RUN_PAST_OPPONENT",
+      "id": 10,
+      "line": 6289,
+      "config": "= 10, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL",
+      "id": 11,
+      "line": 7160,
+      "config": "= 11, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL_AGAIN",
+      "id": 12,
+      "line": 7811,
+      "config": "= 12, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TAKE_ON_OPPONENT",
+      "id": 13,
+      "line": 8526,
+      "config": "= 13, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CUTS_INSIDE",
+      "id": 14,
+      "line": 9281,
+      "config": "= 14, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GETS_TO_THE_BYLINE",
+      "id": 15,
+      "line": 9892,
+      "config": "= 15, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_BRINGS_BALL_INTO_AREA",
+      "id": 16,
+      "line": 10143,
+      "config": "= 16, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_CROSSES_HALFWAY_LINE",
+      "id": 17,
+      "line": 10882,
+      "config": "= 17, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_TAKES_BALL_TO_LEFT",
+      "id": 18,
+      "line": 11513,
+      "config": "= 18, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TAKES_BALL_TO_RIGHT",
+      "id": 19,
+      "line": 12220,
+      "config": "= 19, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FORCED_BACK",
+      "id": 20,
+      "line": 12935,
+      "config": "= 20, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_GO_ROUND_KEEPER",
+      "id": 21,
+      "line": 13554,
+      "config": "= 21, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_HIGH_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_INJURED_FORCED_OFF",
+      "id": 22,
+      "line": 14301,
+      "config": "= 22, 2, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_INJURED_SENT_OFF",
+      "id": 23,
+      "line": 14968,
+      "config": "= 23, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_INJURED_GOES_ON",
+      "id": 24,
+      "line": 15299,
+      "config": "= 24, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_MAKING_CHANGES",
+      "id": 25,
+      "line": 15714,
+      "config": "= 25, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_MAKING_CHANGE",
+      "id": 26,
+      "line": 16417,
+      "config": "= 26, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_SUBSTITUTION",
+      "id": 27,
+      "line": 17132,
+      "config": "= 27, 1, 0, 0, 0, 1, 0, 0, 1, SOUND_APPLAUD_OFF"
+    },
+    {
+      "symbol": "EVENT_DOUBLE_SUBSTITUTION",
+      "id": 28,
+      "line": 17935,
+      "config": "= 28, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_WINS_JUMPFORBALL",
+      "id": 29,
+      "line": 18366,
+      "config": "= 29, 0, 0, 0, 0, 0, 0, 0, 0,"
+    },
+    {
+      "symbol": "EVENT_SCATTER_INTERCEPT",
+      "id": 30,
+      "line": 19057,
+      "config": "= 30, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOOD_INTERCEPT",
+      "id": 31,
+      "line": 19588,
+      "config": "= 31, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_APPRECIATION, SOUND_LIGHT_ANNOYANCE_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_INTERCEPT_THROUGH_BALL",
+      "id": 32,
+      "line": 20383,
+      "config": "= 32, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPRECIATION, SOUND_DISAPPOINTMENT_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PERFECT_GOALIE_SMOTHER_AT_FEET",
+      "id": 33,
+      "line": 20994,
+      "config": "= 33, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_APPRECIATION, SOUND_ANNOYANCE_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PERFECT_SLIDE_TACKLE",
+      "id": 34,
+      "line": 21589,
+      "config": "= 34, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_PERFECT_BLOCK_TACKLE",
+      "id": 35,
+      "line": 22344,
+      "config": "= 35, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_PERFECT_OBSTRUCT",
+      "id": 36,
+      "line": 22915,
+      "config": "= 36, 0, 0, 0, 0, 0, 1, 0, 0, SOUND_ANNOYANCE_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_BLOCK_SHOT",
+      "id": 37,
+      "line": 23462,
+      "config": "= 37, 0, 0, 0, 0, 0, 1, 0, 0, SOUND_QUICK_OOOHH_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_BLOCK_SHOT_HEADER",
+      "id": 38,
+      "line": 24085,
+      "config": "= 38, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_QUICK_OOOHH_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_ATTEMPT_PASS_CHIP",
+      "id": 39,
+      "line": 24564,
+      "config": "= 39, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ATTEMPT_PASS_CROSS",
+      "id": 40,
+      "line": 25147,
+      "config": "= 40, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ATTEMPT_PASS_FLOOR",
+      "id": 41,
+      "line": 25838,
+      "config": "= 41, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ATTEMPT_PASS_LONG_HIGH",
+      "id": 42,
+      "line": 26145,
+      "config": "= 42, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ATTEMPT_PASS_LONG_MID",
+      "id": 43,
+      "line": 26960,
+      "config": "= 43, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_TO_RUN_ONTO_LOW",
+      "id": 44,
+      "line": 27503,
+      "config": "= 44, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADER_PASS",
+      "id": 45,
+      "line": 28178,
+      "config": "= 45, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_TO_RUN_ONTO_HIGH",
+      "id": 46,
+      "line": 28453,
+      "config": "= 46, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEAD_CLEAR",
+      "id": 47,
+      "line": 29328,
+      "config": "= 47, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CLEAR_BALL",
+      "id": 48,
+      "line": 29955,
+      "config": "= 48, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_NERVOUS_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_HEAD_IT",
+      "id": 49,
+      "line": 30766,
+      "config": "= 49, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_IT",
+      "id": 50,
+      "line": 31105,
+      "config": "= 50, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_IT",
+      "id": 51,
+      "line": 31504,
+      "config": "= 51, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_KICK_OFF",
+      "id": 52,
+      "line": 31723,
+      "config": "= 52, 1, 0, 0, 0, 0, 0, 1, 0, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_RESTART_CORNER",
+      "id": 53,
+      "line": 31870,
+      "config": "= 53, 1, 0, 1, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_RESTART_THROW_IN",
+      "id": 54,
+      "line": 32197,
+      "config": "= 54, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_RESTART_GOAL_KICK",
+      "id": 55,
+      "line": 32748,
+      "config": "= 55, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_RESTART_OFFSIDE",
+      "id": 56,
+      "line": 33055,
+      "config": "= 56, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANNOYANCE, SOUND_RELIEF_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_RESTART_FREEKICK",
+      "id": 57,
+      "line": 33706,
+      "config": "= 57, 0, 0, 0, 0, 0, 1, 0, 0, SOUND_LIGHT_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_RESTART_PENALTY",
+      "id": 58,
+      "line": 34217,
+      "config": "= 58, 1, 0, 1, 0, 6, 0, 0, 0, SOUND_PENALTY_CELEBRATIONS, SOUND_ANNOYANCE_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_TAKE_THROW_IN",
+      "id": 59,
+      "line": 34764,
+      "config": "= 59, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_TAKE_THROW_IN_NO_DEST",
+      "id": 60,
+      "line": 35127,
+      "config": "= 60, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_TAKE_FREE_KICK",
+      "id": 61,
+      "line": 35450,
+      "config": "= 61, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TAKE_GOAL_KICK",
+      "id": 62,
+      "line": 36081,
+      "config": "= 62, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TAKE_PENALTY",
+      "id": 63,
+      "line": 36584,
+      "config": "= 63, 1, 0, 0, 0, 0, 2, 1, 0, SOUND_WHISTLE_PEN_TAKER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_TAKE_CORNER",
+      "id": 64,
+      "line": 37407,
+      "config": "= 64, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DEFAULT_SHOT",
+      "id": 65,
+      "line": 38342,
+      "config": "= 65, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_DEFLECTED_WIDE",
+      "id": 66,
+      "line": 38561,
+      "config": "= 66, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_DEFLECTED_WIDE",
+      "id": 67,
+      "line": 38820,
+      "config": "= 67, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_DEFLECTED",
+      "id": 68,
+      "line": 38955,
+      "config": "= 68, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_DEFLECTED",
+      "id": 69,
+      "line": 39350,
+      "config": "= 69, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_LOW_DRIVE",
+      "id": 70,
+      "line": 39717,
+      "config": "= 70, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_LOW_DRIVE_LEFT_FOOT",
+      "id": 71,
+      "line": 40392,
+      "config": "= 71, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_LOW_DRIVE_RIGHT_FOOT",
+      "id": 72,
+      "line": 41143,
+      "config": "= 72, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_CHIP",
+      "id": 73,
+      "line": 41898,
+      "config": "= 73, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_CHIP_GOALIE",
+      "id": 74,
+      "line": 42465,
+      "config": "= 74, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_LOB",
+      "id": 75,
+      "line": 42916,
+      "config": "= 75, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_LOB_GOALIE",
+      "id": 76,
+      "line": 43703,
+      "config": "= 76, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_BANANA",
+      "id": 77,
+      "line": 44266,
+      "config": "= 77, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HOPE",
+      "id": 78,
+      "line": 44797,
+      "config": "= 78, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HOPE_LEFT_FOOT",
+      "id": 79,
+      "line": 45200,
+      "config": "= 79, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HOPE_RIGHT_FOOT",
+      "id": 80,
+      "line": 45799,
+      "config": "= 80, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_BICYCLE_KICK",
+      "id": 81,
+      "line": 46438,
+      "config": "= 81, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HEADER",
+      "id": 82,
+      "line": 46881,
+      "config": "= 82, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_VOLLEY",
+      "id": 83,
+      "line": 47288,
+      "config": "= 83, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_VOLLEY_LEFT_FOOT",
+      "id": 84,
+      "line": 47591,
+      "config": "= 84, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_VOLLEY_RIGHT_FOOT",
+      "id": 85,
+      "line": 47838,
+      "config": "= 85, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HALF_VOLLEY",
+      "id": 86,
+      "line": 48153,
+      "config": "= 86, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HALF_VOLLEY_LEFT_FOOT",
+      "id": 87,
+      "line": 48456,
+      "config": "= 87, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HALF_VOLLEY_RIGHT_FOOT",
+      "id": 88,
+      "line": 48819,
+      "config": "= 88, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HIGH_DRIVE",
+      "id": 89,
+      "line": 49126,
+      "config": "= 89, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HIGH_DRIVE_LEFT_FOOT",
+      "id": 90,
+      "line": 49389,
+      "config": "= 90, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HIGH_DRIVE_RIGHT_FOOT",
+      "id": 91,
+      "line": 49632,
+      "config": "= 91, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_DIVING_HEADER",
+      "id": 92,
+      "line": 49871,
+      "config": "= 92, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_MADE_SURE",
+      "id": 93,
+      "line": 50198,
+      "config": "= 93, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_DISTANCE_UNLUCKY",
+      "id": 94,
+      "line": 50629,
+      "config": "= 94, 1, 0, 0, 0, 0, 0, 1, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SHOT_DISTANCE_GOAL",
+      "id": 95,
+      "line": 50876,
+      "config": "= 95, 1, 0, 0, 0, 0, 0, 1, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SHOT_DISTANCE_GOAL_LONG",
+      "id": 96,
+      "line": 51143,
+      "config": "= 96, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SHOT_DISTANCE_GOAL_VERY_LONG",
+      "id": 97,
+      "line": 51218,
+      "config": "= 97, 1, 0, 0, 0, 0, 0, 1, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_LOW_DRIVE",
+      "id": 98,
+      "line": 51425,
+      "config": "= 98, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_CHIP",
+      "id": 99,
+      "line": 51672,
+      "config": "= 99, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_CHIP_GOALIE",
+      "id": 100,
+      "line": 51915,
+      "config": "= 100, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_LOB",
+      "id": 101,
+      "line": 52158,
+      "config": "= 101, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_LOB_GOALIE",
+      "id": 102,
+      "line": 52521,
+      "config": "= 102, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_BANANA",
+      "id": 103,
+      "line": 52764,
+      "config": "= 103, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_HOPE",
+      "id": 104,
+      "line": 53011,
+      "config": "= 104, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_BICYCLE_KICK",
+      "id": 105,
+      "line": 53258,
+      "config": "= 105, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_HEADER",
+      "id": 106,
+      "line": 53501,
+      "config": "= 106, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_VOLLEY",
+      "id": 107,
+      "line": 53752,
+      "config": "= 107, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_HALF_VOLLEY",
+      "id": 108,
+      "line": 53999,
+      "config": "= 108, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_HIGH_DRIVE",
+      "id": 109,
+      "line": 54242,
+      "config": "= 109, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_DIVING_HEADER",
+      "id": 110,
+      "line": 54581,
+      "config": "= 110, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_FREE_KICK",
+      "id": 111,
+      "line": 54708,
+      "config": "= 111, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_LOW_DRIVE",
+      "id": 112,
+      "line": 55003,
+      "config": "= 112, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_CHIP",
+      "id": 113,
+      "line": 55370,
+      "config": "= 113, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_CHIP_GOALIE",
+      "id": 114,
+      "line": 55669,
+      "config": "= 114, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_LOB",
+      "id": 115,
+      "line": 55972,
+      "config": "= 115, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_LOB_GOALIE",
+      "id": 116,
+      "line": 56219,
+      "config": "= 116, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_BANANA",
+      "id": 117,
+      "line": 56466,
+      "config": "= 117, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_HOPE",
+      "id": 118,
+      "line": 56709,
+      "config": "= 118, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_BICYCLE_KICK",
+      "id": 119,
+      "line": 56956,
+      "config": "= 119, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_HEADER",
+      "id": 120,
+      "line": 57139,
+      "config": "= 120, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_VOLLEY",
+      "id": 121,
+      "line": 57362,
+      "config": "= 121, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_HALF_VOLLEY",
+      "id": 122,
+      "line": 57605,
+      "config": "= 122, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_HIGH_DRIVE",
+      "id": 123,
+      "line": 57852,
+      "config": "= 123, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_DIVING_HEADER",
+      "id": 124,
+      "line": 58131,
+      "config": "= 124, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_ANGLE_FREE_KICK",
+      "id": 125,
+      "line": 58434,
+      "config": "= 125, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FREE_KICK",
+      "id": 126,
+      "line": 58741,
+      "config": "= 126, 1, 0, 1, 0, 4, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_WELL_WIDE",
+      "id": 127,
+      "line": 58988,
+      "config": "= 127, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_BIG_DISAPPOINTMENT, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SHOT_WELL_OVER",
+      "id": 128,
+      "line": 59271,
+      "config": "= 128, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_BIG_DISAPPOINTMENT, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SHOT_WELL_OVER_HEADER",
+      "id": 129,
+      "line": 59686,
+      "config": "= 129, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_BIG_DISAPPOINTMENT, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SHOT_WELL_OVER_WIDE",
+      "id": 130,
+      "line": 60101,
+      "config": "= 130, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_BIG_DISAPPOINTMENT, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SHOT_WIDE",
+      "id": 131,
+      "line": 60512,
+      "config": "= 131, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_QUITE_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_OVER",
+      "id": 132,
+      "line": 60779,
+      "config": "= 132, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_QUITE_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_OVER_WIDE",
+      "id": 133,
+      "line": 61070,
+      "config": "= 133, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_QUITE_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_JUST_WIDE",
+      "id": 134,
+      "line": 61425,
+      "config": "= 134, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_JUST_OVER",
+      "id": 135,
+      "line": 61748,
+      "config": "= 135, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_CLIPS_POST",
+      "id": 136,
+      "line": 62143,
+      "config": "= 136, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_CLIPS_BAR",
+      "id": 137,
+      "line": 62458,
+      "config": "= 137, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_HITS_POST",
+      "id": 138,
+      "line": 62789,
+      "config": "= 138, 1, 0, 1, 0, 6, 0, 0, 0, SOUND_HIT_WOODWORK, SOUND_VERY_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SHOT_HITS_BAR",
+      "id": 139,
+      "line": 63044,
+      "config": "= 139, 1, 0, 1, 0, 6, 0, 0, 0, SOUND_HIT_WOODWORK, SOUND_VERY_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_INTO_SIDE_NETTING",
+      "id": 140,
+      "line": 63287,
+      "config": "= 140, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_SILENT_TAKE_SET_PIECE",
+      "id": 141,
+      "line": 63434,
+      "config": "= 141, 0, 1, 0, 0, 0, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_GOAL_ONE",
+      "id": 142,
+      "line": 63497,
+      "config": "= 142, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOAL_TWO",
+      "id": 143,
+      "line": 63820,
+      "config": "= 143, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISSED_PENALTY",
+      "id": 144,
+      "line": 64143,
+      "config": "= 144, 2, 1, 0, 0, 6, 2, 0, 0, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SCORED_PENALTY",
+      "id": 145,
+      "line": 64234,
+      "config": "= 145, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CLINCHING_GOAL",
+      "id": 146,
+      "line": 64505,
+      "config": "= 146, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_WINNING_GOAL",
+      "id": 147,
+      "line": 64720,
+      "config": "= 147, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_GOLDEN_GOAL",
+      "id": 148,
+      "line": 64919,
+      "config": "= 148, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_HAT_TRICK",
+      "id": 149,
+      "line": 64986,
+      "config": "= 149, 1, 0, 0, 0, 1, 0, 1, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_EQUALISER",
+      "id": 150,
+      "line": 65217,
+      "config": "= 150, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_EQUALISER_LESS_MEN",
+      "id": 151,
+      "line": 65592,
+      "config": "= 151, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_LATE_EQUALISER",
+      "id": 152,
+      "line": 65779,
+      "config": "= 152, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_LATE_EQUALISER_LESS_MEN",
+      "id": 153,
+      "line": 65962,
+      "config": "= 153, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PULLED_ONE_BACK",
+      "id": 154,
+      "line": 66201,
+      "config": "= 154, 1, 0, 0, 0, 1, 0, 1, 0, SOUND_ENCOURAGEMENT"
+    },
+    {
+      "symbol": "EVENT_PULLED_ONE_BACK_LATE",
+      "id": 155,
+      "line": 66504,
+      "config": "= 155, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_LEAD_ON_AWAY_GOALS",
+      "id": 156,
+      "line": 66651,
+      "config": "= 156, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_MISSED_EASY_CHANCE_CLOSE",
+      "id": 157,
+      "line": 66906,
+      "config": "= 157, 1, 0, 0, 0, 1, 0, 1, 0, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_MISSED_EASY_CHANCE_NOT_CLOSE",
+      "id": 158,
+      "line": 67373,
+      "config": "= 158, 1, 0, 0, 0, 1, 0, 1, 0, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_MISSED_HAT_TRICK_EASY_CHANCE",
+      "id": 159,
+      "line": 67772,
+      "config": "= 159, 1, 0, 0, 0, 1, 0, 1, 0, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SPOTTED_KEEPER_OFF_HIS_LINE",
+      "id": 160,
+      "line": 67963,
+      "config": "= 160, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALIE_OUT_OF_POSITION",
+      "id": 161,
+      "line": 68158,
+      "config": "= 161, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALIE_CATCH_BALL",
+      "id": 162,
+      "line": 68593,
+      "config": "= 162, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_SMALL_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_PUNCH",
+      "id": 163,
+      "line": 68936,
+      "config": "= 163, 1, 0, 1, 0, 0, 2, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_TIPPED_WIDE",
+      "id": 164,
+      "line": 69215,
+      "config": "= 164, 1, 0, 1, 0, 6, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_HELD",
+      "id": 165,
+      "line": 69538,
+      "config": "= 165, 1, 0, 0, 0, 4, 2, 0, 0, SOUND_SMALL_APPLAUSE, SOUND_QUITE_CLOSE_CALL_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_PARRY",
+      "id": 166,
+      "line": 69865,
+      "config": "= 166, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_BLOCK",
+      "id": 167,
+      "line": 70304,
+      "config": "= 167, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_HAND_BALL",
+      "id": 168,
+      "line": 70563,
+      "config": "= 168, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_HANDBALL_SHOUT"
+    },
+    {
+      "symbol": "EVENT_FOUL",
+      "id": 169,
+      "line": 70922,
+      "config": "= 169, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_TRIP",
+      "id": 170,
+      "line": 71233,
+      "config": "= 170, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_SHIRT_TUG",
+      "id": 171,
+      "line": 71676,
+      "config": "= 171, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_OBSTRUCT",
+      "id": 172,
+      "line": 72019,
+      "config": "= 172, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_TWO_FOOTED_TACKLE",
+      "id": 173,
+      "line": 72238,
+      "config": "= 173, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_FURY_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_SLIDE_TACKLE",
+      "id": 174,
+      "line": 72497,
+      "config": "= 174, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_QUITE_ANGRY_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_GOALIE_SMOTHER_AT_FEET",
+      "id": 175,
+      "line": 72740,
+      "config": "= 175, 0, 0, 0, 0, 1, 2, 0, 0, SOUND_APPEALS_FOR_PENALTY"
+    },
+    {
+      "symbol": "EVENT_FOUL_JUMPFORBALL",
+      "id": 176,
+      "line": 72939,
+      "config": "= 176, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_GOALIE_CATCH_BALL",
+      "id": 177,
+      "line": 73194,
+      "config": "= 177, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_BLOCK_TACKLE",
+      "id": 178,
+      "line": 73437,
+      "config": "= 178, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_QUITE_ANGRY_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_PUSH_OPPONENT",
+      "id": 179,
+      "line": 73756,
+      "config": "= 179, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_FOUL_FOOT_TOO_HIGH",
+      "id": 180,
+      "line": 74015,
+      "config": "= 180, 0, 0, 0, 0, 1, 2, 0, 0, SOUND_PROTEST_AT_FOUL"
+    },
+    {
+      "symbol": "EVENT_SENT_OFF_FOR_DELIBERATE_HANDBALL",
+      "id": 181,
+      "line": 74258,
+      "config": "= 181, 2, 0, 0, 0, 9, 1, 0, 0, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION, SOUND_ANNOYANCE"
+    },
+    {
+      "symbol": "EVENT_SENT_OFF_FOR_PROFESSIONAL_FOUL",
+      "id": 182,
+      "line": 74621,
+      "config": "= 182, 2, 0, 0, 0, 9, 1, 0, 0, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION, SOUND_ANNOYANCE"
+    },
+    {
+      "symbol": "EVENT_SECOND_YELLOW_CARD",
+      "id": 183,
+      "line": 75064,
+      "config": "= 183, 2, 0, 0, 0, 4, 1, 0, 0, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION, SOUND_ANNOYANCE"
+    },
+    {
+      "symbol": "EVENT_SENT_OFF",
+      "id": 184,
+      "line": 75703,
+      "config": "= 184, 2, 0, 0, 0, 3, 1, 0, 0, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION, SOUND_ANNOYANCE"
+    },
+    {
+      "symbol": "EVENT_YELLOW_CARD",
+      "id": 185,
+      "line": 76138,
+      "config": "= 185, 1, 0, 0, 0, 2, 1, 0, 0, SOUND_SMALL_APPLAUSE_OPPOSITION, SOUND_LIGHT_ANNOYANCE"
+    },
+    {
+      "symbol": "EVENT_GONE_DEFENSIVE_STYLE",
+      "id": 186,
+      "line": 76641,
+      "config": "= 186, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GONE_NORMAL_STYLE",
+      "id": 187,
+      "line": 76856,
+      "config": "= 187, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GONE_ATTACKING_STYLE",
+      "id": 188,
+      "line": 77095,
+      "config": "= 188, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_CLEARED_OFF_LINE",
+      "id": 189,
+      "line": 77410,
+      "config": "= 189, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_BLOCKED_ON_LINE",
+      "id": 190,
+      "line": 77717,
+      "config": "= 190, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_GOAL_SCORED",
+      "id": 191,
+      "line": 77976,
+      "config": "= 191, 2, 0, 0, 1, 0, 0, 0, 0, SOUND_GOAL_SCORED"
+    },
+    {
+      "symbol": "EVENT_ILLEGAL_GOAL_SCORED",
+      "id": 192,
+      "line": 78047,
+      "config": "= 192, 2, 0, 0, 1, 0, 0, 0, 0, SOUND_ILLEGAL_GOAL_SCORED"
+    },
+    {
+      "symbol": "EVENT_SHOOTOUT_SCORED",
+      "id": 193,
+      "line": 78118,
+      "config": "= 193, 2, 0, 0, 1, 3, 0, 0, 0, SOUND_MEDIUM_CELEBRATIONS"
+    },
+    {
+      "symbol": "EVENT_FINAL_WHISTLE",
+      "id": 194,
+      "line": 78181,
+      "config": "= 194, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_ANNOUNCE_PENALTIES",
+      "id": 195,
+      "line": 78292,
+      "config": "= 195, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_WIN_THE_SHOOTOUT",
+      "id": 196,
+      "line": 78379,
+      "config": "= 196, 1, 0, 0, 0, 1, 0, 0, 0, SOUND_GOAL_SCORED"
+    },
+    {
+      "symbol": "EVENT_NEEDS_TO_SCORE",
+      "id": 197,
+      "line": 78462,
+      "config": "= 197, 1, 0, 0, 0, 1, 0, 1, 0, SOUND_WHISTLE_PEN_TAKER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SCORE_TO_WIN",
+      "id": 198,
+      "line": 78561,
+      "config": "= 198, 1, 0, 0, 0, 1, 0, 1, 0, SOUND_WHISTLE_PEN_TAKER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_CHANGE_FORMATION",
+      "id": 199,
+      "line": 78640,
+      "config": "= 199, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_MISSED_IN_SHOOTOUT",
+      "id": 200,
+      "line": 78703,
+      "config": "= 200, 2, 1, 0, 0, 3, 2, 0, 0, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_START_SHOOTOUT_RUN_UP",
+      "id": 201,
+      "line": 78794,
+      "config": "= 201, 1, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_LANDMARK_GOAL_FOR_CLUB",
+      "id": 202,
+      "line": 78957,
+      "config": "= 202, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LANDMARK_GOAL_FOR_COUNTRY",
+      "id": 203,
+      "line": 79036,
+      "config": "= 203, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LANDMARK_LEAGUE_GOAL_FOR_CLUB",
+      "id": 204,
+      "line": 79107,
+      "config": "= 204, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LANDMARK_LEAGUE_GOAL_CAREER",
+      "id": 205,
+      "line": 79170,
+      "config": "= 205, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LANDMARK_GOAL_SEASON",
+      "id": 206,
+      "line": 79237,
+      "config": "= 206, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FIRST_EVER_GOAL_FOR_CLUB",
+      "id": 207,
+      "line": 79300,
+      "config": "= 207, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SCORED_ON_HIS_DEBUT",
+      "id": 208,
+      "line": 79363,
+      "config": "= 208, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HAT_TRICK_ON_DEBUT_FOR_CLUB",
+      "id": 209,
+      "line": 79458,
+      "config": "= 209, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FIRST_CAREER_GOAL",
+      "id": 210,
+      "line": 79533,
+      "config": "= 210, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GREAT_MOVE_GREAT_STRIKE",
+      "id": 211,
+      "line": 79608,
+      "config": "= 211, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_MOVE_GOOD_STRIKE",
+      "id": 212,
+      "line": 79699,
+      "config": "= 212, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOOD_MOVE_GREAT_STRIKE",
+      "id": 213,
+      "line": 79770,
+      "config": "= 213, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOOD_MOVE_GOOD_STRIKE",
+      "id": 214,
+      "line": 79849,
+      "config": "= 214, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOOD_TEAM_GOAL",
+      "id": 215,
+      "line": 79920,
+      "config": "= 215, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOOD_STRIKE",
+      "id": 216,
+      "line": 80139,
+      "config": "= 216, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_TEAM_GOAL",
+      "id": 217,
+      "line": 80322,
+      "config": "= 217, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_SOLO_GOAL",
+      "id": 218,
+      "line": 80537,
+      "config": "= 218, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_STRIKE",
+      "id": 219,
+      "line": 80768,
+      "config": "= 219, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_PLAY",
+      "id": 220,
+      "line": 81027,
+      "config": "= 220, 2, 0, 0, 0, 9, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_MOVE",
+      "id": 221,
+      "line": 81102,
+      "config": "= 221, 1, 0, 0, 0, 1, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SOLO_GOAL_MISSED",
+      "id": 222,
+      "line": 81221,
+      "config": "= 222, 1, 0, 0, 0, 1, 0, 0, 0, SOUND_LIGHT_RIDICULE_FROM_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_GOAL_MISSED",
+      "id": 223,
+      "line": 81424,
+      "config": "= 223, 1, 0, 0, 0, 1, 0, 0, 0, SOUND_LIGHT_RIDICULE_FROM_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_GOAL_DENIED",
+      "id": 224,
+      "line": 81715,
+      "config": "= 224, 1, 0, 0, 0, 1, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SQUARE_PASS_IN_AREA",
+      "id": 225,
+      "line": 81918,
+      "config": "= 225, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_FORWARD",
+      "id": 226,
+      "line": 82229,
+      "config": "= 226, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT",
+      "id": 227,
+      "line": 82412,
+      "config": "= 227, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT",
+      "id": 228,
+      "line": 82599,
+      "config": "= 228, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_BACK",
+      "id": 229,
+      "line": 82786,
+      "config": "= 229, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_INTO_AREA",
+      "id": 230,
+      "line": 82913,
+      "config": "= 230, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT_WING",
+      "id": 231,
+      "line": 83100,
+      "config": "= 231, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT_WING",
+      "id": 232,
+      "line": 83347,
+      "config": "= 232, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_FORWARD_FIRST_TIME",
+      "id": 233,
+      "line": 83594,
+      "config": "= 233, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT_FIRST_TIME",
+      "id": 234,
+      "line": 83777,
+      "config": "= 234, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT_FIRST_TIME",
+      "id": 235,
+      "line": 83960,
+      "config": "= 235, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_BACK_FIRST_TIME",
+      "id": 236,
+      "line": 84143,
+      "config": "= 236, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_INTO_AREA_FIRST_TIME",
+      "id": 237,
+      "line": 84266,
+      "config": "= 237, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT_WING_FIRST_TIME",
+      "id": 238,
+      "line": 84449,
+      "config": "= 238, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT_WING_FIRST_TIME",
+      "id": 239,
+      "line": 84692,
+      "config": "= 239, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_FORWARD_INTO_PATH",
+      "id": 240,
+      "line": 84935,
+      "config": "= 240, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT_INTO_PATH",
+      "id": 241,
+      "line": 85118,
+      "config": "= 241, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT_INTO_PATH",
+      "id": 242,
+      "line": 85301,
+      "config": "= 242, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_BACK_INTO_PATH",
+      "id": 243,
+      "line": 85484,
+      "config": "= 243, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_INTO_AREA_INTO_PATH",
+      "id": 244,
+      "line": 85607,
+      "config": "= 244, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT_WING_INTO_PATH",
+      "id": 245,
+      "line": 85790,
+      "config": "= 245, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT_WING_INTO_PATH",
+      "id": 246,
+      "line": 86033,
+      "config": "= 246, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_FORWARD_FIRST_TIME_INTO_PATH",
+      "id": 247,
+      "line": 86276,
+      "config": "= 247, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT_FIRST_TIME_INTO_PATH",
+      "id": 248,
+      "line": 86459,
+      "config": "= 248, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT_FIRST_TIME_INTO_PATH",
+      "id": 249,
+      "line": 86642,
+      "config": "= 249, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_BACK_FIRST_TIME_INTO_PATH",
+      "id": 250,
+      "line": 86825,
+      "config": "= 250, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_INTO_AREA_FIRST_TIME_INTO_PATH",
+      "id": 251,
+      "line": 86948,
+      "config": "= 251, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_LEFT_WING_FIRST_TIME_INTO_PATH",
+      "id": 252,
+      "line": 87131,
+      "config": "= 252, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_CHIP_RIGHT_WING_FIRST_TIME_INTO_PATH",
+      "id": 253,
+      "line": 87314,
+      "config": "= 253, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_FORWARD",
+      "id": 254,
+      "line": 87497,
+      "config": "= 254, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT",
+      "id": 255,
+      "line": 87680,
+      "config": "= 255, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT",
+      "id": 256,
+      "line": 87863,
+      "config": "= 256, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_BACK",
+      "id": 257,
+      "line": 88046,
+      "config": "= 257, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_INTO_AREA",
+      "id": 258,
+      "line": 88169,
+      "config": "= 258, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT_WING",
+      "id": 259,
+      "line": 88352,
+      "config": "= 259, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT_WING",
+      "id": 260,
+      "line": 88591,
+      "config": "= 260, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_FORWARD_FIRST_TIME",
+      "id": 261,
+      "line": 88830,
+      "config": "= 261, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT_FIRST_TIME",
+      "id": 262,
+      "line": 89013,
+      "config": "= 262, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT_FIRST_TIME",
+      "id": 263,
+      "line": 89196,
+      "config": "= 263, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_BACK_FIRST_TIME",
+      "id": 264,
+      "line": 89379,
+      "config": "= 264, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_INTO_AREA_FIRST_TIME",
+      "id": 265,
+      "line": 89502,
+      "config": "= 265, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT_WING_FIRST_TIME",
+      "id": 266,
+      "line": 89685,
+      "config": "= 266, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT_WING_FIRST_TIME",
+      "id": 267,
+      "line": 89928,
+      "config": "= 267, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_FORWARD_INTO_PATH",
+      "id": 268,
+      "line": 90171,
+      "config": "= 268, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT_INTO_PATH",
+      "id": 269,
+      "line": 90358,
+      "config": "= 269, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT_INTO_PATH",
+      "id": 270,
+      "line": 90541,
+      "config": "= 270, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_BACK_INTO_PATH",
+      "id": 271,
+      "line": 90724,
+      "config": "= 271, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_INTO_AREA_INTO_PATH",
+      "id": 272,
+      "line": 90847,
+      "config": "= 272, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT_WING_INTO_PATH",
+      "id": 273,
+      "line": 91034,
+      "config": "= 273, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT_WING_INTO_PATH",
+      "id": 274,
+      "line": 91277,
+      "config": "= 274, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_FORWARD_FIRST_TIME_INTO_PATH",
+      "id": 275,
+      "line": 91520,
+      "config": "= 275, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT_FIRST_TIME_INTO_PATH",
+      "id": 276,
+      "line": 91703,
+      "config": "= 276, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT_FIRST_TIME_INTO_PATH",
+      "id": 277,
+      "line": 91890,
+      "config": "= 277, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_BACK_FIRST_TIME_INTO_PATH",
+      "id": 278,
+      "line": 92077,
+      "config": "= 278, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_INTO_AREA_FIRST_TIME_INTO_PATH",
+      "id": 279,
+      "line": 92200,
+      "config": "= 279, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_LEFT_WING_FIRST_TIME_INTO_PATH",
+      "id": 280,
+      "line": 92383,
+      "config": "= 280, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_LOB_RIGHT_WING_FIRST_TIME_INTO_PATH",
+      "id": 281,
+      "line": 92566,
+      "config": "= 281, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_FORWARD",
+      "id": 282,
+      "line": 92749,
+      "config": "= 282, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT",
+      "id": 283,
+      "line": 93352,
+      "config": "= 283, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT",
+      "id": 284,
+      "line": 93955,
+      "config": "= 284, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_BACK",
+      "id": 285,
+      "line": 94546,
+      "config": "= 285, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_INTO_AREA",
+      "id": 286,
+      "line": 94965,
+      "config": "= 286, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_WING",
+      "id": 287,
+      "line": 95388,
+      "config": "= 287, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT_WING",
+      "id": 288,
+      "line": 95991,
+      "config": "= 288, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_FORWARD_FIRST_TIME",
+      "id": 289,
+      "line": 96594,
+      "config": "= 289, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_FIRST_TIME",
+      "id": 290,
+      "line": 97201,
+      "config": "= 290, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT_FIRST_TIME",
+      "id": 291,
+      "line": 97804,
+      "config": "= 291, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_BACK_FIRST_TIME",
+      "id": 292,
+      "line": 98443,
+      "config": "= 292, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_INTO_AREA_FIRST_TIME",
+      "id": 293,
+      "line": 98866,
+      "config": "= 293, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_WING_FIRST_TIME",
+      "id": 294,
+      "line": 99289,
+      "config": "= 294, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT_WING_FIRST_TIME",
+      "id": 295,
+      "line": 99768,
+      "config": "= 295, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_FORWARD_INTO_PATH",
+      "id": 296,
+      "line": 100247,
+      "config": "= 296, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_INTO_PATH",
+      "id": 297,
+      "line": 100850,
+      "config": "= 297, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT_INTO_PATH",
+      "id": 298,
+      "line": 101453,
+      "config": "= 298, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_BACK_INTO_PATH",
+      "id": 299,
+      "line": 102056,
+      "config": "= 299, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_INTO_AREA_INTO_PATH",
+      "id": 300,
+      "line": 102419,
+      "config": "= 300, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_WING_INTO_PATH",
+      "id": 301,
+      "line": 102846,
+      "config": "= 301, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT_WING_INTO_PATH",
+      "id": 302,
+      "line": 103449,
+      "config": "= 302, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_FORWARD_FIRST_TIME_INTO_PATH",
+      "id": 303,
+      "line": 104052,
+      "config": "= 303, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_FIRST_TIME_INTO_PATH",
+      "id": 304,
+      "line": 104663,
+      "config": "= 304, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT_FIRST_TIME_INTO_PATH",
+      "id": 305,
+      "line": 105258,
+      "config": "= 305, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_BACK_FIRST_TIME_INTO_PATH",
+      "id": 306,
+      "line": 105853,
+      "config": "= 306, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_INTO_AREA_FIRST_TIME_INTO_PATH",
+      "id": 307,
+      "line": 106264,
+      "config": "= 307, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_WING_FIRST_TIME_INTO_PATH",
+      "id": 308,
+      "line": 106687,
+      "config": "= 308, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_RIGHT_WING_FIRST_TIME_INTO_PATH",
+      "id": 309,
+      "line": 107286,
+      "config": "= 309, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_FORWARD",
+      "id": 310,
+      "line": 107885,
+      "config": "= 310, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT",
+      "id": 311,
+      "line": 108256,
+      "config": "= 311, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT",
+      "id": 312,
+      "line": 108679,
+      "config": "= 312, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_BACK",
+      "id": 313,
+      "line": 109102,
+      "config": "= 313, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_INTO_AREA",
+      "id": 314,
+      "line": 109229,
+      "config": "= 314, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_WING",
+      "id": 315,
+      "line": 109412,
+      "config": "= 315, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT_WING",
+      "id": 316,
+      "line": 109655,
+      "config": "= 316, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_FORWARD_FIRST_TIME",
+      "id": 317,
+      "line": 109898,
+      "config": "= 317, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_FIRST_TIME",
+      "id": 318,
+      "line": 110201,
+      "config": "= 318, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT_FIRST_TIME",
+      "id": 319,
+      "line": 110620,
+      "config": "= 319, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_BACK_FIRST_TIME",
+      "id": 320,
+      "line": 111039,
+      "config": "= 320, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_INTO_AREA_FIRST_TIME",
+      "id": 321,
+      "line": 111162,
+      "config": "= 321, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_WING_FIRST_TIME",
+      "id": 322,
+      "line": 111345,
+      "config": "= 322, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT_WING_FIRST_TIME",
+      "id": 323,
+      "line": 111588,
+      "config": "= 323, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_FORWARD_INTO_PATH",
+      "id": 324,
+      "line": 111831,
+      "config": "= 324, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_INTO_PATH",
+      "id": 325,
+      "line": 112074,
+      "config": "= 325, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT_INTO_PATH",
+      "id": 326,
+      "line": 112493,
+      "config": "= 326, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_BACK_INTO_PATH",
+      "id": 327,
+      "line": 112912,
+      "config": "= 327, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_INTO_AREA_INTO_PATH",
+      "id": 328,
+      "line": 113035,
+      "config": "= 328, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_WING_INTO_PATH",
+      "id": 329,
+      "line": 113218,
+      "config": "= 329, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT_WING_INTO_PATH",
+      "id": 330,
+      "line": 113461,
+      "config": "= 330, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_FORWARD_FIRST_TIME_INTO_PATH",
+      "id": 331,
+      "line": 113704,
+      "config": "= 331, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_FIRST_TIME_INTO_PATH",
+      "id": 332,
+      "line": 114007,
+      "config": "= 332, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT_FIRST_TIME_INTO_PATH",
+      "id": 333,
+      "line": 114430,
+      "config": "= 333, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_BACK_FIRST_TIME_INTO_PATH",
+      "id": 334,
+      "line": 114853,
+      "config": "= 334, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_INTO_AREA_FIRST_TIME_INTO_PATH",
+      "id": 335,
+      "line": 114976,
+      "config": "= 335, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_WING_FIRST_TIME_INTO_PATH",
+      "id": 336,
+      "line": 115159,
+      "config": "= 336, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_RIGHT_WING_FIRST_TIME_INTO_PATH",
+      "id": 337,
+      "line": 115402,
+      "config": "= 337, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_FORWARD",
+      "id": 338,
+      "line": 115645,
+      "config": "= 338, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT",
+      "id": 339,
+      "line": 116372,
+      "config": "= 339, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT",
+      "id": 340,
+      "line": 116615,
+      "config": "= 340, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_BACK",
+      "id": 341,
+      "line": 116858,
+      "config": "= 341, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_INTO_AREA",
+      "id": 342,
+      "line": 116921,
+      "config": "= 342, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT_WING",
+      "id": 343,
+      "line": 117528,
+      "config": "= 343, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT_WING",
+      "id": 344,
+      "line": 117835,
+      "config": "= 344, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_FORWARD_FIRST_TIME",
+      "id": 345,
+      "line": 118190,
+      "config": "= 345, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT_FIRST_TIME",
+      "id": 346,
+      "line": 118929,
+      "config": "= 346, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT_FIRST_TIME",
+      "id": 347,
+      "line": 119172,
+      "config": "= 347, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_BACK_FIRST_TIME",
+      "id": 348,
+      "line": 119415,
+      "config": "= 348, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_INTO_AREA_FIRST_TIME",
+      "id": 349,
+      "line": 119478,
+      "config": "= 349, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT_WING_FIRST_TIME",
+      "id": 350,
+      "line": 120077,
+      "config": "= 350, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT_WING_FIRST_TIME",
+      "id": 351,
+      "line": 120380,
+      "config": "= 351, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_FORWARD_INTO_PATH",
+      "id": 352,
+      "line": 120683,
+      "config": "= 352, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT_INTO_PATH",
+      "id": 353,
+      "line": 121406,
+      "config": "= 353, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT_INTO_PATH",
+      "id": 354,
+      "line": 121649,
+      "config": "= 354, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_BACK_INTO_PATH",
+      "id": 355,
+      "line": 121892,
+      "config": "= 355, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_INTO_AREA_INTO_PATH",
+      "id": 356,
+      "line": 121955,
+      "config": "= 356, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT_WING_INTO_PATH",
+      "id": 357,
+      "line": 122558,
+      "config": "= 357, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT_WING_INTO_PATH",
+      "id": 358,
+      "line": 122861,
+      "config": "= 358, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_FORWARD_FIRST_TIME_INTO_PATH",
+      "id": 359,
+      "line": 123212,
+      "config": "= 359, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT_FIRST_TIME_INTO_PATH",
+      "id": 360,
+      "line": 123935,
+      "config": "= 360, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT_FIRST_TIME_INTO_PATH",
+      "id": 361,
+      "line": 124178,
+      "config": "= 361, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_BACK_FIRST_TIME_INTO_PATH",
+      "id": 362,
+      "line": 124421,
+      "config": "= 362, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_INTO_AREA_FIRST_TIME_INTO_PATH",
+      "id": 363,
+      "line": 124484,
+      "config": "= 363, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_LEFT_WING_FIRST_TIME_INTO_PATH",
+      "id": 364,
+      "line": 125087,
+      "config": "= 364, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL_RIGHT_WING_FIRST_TIME_INTO_PATH",
+      "id": 365,
+      "line": 125390,
+      "config": "= 365, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_NO_DESTINATION_PLAYER_FORWARD",
+      "id": 366,
+      "line": 125693,
+      "config": "= 366, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_NO_DESTINATION_PLAYER_LEFT",
+      "id": 367,
+      "line": 125764,
+      "config": "= 367, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_NO_DESTINATION_PLAYER_RIGHT",
+      "id": 368,
+      "line": 125835,
+      "config": "= 368, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_NO_DESTINATION_PLAYER_BACK",
+      "id": 369,
+      "line": 125902,
+      "config": "= 369, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_NO_DESTINATION_PLAYER_INTO_AREA",
+      "id": 370,
+      "line": 125969,
+      "config": "= 370, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_NO_DESTINATION_PLAYER_LEFT_WING",
+      "id": 371,
+      "line": 126036,
+      "config": "= 371, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_NO_DESTINATION_PLAYER_RIGHT_WING",
+      "id": 372,
+      "line": 126103,
+      "config": "= 372, 0, 0, 0, 0, 0, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADED_PASS_FORWARD",
+      "id": 373,
+      "line": 126170,
+      "config": "= 373, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADED_PASS_LEFT",
+      "id": 374,
+      "line": 126473,
+      "config": "= 374, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADED_PASS_RIGHT",
+      "id": 375,
+      "line": 126720,
+      "config": "= 375, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADED_PASS_BACK",
+      "id": 376,
+      "line": 126967,
+      "config": "= 376, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FROM_LEFT",
+      "id": 377,
+      "line": 127210,
+      "config": "= 377, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FROM_RIGHT",
+      "id": 378,
+      "line": 127693,
+      "config": "= 378, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FAR_POST_FROM_LEFT",
+      "id": 379,
+      "line": 128176,
+      "config": "= 379, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FAR_POST_FROM_RIGHT",
+      "id": 380,
+      "line": 128839,
+      "config": "= 380, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_NEAR_POST_FROM_LEFT",
+      "id": 381,
+      "line": 129502,
+      "config": "= 381, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_NEAR_POST_FROM_RIGHT",
+      "id": 382,
+      "line": 130113,
+      "config": "= 382, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FROM_LEFT_FIRST_TIME",
+      "id": 383,
+      "line": 130724,
+      "config": "= 383, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FROM_RIGHT_FIRST_TIME",
+      "id": 384,
+      "line": 131207,
+      "config": "= 384, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FAR_POST_FROM_LEFT_FIRST_TIME",
+      "id": 385,
+      "line": 131690,
+      "config": "= 385, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_FAR_POST_FROM_RIGHT_FIRST_TIME",
+      "id": 386,
+      "line": 132301,
+      "config": "= 386, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_NEAR_POST_FROM_LEFT_FIRST_TIME",
+      "id": 387,
+      "line": 132912,
+      "config": "= 387, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_HIGH_NEAR_POST_FROM_RIGHT_FIRST_TIME",
+      "id": 388,
+      "line": 133475,
+      "config": "= 388, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FROM_LEFT",
+      "id": 389,
+      "line": 134038,
+      "config": "= 389, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FROM_RIGHT",
+      "id": 390,
+      "line": 134221,
+      "config": "= 390, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FAR_POST_FROM_LEFT",
+      "id": 391,
+      "line": 134404,
+      "config": "= 391, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FAR_POST_FROM_RIGHT",
+      "id": 392,
+      "line": 134471,
+      "config": "= 392, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_NEAR_POST_FROM_LEFT",
+      "id": 393,
+      "line": 134538,
+      "config": "= 393, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_NEAR_POST_FROM_RIGHT",
+      "id": 394,
+      "line": 134605,
+      "config": "= 394, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FROM_LEFT_FIRST_TIME",
+      "id": 395,
+      "line": 134672,
+      "config": "= 395, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FROM_RIGHT_FIRST_TIME",
+      "id": 396,
+      "line": 134859,
+      "config": "= 396, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FAR_POST_FROM_LEFT_FIRST_TIME",
+      "id": 397,
+      "line": 135046,
+      "config": "= 397, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_FAR_POST_FROM_RIGHT_FIRST_TIME",
+      "id": 398,
+      "line": 135109,
+      "config": "= 398, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_NEAR_POST_FROM_LEFT_FIRST_TIME",
+      "id": 399,
+      "line": 135172,
+      "config": "= 399, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_LOW_NEAR_POST_FROM_RIGHT_FIRST_TIME",
+      "id": 400,
+      "line": 135235,
+      "config": "= 400, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL_IN_DANGER_AREA",
+      "id": 401,
+      "line": 135298,
+      "config": "= 401, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL_NORMAL",
+      "id": 402,
+      "line": 135485,
+      "config": "= 402, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_BRING_BALL_OUT_OF_DEFENCE",
+      "id": 403,
+      "line": 135968,
+      "config": "= 403, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_KEEPER_PUNCHES_BALL_AWAY",
+      "id": 404,
+      "line": 136271,
+      "config": "= 404, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_KEEPER_ROOTED_TO_HIS_SPOT",
+      "id": 405,
+      "line": 136458,
+      "config": "= 405, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_KEEPER_DIVES_TO_NO_AVAIL",
+      "id": 406,
+      "line": 136665,
+      "config": "= 406, 1, 0, 1, 0, 0, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_REPLACING_INJURED_PLAYER",
+      "id": 407,
+      "line": 136756,
+      "config": "= 407, 1, 0, 0, 0, 1, 0, 1, 1, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ARGUES_WITH_REFEREE",
+      "id": 408,
+      "line": 136831,
+      "config": "= 408, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_ARGUES_WITH_REFEREE",
+      "id": 409,
+      "line": 136914,
+      "config": "= 409, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_ANGRY_AT_DECISION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PUSHES_REFEREE",
+      "id": 410,
+      "line": 137041,
+      "config": "= 410, 1, 0, 0, 0, 4, 2, 0, 0, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_STRIKES_REFEREE",
+      "id": 411,
+      "line": 137168,
+      "config": "= 411, 1, 0, 0, 0, 4, 2, 0, 0, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_DONE_FOR_DIVING",
+      "id": 412,
+      "line": 137299,
+      "config": "= 412, 0, 0, 0, 0, 0, 1, 0, 0, SOUND_IRONIC_CHEERS_OPPOSITION, SOUND_ANGRY_AT_DECISION"
+    },
+    {
+      "symbol": "EVENT_LOOKED_LIKE_A_DIVE",
+      "id": 413,
+      "line": 137498,
+      "config": "= 413, 0, 0, 0, 0, 0, 1, 0, 0, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_BREAKS_THE_OFFSIDE_TRAP",
+      "id": 414,
+      "line": 137749,
+      "config": "= 414, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_HIGH_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_BREAKS_THE_OFFSIDE_TRAP_ILLEGAL",
+      "id": 415,
+      "line": 137936,
+      "config": "= 415, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_HIGH_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_REFEREES_A_WANKER",
+      "id": 416,
+      "line": 138123,
+      "config": "= 416, 0, 1, 0, 0, 0, 0, 0, 0, SOUND_REFS_A_WANKER"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PUNCHES_OPPONENT",
+      "id": 417,
+      "line": 138186,
+      "config": "= 417, 1, 0, 0, 0, 1, 0, 0, 1, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PUSHES_OPPONENT",
+      "id": 418,
+      "line": 138685,
+      "config": "= 418, 1, 0, 0, 0, 1, 0, 0, 1, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HEADBUTTS_OPPONENT",
+      "id": 419,
+      "line": 138928,
+      "config": "= 419, 1, 0, 0, 0, 1, 0, 0, 1, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_KICKS_OPPONENT",
+      "id": 420,
+      "line": 139235,
+      "config": "= 420, 1, 0, 0, 0, 1, 0, 0, 1, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ELBOWS_OPPONENT",
+      "id": 421,
+      "line": 139558,
+      "config": "= 421, 1, 0, 0, 0, 1, 0, 0, 1, SOUND_ANGRY_AT_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_KICKS_BALL_AWAY",
+      "id": 422,
+      "line": 139749,
+      "config": "= 422, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PUTS_BALL_OUT_OF_PLAY_FOR_INJURY",
+      "id": 423,
+      "line": 139936,
+      "config": "= 423, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PENALTY_APPEAL_TURNED_DOWN",
+      "id": 424,
+      "line": 140119,
+      "config": "= 424, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_APPEAL_TURNED_DOWN"
+    },
+    {
+      "symbol": "EVENT_PENALTY_APPEAL_TURNED_BUT_GIVEN_BY_LINESMAN",
+      "id": 425,
+      "line": 140434,
+      "config": "= 425, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_APPEAL_TURNED_DOWN_THEN_GIVEN"
+    },
+    {
+      "symbol": "EVENT_PENALTY_APPEAL_TURNED_ALSO_BY_LINESMAN",
+      "id": 426,
+      "line": 140737,
+      "config": "= 426, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_APPEAL_TURNED_DOWN"
+    },
+    {
+      "symbol": "EVENT_PENALTY_APPEAL_GIVEN_BUT_OVERULED_BY_LINESMAN",
+      "id": 427,
+      "line": 141040,
+      "config": "= 427, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_APPEAL_GIVEN_THEN_CHANGED_MIND"
+    },
+    {
+      "symbol": "EVENT_PENALTY_APPEAL_GIVEN_ALSO_BY_LINESMAN",
+      "id": 428,
+      "line": 141179,
+      "config": "= 428, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_APPEAL_FOR_PENALTY_GIVEN"
+    },
+    {
+      "symbol": "EVENT_GOAL_DISALLOWED",
+      "id": 429,
+      "line": 141482,
+      "config": "= 429, 1, 0, 1, 0, 6, 2, 0, 0, SOUND_RIDICULE_FROM_OPPOSITION, SOUND_SEVERE_ANNOYANCE"
+    },
+    {
+      "symbol": "EVENT_PLAYER_NEEDS_ON_FIELD_TREATMENT",
+      "id": 430,
+      "line": 142037,
+      "config": "= 430, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_NEEDS_OFF_FIELD_TREATMENT",
+      "id": 431,
+      "line": 142224,
+      "config": "= 431, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HURT_IN_CHALLENGE",
+      "id": 432,
+      "line": 142415,
+      "config": "= 432, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_HALF_TIME_WHISTLE",
+      "id": 433,
+      "line": 142538,
+      "config": "= 433, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_END_OF_NINETY_MINUTES",
+      "id": 434,
+      "line": 142645,
+      "config": "= 434, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_HALF_TIME_EXTRA_TIME",
+      "id": 435,
+      "line": 142720,
+      "config": "= 435, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_SILENT_BOO_PLAYER",
+      "id": 436,
+      "line": 142787,
+      "config": "= 436, 1, 1, 0, 0, 0, 0, 0, 1, SOUND_BOO_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SILENT_OFF_OFF_OFF",
+      "id": 437,
+      "line": 142850,
+      "config": "= 437, 0, 1, 0, 0, 0, 0, 0, 0, SOUND_OFF_OFF_OFF"
+    },
+    {
+      "symbol": "EVENT_PLAYER_INJURED_BY_OPPONENT",
+      "id": 438,
+      "line": 142913,
+      "config": "= 438, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MUST_RETAKE",
+      "id": 439,
+      "line": 143104,
+      "config": "= 439, 1, 0, 0, 0, 1, 0, 0, 0, SOUND_ANGRY_AT_DECISION"
+    },
+    {
+      "symbol": "EVENT_SCORED_ILLEGAL_PENALTY",
+      "id": 440,
+      "line": 143175,
+      "config": "= 440, 1, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ILLEGAL_GOAL_ONE",
+      "id": 441,
+      "line": 143422,
+      "config": "= 441, 1, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ILLEGAL_GOAL_TWO",
+      "id": 442,
+      "line": 143733,
+      "config": "= 442, 1, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HAND_BALL_PAST_TENSE",
+      "id": 443,
+      "line": 144040,
+      "config": "= 443, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_PAST_TENSE",
+      "id": 444,
+      "line": 144167,
+      "config": "= 444, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_TRIP_PAST_TENSE",
+      "id": 445,
+      "line": 144290,
+      "config": "= 445, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_SHIRT_TUG_PAST_TENSE",
+      "id": 446,
+      "line": 144413,
+      "config": "= 446, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_OBSTRUCT_PAST_TENSE",
+      "id": 447,
+      "line": 144596,
+      "config": "= 447, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_TWO_FOOTED_TACKLE_PAST_TENSE",
+      "id": 448,
+      "line": 144719,
+      "config": "= 448, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_SLIDE_TACKLE_PAST_TENSE",
+      "id": 449,
+      "line": 144842,
+      "config": "= 449, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_GOALIE_SMOTHER_AT_FEET_PAST_TENSE",
+      "id": 450,
+      "line": 144985,
+      "config": "= 450, 0, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_JUMPFORBALL_PAST_TENSE",
+      "id": 451,
+      "line": 145052,
+      "config": "= 451, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_GOALIE_CATCH_BALL_PAST_TENSE",
+      "id": 452,
+      "line": 145295,
+      "config": "= 452, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_BLOCK_TACKLE_PAST_TENSE",
+      "id": 453,
+      "line": 145418,
+      "config": "= 453, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_PUSH_OPPONENT_PAST_TENSE",
+      "id": 454,
+      "line": 145541,
+      "config": "= 454, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FOUL_FOOT_TOO_HIGH_PAST_TENSE",
+      "id": 455,
+      "line": 145664,
+      "config": "= 455, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_SPITS_AT_OPPONENT",
+      "id": 456,
+      "line": 145727,
+      "config": "= 456, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_REFEREE_CALLS_PLAYER_OVER",
+      "id": 457,
+      "line": 145802,
+      "config": "= 457, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_SMALL_APPLAUSE_OPPOSITION, SOUND_LIGHT_ANNOYANCE"
+    },
+    {
+      "symbol": "EVENT_TICKING_OFF",
+      "id": 458,
+      "line": 146081,
+      "config": "= 458, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_SQUARES_UP_TO_OPPONENT",
+      "id": 459,
+      "line": 146484,
+      "config": "= 459, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_CROWD_ANGRY_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_BIG_PUNCH_UP",
+      "id": 460,
+      "line": 146667,
+      "config": "= 460, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_CACAPHONY_OF_BOOS"
+    },
+    {
+      "symbol": "EVENT_HEADS_BALL_BEHIND",
+      "id": 461,
+      "line": 146910,
+      "config": "= 461, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CLEARS_BALL_BEHIND",
+      "id": 462,
+      "line": 147153,
+      "config": "= 462, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOOD_SAVE_NOT_HELD",
+      "id": 463,
+      "line": 147276,
+      "config": "= 463, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_GOOD_SAVE_HELD",
+      "id": 464,
+      "line": 147459,
+      "config": "= 464, 1, 0, 0, 0, 4, 2, 0, 0, SOUND_QUITE_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_SAVE_NOT_HELD",
+      "id": 465,
+      "line": 147774,
+      "config": "= 465, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_QUITE_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_SAVE_HELD",
+      "id": 466,
+      "line": 147965,
+      "config": "= 466, 1, 0, 0, 0, 4, 2, 0, 0, SOUND_QUITE_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_LOOSE_BALL_IN_AREA",
+      "id": 467,
+      "line": 148276,
+      "config": "= 467, 1, 0, 1, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_GOAL_THREE",
+      "id": 468,
+      "line": 148819,
+      "config": "= 468, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ILLEGAL_GOAL_THREE",
+      "id": 469,
+      "line": 149126,
+      "config": "= 469, 1, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOOD_BALL",
+      "id": 470,
+      "line": 149429,
+      "config": "= 470, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_GREAT_BALL",
+      "id": 471,
+      "line": 149772,
+      "config": "= 471, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_APPRECIATION, SOUND_SMALL_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_THROUGH_BALL",
+      "id": 472,
+      "line": 150239,
+      "config": "= 472, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_GOES_TO_HEAD_BALL_BEHIND",
+      "id": 473,
+      "line": 150706,
+      "config": "= 473, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOES_TO_CLEAR_BALL_BEHIND",
+      "id": 474,
+      "line": 150949,
+      "config": "= 474, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ALMOST_AN_OWN_GOAL",
+      "id": 475,
+      "line": 151072,
+      "config": "= 475, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_ALMOST_A_FLUKE_GOAL",
+      "id": 476,
+      "line": 151323,
+      "config": "= 476, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_MISSED_HEADER",
+      "id": 477,
+      "line": 151446,
+      "config": "= 477, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISSED_INTERCEPTION",
+      "id": 478,
+      "line": 151889,
+      "config": "= 478, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_OVERHITS_PASS",
+      "id": 479,
+      "line": 152120,
+      "config": "= 479, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SILENT_WON_MATCH",
+      "id": 480,
+      "line": 152491,
+      "config": "= 480, 1, 1, 0, 0, 0, 0, 0, 1, SOUND_MEDIUM_CELEBRATIONS"
+    },
+    {
+      "symbol": "EVENT_BOO_OFF_PITCH",
+      "id": 481,
+      "line": 152554,
+      "config": "= 481, 1, 1, 0, 0, 0, 0, 0, 1, SOUND_CACAPHONY_OF_BOOS"
+    },
+    {
+      "symbol": "EVENT_SAVES_PENALTY",
+      "id": 482,
+      "line": 152617,
+      "config": "= 482, 1, 0, 1, 0, 6, 0, 0, 0, SOUND_MEDIUM_CELEBRATIONS"
+    },
+    {
+      "symbol": "EVENT_PENALTY_HITS_POST",
+      "id": 483,
+      "line": 152868,
+      "config": "= 483, 1, 0, 1, 0, 6, 2, 0, 0, SOUND_CLOSE_CALL, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PENALTY_HITS_BAR",
+      "id": 484,
+      "line": 153055,
+      "config": "= 484, 1, 0, 1, 0, 6, 2, 0, 0, SOUND_CLOSE_CALL, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PENALTY_HIT_OVER",
+      "id": 485,
+      "line": 153242,
+      "config": "= 485, 1, 0, 1, 0, 6, 2, 0, 0, SOUND_RIDICULE_FROM_OPPOSITION, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PENALTY_HIT_WIDE",
+      "id": 486,
+      "line": 153429,
+      "config": "= 486, 1, 0, 1, 0, 6, 2, 0, 0, SOUND_RIDICULE_FROM_OPPOSITION, SOUND_MEDIUM_CELEBRATIONS_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_TEAM_CHANT",
+      "id": 487,
+      "line": 153620,
+      "config": "= 487, 1, 1, 0, 0, 0, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_GOOD_SAVE_TIPPED_OVER",
+      "id": 488,
+      "line": 153683,
+      "config": "= 488, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOOD_SAVE_TIPPED_WIDE",
+      "id": 489,
+      "line": 153858,
+      "config": "= 489, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_SAVE_TIPPED_OVER",
+      "id": 490,
+      "line": 154033,
+      "config": "= 490, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_SAVE_TIPPED_WIDE",
+      "id": 491,
+      "line": 154208,
+      "config": "= 491, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_PROMISING_POSITION",
+      "id": 492,
+      "line": 154383,
+      "config": "= 492, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_TWO_GOALS_IN_X_MINUTES_FOR_TEAM",
+      "id": 493,
+      "line": 154614,
+      "config": "= 493, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOOTOUT_SCORED_COMMENT",
+      "id": 494,
+      "line": 154849,
+      "config": "= 494, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_START_MATCH",
+      "id": 495,
+      "line": 155260,
+      "config": "= 495, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_TAKE_SHORT_CORNER",
+      "id": 496,
+      "line": 155443,
+      "config": "= 496, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TAKE_CORNER_TO_EDGE_OF_BOX",
+      "id": 497,
+      "line": 155626,
+      "config": "= 497, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOOTING_PLAYER_WAS_UNDER_PRESSURE",
+      "id": 498,
+      "line": 155809,
+      "config": "= 498, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_HOLD_NEAR_CORNER_FLAG",
+      "id": 499,
+      "line": 156348,
+      "config": "= 499, 1, 0, 0, 0, 0, 0, 0, 1, SOUND_BOO_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_CLEARANCE_FROM_HELD",
+      "id": 500,
+      "line": 156595,
+      "config": "= 500, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_START_GAME_ULTRA_DEFENSIVE",
+      "id": 501,
+      "line": 156778,
+      "config": "= 501, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_START_GAME_DEFENSIVE",
+      "id": 502,
+      "line": 157029,
+      "config": "= 502, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_START_GAME_ATTACKING",
+      "id": 503,
+      "line": 157272,
+      "config": "= 503, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GONE_NORMAL_STYLE_FROM_DEFENSIVE",
+      "id": 504,
+      "line": 157519,
+      "config": "= 504, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GONE_ATTACKING_STYLE_NOW",
+      "id": 505,
+      "line": 157706,
+      "config": "= 505, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GONE_NORMAL_STYLE_FROM_ATTACKING",
+      "id": 506,
+      "line": 157893,
+      "config": "= 506, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GONE_DEFENSIVE_STYLE_FROM_ATTACKING",
+      "id": 507,
+      "line": 158136,
+      "config": "= 507, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_SITTING_BACK",
+      "id": 508,
+      "line": 158439,
+      "config": "= 508, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GONE_DEFENSIVE_STYLE_FROM_ATTACKING_BUT_NOT_WINNING",
+      "id": 509,
+      "line": 158686,
+      "config": "= 509, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_SEMI_INTERCEPT",
+      "id": 510,
+      "line": 158929,
+      "config": "= 510, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FINDS_A_GAP_GREAT_FIRST_TOUCH",
+      "id": 511,
+      "line": 159292,
+      "config": "= 511, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_HIGH_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_GREAT_SAVE_SECOND_ATTEMPT",
+      "id": 512,
+      "line": 159475,
+      "config": "= 512, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_APPLAUSE, SOUND_CLOSE_CALL_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_GOOD_SAVE_SECOND_ATTEMPT",
+      "id": 513,
+      "line": 159602,
+      "config": "= 513, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_APPLAUSE, SOUND_CLOSE_CALL_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SAVE_SECOND_ATTEMPT",
+      "id": 514,
+      "line": 159725,
+      "config": "= 514, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_WINS_BALL_IN_AIR_AND_CLEARS",
+      "id": 515,
+      "line": 159968,
+      "config": "= 515, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_DEFLECT_SHOT_FOR_CORNER",
+      "id": 516,
+      "line": 160511,
+      "config": "= 516, 1, 0, 1, 0, 0, 2, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_DEFLECT_HEADER_FOR_CORNER",
+      "id": 517,
+      "line": 160754,
+      "config": "= 517, 1, 0, 1, 0, 0, 2, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_GIFT_CORNER_STRAIGHT_TO_OPP",
+      "id": 518,
+      "line": 161057,
+      "config": "= 518, 0, 0, 0, 0, 0, 2, 0, 0, SOUND_DISAPPOINTMENT"
+    },
+    {
+      "symbol": "EVENT_DIVERTS_BALL_TO_TEAMMATE",
+      "id": 519,
+      "line": 161372,
+      "config": "= 519, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADER_BACK_TO_KEEPER",
+      "id": 520,
+      "line": 161555,
+      "config": "= 520, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_BAD_HEADER_BACK_TO_KEEPER",
+      "id": 521,
+      "line": 161738,
+      "config": "= 521, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_BACK_TO_KEEPER",
+      "id": 522,
+      "line": 161921,
+      "config": "= 522, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_SMALL_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_BAD_PASS_BACK_TO_KEEPER",
+      "id": 523,
+      "line": 162232,
+      "config": "= 523, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_PASS_LONG_BACK_TO_KEEPER",
+      "id": 524,
+      "line": 162535,
+      "config": "= 524, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_BOOS_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_BAD_PASS_LONG_BACK_TO_KEEPER\t\t\t\t\t\t\t",
+      "id": 525,
+      "line": 162602,
+      "config": "= 525, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_BOOS_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_ONE_TWO_PASS",
+      "id": 526,
+      "line": 162669,
+      "config": "= 526, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_WINS_JUMPFORBALL_AGAINST_KEEPER",
+      "id": 527,
+      "line": 162924,
+      "config": "= 527, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_WINS_BLOCK_TACKLE",
+      "id": 528,
+      "line": 163231,
+      "config": "= 528, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_PLAYER_CONCEDES_CORNER",
+      "id": 529,
+      "line": 164134,
+      "config": "= 529, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_FORCED_WIDE\t\t\t\t\t\t\t\t\t\t",
+      "id": 530,
+      "line": 164445,
+      "config": "= 530, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SAVING_TACKLE",
+      "id": 531,
+      "line": 164568,
+      "config": "= 531, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SHOOTING_PLAYER_WAS_UNDER_PRESSURE_FROM_ONE_PLAYER",
+      "id": 532,
+      "line": 165111,
+      "config": "= 532, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_SHOOTING_PLAYER_WAS_UNDER_PRESSURE_FROM_TWO_PLAYERS",
+      "id": 533,
+      "line": 165474,
+      "config": "= 533, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_GETS_TO_THE_BYLINE_DEFUNCT",
+      "id": 534,
+      "line": 165657,
+      "config": "= 534, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LONG_BALL",
+      "id": 535,
+      "line": 165724,
+      "config": "= 535, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GO_ROUND_KEEPER_OUTSIDE_AREA",
+      "id": 536,
+      "line": 166027,
+      "config": "= 536, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_FORCED_TO_PASS",
+      "id": 537,
+      "line": 166158,
+      "config": "= 537, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_LEFT_DEFENCE",
+      "id": 538,
+      "line": 166285,
+      "config": "= 538, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_CENTRAL_DEFENCE",
+      "id": 539,
+      "line": 166408,
+      "config": "= 539, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_RIGHT_DEFENCE",
+      "id": 540,
+      "line": 166543,
+      "config": "= 540, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_LEFT_MIDFIELD",
+      "id": 541,
+      "line": 166666,
+      "config": "= 541, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_CENTRAL_MIDFIELD",
+      "id": 542,
+      "line": 166849,
+      "config": "= 542, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_RIGHT_MIDFIELD",
+      "id": 543,
+      "line": 167152,
+      "config": "= 543, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_LEFT_ATTACK",
+      "id": 544,
+      "line": 167335,
+      "config": "= 544, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_CENTRAL_ATTACK",
+      "id": 545,
+      "line": 167518,
+      "config": "= 545, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IN_RIGHT_ATTACK",
+      "id": 546,
+      "line": 167761,
+      "config": "= 546, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_WHISTLE",
+      "id": 547,
+      "line": 167944,
+      "config": "= 547, 0, 1, 0, 0, 0, 0, 0, 0, SOUND_WHISTLE_FOR_DECISION"
+    },
+    {
+      "symbol": "EVENT_WINS_JUMPFORBALL_NOT_WITH_HEIGHT",
+      "id": 548,
+      "line": 168111,
+      "config": "= 548, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CLEAR_FOR_THROW",
+      "id": 549,
+      "line": 168354,
+      "config": "= 549, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DANGEROUS_POSITION_SOUND",
+      "id": 550,
+      "line": 168609,
+      "config": "= 550, 0, 1, 0, 0, 0, 0, 0, 0, SOUND_VERY_HIGH_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_CHANT_EUROPEAN",
+      "id": 551,
+      "line": 168776,
+      "config": "= 551, 1, 1, 0, 0, 0, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PENALTY_CLAIM_SOUND",
+      "id": 552,
+      "line": 168899,
+      "config": "= 552, 0, 1, 0, 0, 0, 0, 0, 1, SOUND_APPEAL_FOR_PENALTY"
+    },
+    {
+      "symbol": "EVENT_RUNS_UNOPPOSED",
+      "id": 553,
+      "line": 168962,
+      "config": "= 553, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_CHANT_LATIN",
+      "id": 554,
+      "line": 169505,
+      "config": "= 554, 1, 1, 0, 0, 0, 0, 0, 1, SOUND_LATIN_CHANT"
+    },
+    {
+      "symbol": "EVENT_CHANT_SOUTH_AMERICA",
+      "id": 555,
+      "line": 169688,
+      "config": "= 555, 1, 1, 0, 0, 0, 0, 0, 1, SOUND_SOUTH_AMERICAN_CHANT"
+    },
+    {
+      "symbol": "EVENT_PLAYER_CHANT",
+      "id": 556,
+      "line": 169931,
+      "config": "= 556, 1, 1, 0, 0, 0, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_HOLD_OFF_OPPONENT",
+      "id": 557,
+      "line": 169994,
+      "config": "= 557, 0, 0, 0, 0, 0, 0, 1, 0, SOUND_SMALL_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_CONTROL_BALL_WITH_CHEST",
+      "id": 558,
+      "line": 170317,
+      "config": "= 558, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_SMALL_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOALIE_SPILLS_BALL",
+      "id": 559,
+      "line": 170560,
+      "config": "= 559, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_WON_COMPETITION",
+      "id": 560,
+      "line": 170747,
+      "config": "= 560, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_MEDIUM_CELEBRATIONS, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_THROUGH_TO_FINAL",
+      "id": 561,
+      "line": 170894,
+      "config": "= 561, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_MEDIUM_CELEBRATIONS, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL_OPP_IN_CLOSE_ATTENTION",
+      "id": 562,
+      "line": 171033,
+      "config": "= 562, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RUN_PAST_OPPONENT_WITH_PACE",
+      "id": 563,
+      "line": 171520,
+      "config": "= 563, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_SILENT_MISSED_IN_35_YARD_SHOOTOUT",
+      "id": 564,
+      "line": 171951,
+      "config": "= 564, 2, 1, 0, 0, 6, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HIT_POST_IN",
+      "id": 565,
+      "line": 172014,
+      "config": "= 565, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_HIT_BAR_IN",
+      "id": 566,
+      "line": 172093,
+      "config": "= 566, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_POOR_HEAD_CLEAR",
+      "id": 567,
+      "line": 172220,
+      "config": "= 567, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_BAD_PASS_IN_OWN_AREA",
+      "id": 568,
+      "line": 172403,
+      "config": "= 568, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MATCH_ABANDONED_FLOODLIGHT_FAILURE",
+      "id": 569,
+      "line": 172526,
+      "config": "= 569, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_CACAPHONY_OF_BOOS"
+    },
+    {
+      "symbol": "EVENT_MATCH_ABANDONED_SNOWING",
+      "id": 570,
+      "line": 172593,
+      "config": "= 570, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_CACAPHONY_OF_BOOS"
+    },
+    {
+      "symbol": "EVENT_MATCH_ABANDONED_PITCH_CONDITION",
+      "id": 571,
+      "line": 172716,
+      "config": "= 571, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_CACAPHONY_OF_BOOS"
+    },
+    {
+      "symbol": "EVENT_LOSE_CONTROL_OF_BALL_SNOW",
+      "id": 572,
+      "line": 172779,
+      "config": "= 572, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL_SNOW",
+      "id": 573,
+      "line": 172902,
+      "config": "= 573, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL_RAIN",
+      "id": 574,
+      "line": 173029,
+      "config": "= 574, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_OVERHITS_PASS_WIND",
+      "id": 575,
+      "line": 173212,
+      "config": "= 575, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_BALL_LOOSE_WET",
+      "id": 576,
+      "line": 173335,
+      "config": "= 576, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TURN_WET",
+      "id": 577,
+      "line": 173458,
+      "config": "= 577, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TURN_OPPONENT_MUDDY",
+      "id": 578,
+      "line": 173525,
+      "config": "= 578, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RUN_WITH_BALL_WATERLOGGED",
+      "id": 579,
+      "line": 173592,
+      "config": "= 579, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_BALL_GOES_LOOSE_WATERLOGGED",
+      "id": 580,
+      "line": 173775,
+      "config": "= 580, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TURN_ICY",
+      "id": 581,
+      "line": 173894,
+      "config": "= 581, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TURN_SNOW",
+      "id": 582,
+      "line": 173957,
+      "config": "= 582, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GREAT_FIRST_TOUCH_WET",
+      "id": 583,
+      "line": 174020,
+      "config": "= 583, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_RUN_PAST_OPPONENT_WATERLOGGED",
+      "id": 584,
+      "line": 174143,
+      "config": "= 584, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_SHOT_LOW_DRIVE_WET",
+      "id": 585,
+      "line": 174206,
+      "config": "= 585, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_LOW_DRIVE_WET",
+      "id": 586,
+      "line": 174389,
+      "config": "= 586, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_LOB_WIND",
+      "id": 587,
+      "line": 174452,
+      "config": "= 587, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHOT_WELL_WIDE_WIND",
+      "id": 588,
+      "line": 174515,
+      "config": "= 588, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_FOUL_SLIDE_TACKLE_SLIPPERY",
+      "id": 589,
+      "line": 174698,
+      "config": "= 589, 0, 0, 0, 0, 0, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_FORWARD_WATERLOGGED",
+      "id": 590,
+      "line": 174881,
+      "config": "= 590, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_SHORT_LEFT_WATERLOGGED",
+      "id": 591,
+      "line": 175004,
+      "config": "= 591, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_FORWARD_MUDDY",
+      "id": 592,
+      "line": 175127,
+      "config": "= 592, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_LEFT_MUDDY",
+      "id": 593,
+      "line": 175190,
+      "config": "= 593, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_MEDIUM_BACK_MUDDY",
+      "id": 594,
+      "line": 175253,
+      "config": "= 594, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_PARRY_WET",
+      "id": 595,
+      "line": 175316,
+      "config": "= 595, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SHOT_FROM_DISTANCE_LOB_WIND",
+      "id": 596,
+      "line": 175439,
+      "config": "= 596, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GREAT_SAVE_HELD_WET",
+      "id": 597,
+      "line": 175562,
+      "config": "= 597, 1, 0, 0, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GREAT_SAVE_HELD_WINDY",
+      "id": 598,
+      "line": 175685,
+      "config": "= 598, 1, 0, 0, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_WINS_BLOCK_TACKLE_WET",
+      "id": 599,
+      "line": 175748,
+      "config": "= 599, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SLIDES_IN_TO_FINISH",
+      "id": 600,
+      "line": 175871,
+      "config": "= 600, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALIE_SPILLS_BALL_WET",
+      "id": 601,
+      "line": 175994,
+      "config": "= 601, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_SHOOTING_PLAYER_UNDER_NO_PRESSURE",
+      "id": 602,
+      "line": 176061,
+      "config": "= 602, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_TAKES_HIS_TIME",
+      "id": 603,
+      "line": 176196,
+      "config": "= 603, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SHORT_FREE_KICK",
+      "id": 605,
+      "line": 176726,
+      "config": "= 605, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_FEELING_PRESSURE                       ",
+      "id": 606,
+      "line": 176793,
+      "config": "= 606, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HITS_BACK_AT_CRITICS                   ",
+      "id": 607,
+      "line": 176916,
+      "config": "= 607, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HITS_BACK_AT_MANAGER                   ",
+      "id": 608,
+      "line": 177223,
+      "config": "= 608, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOOD_SERVICE_TO_PLAYER                        ",
+      "id": 609,
+      "line": 177346,
+      "config": "= 609, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_POOR_SERVICE_TO_PLAYER                        ",
+      "id": 610,
+      "line": 177469,
+      "config": "= 610, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_BACKS_UP_TITLE_TALK                      ",
+      "id": 611,
+      "line": 177596,
+      "config": "= 611, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_BACKS_UP_EURO_TALK                       ",
+      "id": 612,
+      "line": 177899,
+      "config": "= 612, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_BACKS_UP_PROMOTION_TALK                  ",
+      "id": 613,
+      "line": 178202,
+      "config": "= 613, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_BACKS_UP_RELEGATION_TALK                 ",
+      "id": 614,
+      "line": 178445,
+      "config": "= 614, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_TITLE_HOPES_DAMAGED                      ",
+      "id": 615,
+      "line": 178816,
+      "config": "= 615, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_EURO_HOPES_DASHED                        ",
+      "id": 616,
+      "line": 179119,
+      "config": "= 616, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_PROMOTION_HOPES_DAMAGED                  ",
+      "id": 617,
+      "line": 179362,
+      "config": "= 617, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_RELEGATION_FEARS_ALLAYED                 ",
+      "id": 618,
+      "line": 179665,
+      "config": "= 618, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_MARCH_ON ",
+      "id": 619,
+      "line": 179848,
+      "config": "= 619, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_LOSING_AGAIN                             ",
+      "id": 620,
+      "line": 180039,
+      "config": "= 620, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_BREAK_BAD_RUN                            ",
+      "id": 621,
+      "line": 180222,
+      "config": "= 621, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_UNBEATEN_RUN_UNDER_THREAT                     ",
+      "id": 622,
+      "line": 180405,
+      "config": "= 622, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_UNBEATEN_RUN_SURELY_BROKEN                    ",
+      "id": 623,
+      "line": 180532,
+      "config": "= 623, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_STILL_STARRING_IN_TOURNAMENT           ",
+      "id": 624,
+      "line": 180659,
+      "config": "= 624, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_STARRING_IN_TOURNAMENT_BUT_NOT_TODAY   ",
+      "id": 625,
+      "line": 180842,
+      "config": "= 625, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TIPPED_PLAYER_NOT_IMPRESSING                  ",
+      "id": 626,
+      "line": 180973,
+      "config": "= 626, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TIPPED_PLAYER_IMPRESSING_IN_TOURNAMENT        ",
+      "id": 627,
+      "line": 181160,
+      "config": "= 627, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PRAISED_PLAYER_IMPRESSING                     ",
+      "id": 628,
+      "line": 181343,
+      "config": "= 628, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_IMPRESSIVE_DEBUT                              ",
+      "id": 629,
+      "line": 181586,
+      "config": "= 629, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SCORES_TO_CAP_IMPRESSIVE_DEBUT                ",
+      "id": 630,
+      "line": 181725,
+      "config": "= 630, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISAPPOINTING_DEBUT                           ",
+      "id": 631,
+      "line": 181852,
+      "config": "= 631, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_POOR_DEFENSIVE_DISPLAY_BY_PLAYER              ",
+      "id": 632,
+      "line": 181983,
+      "config": "= 632, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FREEKICK_MOVED_BACK_10_YARDS",
+      "id": 633,
+      "line": 182050,
+      "config": "= 633, 1, 0, 1, 0, 2, 1, 0, 0, SOUND_IRONIC_CHEERS"
+    },
+    {
+      "symbol": "EVENT_FREEKICK_BECOMES_INDIRECT",
+      "id": 634,
+      "line": 182113,
+      "config": "= 634, 1, 0, 1, 0, 2, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADS_UPFIELD",
+      "id": 635,
+      "line": 182180,
+      "config": "= 635, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYS_IT_SHORT_DOWN_THE_WING",
+      "id": 636,
+      "line": 182251,
+      "config": "= 636, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FREEKICK_OVER_WALL",
+      "id": 637,
+      "line": 182318,
+      "config": "= 637, 1, 0, 1, 0, 2, 1, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RUSHES_BACK_TO_CENTER",
+      "id": 638,
+      "line": 182449,
+      "config": "= 638, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ATTACK_COMES_TO_NOTHING",
+      "id": 639,
+      "line": 182516,
+      "config": "= 639, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_DISAPPOINTMENT"
+    },
+    {
+      "symbol": "EVENT_CLEARED_BALL",
+      "id": 640,
+      "line": 182643,
+      "config": "= 640, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TIME_ADDED_ON",
+      "id": 641,
+      "line": 182766,
+      "config": "= 641, 1, 0, 0, 0, 1, 0, 0, 0, SOUND_ANNOUNCE_INJURY_TIME"
+    },
+    {
+      "symbol": "EVENT_LOST_MARKER",
+      "id": 642,
+      "line": 182997,
+      "config": "= 642, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LOST_MULTIPLE_MARKERS",
+      "id": 643,
+      "line": 183128,
+      "config": "= 643, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MARKER_BEATEN_IN_AIR",
+      "id": 644,
+      "line": 183259,
+      "config": "= 644, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MARKER_TOO_SLOW",
+      "id": 645,
+      "line": 183502,
+      "config": "= 645, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_UNABLE_TO_SHAKE_MARKER",
+      "id": 646,
+      "line": 183577,
+      "config": "= 646, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_NO_ONE_COVERING_MIDFIELDER",
+      "id": 647,
+      "line": 183764,
+      "config": "= 647, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DEVASTATING_CROSSES",
+      "id": 648,
+      "line": 183899,
+      "config": "= 648, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CREATIVE_MIDFIELDER",
+      "id": 649,
+      "line": 184030,
+      "config": "= 649, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DEVASTATING_CROSS",
+      "id": 650,
+      "line": 184165,
+      "config": "= 650, 1, 0, 0, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_WINS_JUMPFORBALL_WITH_HEIGHT",
+      "id": 651,
+      "line": 184288,
+      "config": "= 651, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MOVE_ONTO_POOR_PASS",
+      "id": 652,
+      "line": 184415,
+      "config": "= 652, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DEFENDER_SOLID_AS_A_ROCK",
+      "id": 653,
+      "line": 184538,
+      "config": "= 653, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DEFENDER_SOLID_IN_AIR",
+      "id": 654,
+      "line": 184677,
+      "config": "= 654, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_KNACKERED",
+      "id": 655,
+      "line": 184752,
+      "config": "= 655, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALIE_CHIP_SAVE",
+      "id": 656,
+      "line": 184883,
+      "config": "= 656, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOALIE_CHIP_SAVE_EASY",
+      "id": 657,
+      "line": 184950,
+      "config": "= 657, 1, 0, 1, 0, 4, 2, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_GOALIE_CHIP_FAILED_SAVE",
+      "id": 658,
+      "line": 185073,
+      "config": "= 658, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALIE_BLAMES_DEFENSE",
+      "id": 659,
+      "line": 185136,
+      "config": "= 659, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALIE_DESPONDANT",
+      "id": 660,
+      "line": 185259,
+      "config": "= 660, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_KNOCKDOWN_HEADER",
+      "id": 661,
+      "line": 185334,
+      "config": "= 661, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_WALL_BLOCKS_SHOT",
+      "id": 662,
+      "line": 185517,
+      "config": "= 662, 1, 0, 1, 0, 0, 0, 0, 0, SOUND_QUICK_OOOHH"
+    },
+    {
+      "symbol": "EVENT_PRESSURE_PAYS_OFF",
+      "id": 663,
+      "line": 185644,
+      "config": "= 663, 1, 0, 1, 0, 1, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_WALL_DEFLECTS_SHOT",
+      "id": 664,
+      "line": 185711,
+      "config": "= 664, 1, 0, 1, 0, 0, 0, 0, 0, SOUND_QUICK_OOOHH"
+    },
+    {
+      "symbol": "EVENT_PLAY_ACTING",
+      "id": 665,
+      "line": 185894,
+      "config": "= 665, 1, 0, 1, 0, 2, 0, 0, 0, SOUND_BOO_PLAYER_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_PLAY_ACTING_ELBOW",
+      "id": 666,
+      "line": 186021,
+      "config": "= 666, 1, 0, 1, 0, 2, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MOVE_ONTO_PASS_OWN_END",
+      "id": 667,
+      "line": 186092,
+      "config": "= 667, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MOVE_ONTO_PASS_MIDFIELD",
+      "id": 668,
+      "line": 186159,
+      "config": "= 668, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SELFISH_PLAYER",
+      "id": 669,
+      "line": 186222,
+      "config": "= 669, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_WAIT_IN_SPACE",
+      "id": 670,
+      "line": 186353,
+      "config": "= 670, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FREE_KICK_CHANCE_WIDE",
+      "id": 671,
+      "line": 186420,
+      "config": "= 671, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FREE_KICK_CHANCE_CENTRAL",
+      "id": 672,
+      "line": 186483,
+      "config": "= 672, 1, 0, 1, 0, 4, 3, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FREE_KICK_CHANCE_INDIRECT",
+      "id": 673,
+      "line": 186610,
+      "config": "= 673, 1, 0, 1, 0, 4, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RESTART_INDIRECT_FREEKICK",
+      "id": 674,
+      "line": 186793,
+      "config": "= 674, 1, 0, 1, 0, 0, 2, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SURVIVED_ATTACK",
+      "id": 675,
+      "line": 186864,
+      "config": "= 675, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_LAYS_BALL_OFF",
+      "id": 676,
+      "line": 186927,
+      "config": "= 676, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CLEAR_BALL_DOWN_LEFT_CHANNEL",
+      "id": 677,
+      "line": 186990,
+      "config": "= 677, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CLEAR_BALL_DOWN_RIGHT_CHANNEL",
+      "id": 678,
+      "line": 187053,
+      "config": "= 678, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CROSS_TO_PLAYER",
+      "id": 679,
+      "line": 187116,
+      "config": "= 679, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ARGUES_WITH_LINESMAN",
+      "id": 680,
+      "line": 187183,
+      "config": "= 680, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HARSH_DECISION",
+      "id": 681,
+      "line": 187250,
+      "config": "= 681, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANGRY_AT_DECISION"
+    },
+    {
+      "symbol": "EVENT_PICK_UP_FREE_BALL",
+      "id": 682,
+      "line": 187449,
+      "config": "= 682, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HIGHLIGHT_MARKER",
+      "id": 683,
+      "line": 187928,
+      "config": "= 683, 0, 1, 0, 0, 0, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_COUNTER_ATTACK_GOAL",
+      "id": 684,
+      "line": 187995,
+      "config": "= 684, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOOD_COUNTER_ATTACK_GOAL",
+      "id": 685,
+      "line": 188142,
+      "config": "= 685, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GREAT_ASSIST",
+      "id": 686,
+      "line": 188209,
+      "config": "= 686, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_WONDER_SOLO_GOAL",
+      "id": 687,
+      "line": 188516,
+      "config": "= 687, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MATCH_ABANDONED_NOT_ENOUGH_PLAYERS",
+      "id": 688,
+      "line": 188579,
+      "config": "= 688, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GREAT_START",
+      "id": 689,
+      "line": 188642,
+      "config": "= 689, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DREAM_START",
+      "id": 690,
+      "line": 188825,
+      "config": "= 690, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_POOR_START",
+      "id": 691,
+      "line": 189076,
+      "config": "= 691, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_NIGHTMARE_START",
+      "id": 692,
+      "line": 189263,
+      "config": "= 692, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_UNHAPPY_AT_SUBSTITUTION",
+      "id": 693,
+      "line": 189398,
+      "config": "= 693, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_KEY_CLEARANCE",
+      "id": 694,
+      "line": 189585,
+      "config": "= 694, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_KEY_CHALLENGE",
+      "id": 695,
+      "line": 189716,
+      "config": "= 695, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_LOSES_BALL_UNDER_PRESSURE",
+      "id": 696,
+      "line": 189843,
+      "config": "= 696, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_INSTANT_REPLY",
+      "id": 697,
+      "line": 189966,
+      "config": "= 697, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_BACK_FROM_TWO_GOALS_DOWN",
+      "id": 698,
+      "line": 190153,
+      "config": "= 698, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_AMAZING_COMEBACK",
+      "id": 699,
+      "line": 190332,
+      "config": "= 699, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAVE_WORK_CUT_OUT_NOW",
+      "id": 700,
+      "line": 190527,
+      "config": "= 700, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HAVING_A_STORMER",
+      "id": 701,
+      "line": 190682,
+      "config": "= 701, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SCRAPPY_GOAL",
+      "id": 702,
+      "line": 190893,
+      "config": "= 702, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_RUN_PAST_OPPONENT_WITH_STRENGTH",
+      "id": 703,
+      "line": 191080,
+      "config": "= 703, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_BOSSES_MIDFIELD",
+      "id": 704,
+      "line": 191263,
+      "config": "= 704, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAVING_TO_WITHSTAND_PRESSURE",
+      "id": 705,
+      "line": 191486,
+      "config": "= 705, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_PRESSURE_RESULTS_IN_GOAL",
+      "id": 706,
+      "line": 191685,
+      "config": "= 706, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_GOAL_AGAINST_RUN_OF_PLAY",
+      "id": 707,
+      "line": 191820,
+      "config": "= 707, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_DESERVED_GOAL",
+      "id": 708,
+      "line": 191951,
+      "config": "= 708, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_STAKES_HIS_CLAIM",
+      "id": 709,
+      "line": 192082,
+      "config": "= 709, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FANS_LEAVING_EARLY",
+      "id": 710,
+      "line": 192217,
+      "config": "= 710, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SUBSTITUTION_OF_POOR_PLAYER",
+      "id": 711,
+      "line": 192364,
+      "config": "= 711, 1, 0, 0, 0, 1, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_SUBSTITUTION_OF_GOOD_PLAYER",
+      "id": 712,
+      "line": 192515,
+      "config": "= 712, 1, 0, 0, 0, 1, 0, 0, 1, SOUND_STANDING_OVATION"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_GOES_FORWARD",
+      "id": 713,
+      "line": 192654,
+      "config": "= 713, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_CHEERS, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_TIPPED_OVER",
+      "id": 714,
+      "line": 192733,
+      "config": "= 714, 1, 0, 1, 0, 6, 2, 0, 0, SOUND_CLOSE_CALL_OPPOSITION, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_SILVER_GOAL",
+      "id": 715,
+      "line": 193044,
+      "config": "= 715, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PASS_BALL_DOWN_LINE",
+      "id": 716,
+      "line": 193107,
+      "config": "= 716, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SLICED_CLEARANCE",
+      "id": 717,
+      "line": 193350,
+      "config": "= 717, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_IRONIC_CHEERS_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_BALL_RICOCHETS_TO_PLAYER",
+      "id": 718,
+      "line": 193653,
+      "config": "= 718, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_ROBS_GOALKEEPER",
+      "id": 719,
+      "line": 193836,
+      "config": "= 719, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_ROBS_DEFENDER_IN_OPP_AREA",
+      "id": 720,
+      "line": 194023,
+      "config": "= 720, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PUTS_BALL_OUT_OF_PLAY_FOR_INJURY_TO_OWN_PLAYER",
+      "id": 721,
+      "line": 194146,
+      "config": "= 721, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_PLAYER_SECOND_GOAL",
+      "id": 722,
+      "line": 194389,
+      "config": "= 722, 1, 0, 0, 0, 1, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_SHOOT_FOR_TOP_CORNER",
+      "id": 723,
+      "line": 194632,
+      "config": "= 723, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOALIE_OWN_GOAL",
+      "id": 724,
+      "line": 194887,
+      "config": "= 724, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYERS_RACE_FOR_LONG_BALL",
+      "id": 725,
+      "line": 195130,
+      "config": "= 725, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_LOOKS_TO_LATCH_ONTO_LONG_BALL",
+      "id": 726,
+      "line": 195321,
+      "config": "= 726, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CHANGE_FORMATION_SPECIFIC",
+      "id": 727,
+      "line": 195504,
+      "config": "= 727, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_RETURNS_TO_OLD_CLUB",
+      "id": 728,
+      "line": 195571,
+      "config": "= 728, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_LIKED_PLAYER_RETURNS_TO_OLD_CLUB\t",
+      "id": 729,
+      "line": 195814,
+      "config": "= 729, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_DISLIKED_PLAYER_RETURNS_TO_OLD_CLUB\t",
+      "id": 730,
+      "line": 196117,
+      "config": "= 730, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_SCORES_AGAINST_OLD_CLUB",
+      "id": 731,
+      "line": 196300,
+      "config": "= 731, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYERS_FURIOUS_WITH_REFEREES_DECISION",
+      "id": 732,
+      "line": 196543,
+      "config": "= 732, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYERS_GATHER_ROUND_REFEREE",
+      "id": 733,
+      "line": 196730,
+      "config": "= 733, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_RUNS_TO_PROTEST_TO_REF\t",
+      "id": 734,
+      "line": 196973,
+      "config": "= 734, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PROTESTS_TO_REF",
+      "id": 735,
+      "line": 197096,
+      "config": "= 735, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_OFFSIDE_PLAYER_PROTESTS_TO_ASSISTANT",
+      "id": 736,
+      "line": 197279,
+      "config": "= 736, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_REF_SUCCESSFULLY_TRIES_TO_CALM",
+      "id": 737,
+      "line": 197462,
+      "config": "= 737, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_REF_UNSUCCESSFULLY_TRIES_TO_CALM",
+      "id": 738,
+      "line": 197645,
+      "config": "= 738, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_REF_WAVES_PLAYERS_AWAY",
+      "id": 739,
+      "line": 197828,
+      "config": "= 739, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_CAPTAIN_MEDIATES_WITH_REF\t",
+      "id": 740,
+      "line": 198011,
+      "config": "= 740, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_POSITIONS_WALL",
+      "id": 741,
+      "line": 198134,
+      "config": "= 741, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_HANDLES_OUTSIDE_BOX",
+      "id": 742,
+      "line": 198437,
+      "config": "= 742, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_BRINGS_DOWN_PLAYER",
+      "id": 743,
+      "line": 198504,
+      "config": "= 743, 1, 0, 0, 0, 1, 0, 1, 1"
+    },
+    {
+      "symbol": "EVENT_PPM_GETS_INTO_OPPOSITION_AREA_CONTEXT_WHEN_GETS_BALL",
+      "id": 750,
+      "line": 199309,
+      "config": "= 750, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_GETS_FORWARD_WHENEVER_POSSIBLE_CONTEXT_REFLECTIVE",
+      "id": 751,
+      "line": 199552,
+      "config": "= 751, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_RUNS_THE_BALL_DOWN_LEFT_CONTEXT_ON_BALL",
+      "id": 752,
+      "line": 199795,
+      "config": "= 752, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_RUNS_THE_BALL_DOWN_RIGHT_CONTEXT_ON_BALL",
+      "id": 753,
+      "line": 199978,
+      "config": "= 753, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_RUNS_WITH_BALL_THROUGH_CENTRE_CONTEXT_ON_BALL",
+      "id": 754,
+      "line": 200161,
+      "config": "= 754, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_LIKES_TO_TRY_TO_BEAT_OFFSIDE_TRAP_CONTEXT_ON_BALL",
+      "id": 755,
+      "line": 200344,
+      "config": "= 755, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_SHOOTS_LONG_CONTEXT_REFLECTIVE_GOAL",
+      "id": 756,
+      "line": 200527,
+      "config": "= 756, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_LIKES_TO_ROUND_KEEPER_CONTEXT_REFLECTIVE_GOAL",
+      "id": 757,
+      "line": 200770,
+      "config": "= 757, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_LIKES_TO_LOB_KEEPER_CONTEXT_REFLECTIVE_GOAL",
+      "id": 758,
+      "line": 200893,
+      "config": "= 758, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_SHOOTS_WITH_POWER_CONTEXT_REFLECTIVE_GOAL",
+      "id": 759,
+      "line": 201076,
+      "config": "= 759, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_PLACES_SHOTS_CONTEXT_REFLECTIVE_GOAL",
+      "id": 760,
+      "line": 201379,
+      "config": "= 760, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_HITS_FREE_KICKS_WITH_POWER_CONTEXT_REFLECTIVE_GOAL",
+      "id": 761,
+      "line": 201562,
+      "config": "= 761, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_TRIES_KILLER_BALLS_OFTEN_CONTEXT_ALTERNATIVE_TO_GREAT_THROUGH_BALL_EVENT",
+      "id": 762,
+      "line": 201805,
+      "config": "= 762, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_LIGHT_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_PPM_MOVES_INTO_CHANNELS_CONTEXT_PRETEXT_TO_PASS",
+      "id": 763,
+      "line": 202176,
+      "config": "= 763, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_PPM_CURLED_SHOT_CONTEXT_REFLECTIVE_GOAL",
+      "id": 764,
+      "line": 202299,
+      "config": "= 764, 0, 0, 0, 0, 0, 0, 1, 0"
+    },
+    {
+      "symbol": "EVENT_CHARITY_CHANT",
+      "id": 765,
+      "line": 202542,
+      "config": "= 765, 0, 1, 0, 0, 0, 0, 0, 1"
+    },
+    {
+      "symbol": "EVENT_GOAL_ONE_HAPPY",
+      "id": 766,
+      "line": 202605,
+      "config": "= 766, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOAL_ONE_GOAD_OPP_FANS",
+      "id": 767,
+      "line": 203452,
+      "config": "= 767, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_GOAL_ONE_FANS_FAVE",
+      "id": 768,
+      "line": 203755,
+      "config": "= 768, 2, 0, 0, 0, 9, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SEE_BALL_OUT_OF_PLAY",
+      "id": 769,
+      "line": 204538,
+      "config": "= 769, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SEE_BALL_OUT_OF_PLAY_FOR_GOAL_KICK\t\t\t\t\t",
+      "id": 770,
+      "line": 204661,
+      "config": "= 770, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SEE_BALL_OUT_OF_PLAY_FOR_THROW\t\t\t\t\t\t",
+      "id": 771,
+      "line": 204728,
+      "config": "= 771, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_SEE_BALL_OUT_OF_PLAY_FOR_CORNER\t\t\t\t\t\t",
+      "id": 772,
+      "line": 204851,
+      "config": "= 772, 1, 0, 1, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_PLAY_BALL_OFF_OPPONENT_FOR_GOAL_KICK\t\t\t\t\t",
+      "id": 773,
+      "line": 204974,
+      "config": "= 773, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAY_BALL_OFF_OPPONENT_FOR_THROW\t\t\t\t\t\t",
+      "id": 774,
+      "line": 205217,
+      "config": "= 774, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAY_BALL_OFF_OPPONENT_FOR_CORNER\t\t\t\t\t\t",
+      "id": 775,
+      "line": 205400,
+      "config": "= 775, 1, 0, 1, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_HALF_WINNING_EASY\t\t\t\t\t",
+      "id": 776,
+      "line": 205583,
+      "config": "= 776, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_HALF_WINNING\t\t\t\t\t\t",
+      "id": 777,
+      "line": 205658,
+      "config": "= 777, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_HALF_DRAWING\t\t\t\t\t\t",
+      "id": 778,
+      "line": 205733,
+      "config": "= 778, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_HALF_LOSING\t\t\t\t\t\t",
+      "id": 779,
+      "line": 205808,
+      "config": "= 779, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_HALF_LOSING_BADLY\t\t\t\t\t",
+      "id": 780,
+      "line": 205883,
+      "config": "= 780, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_WINNING_EVEN_HALF\t\t\t\t\t\t\t\t",
+      "id": 781,
+      "line": 205958,
+      "config": "= 781, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DRAWING_EVEN_HALF\t\t\t\t\t\t\t\t",
+      "id": 782,
+      "line": 206033,
+      "config": "= 782, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_LOSING_EVEN_HALF\t\t\t\t\t\t\t\t\t",
+      "id": 783,
+      "line": 206108,
+      "config": "= 783, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATE_HALF_WINNING_EASY\t\t\t\t\t\t",
+      "id": 784,
+      "line": 206183,
+      "config": "= 784, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATE_HALF_WINNING\t\t\t\t\t\t\t",
+      "id": 785,
+      "line": 206258,
+      "config": "= 785, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATE_HALF_DRAWING\t\t\t\t\t\t\t",
+      "id": 786,
+      "line": 206501,
+      "config": "= 786, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATE_HALF_LOSING\t\t\t\t\t\t\t\t",
+      "id": 787,
+      "line": 206628,
+      "config": "= 787, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATE_HALF_LOSING_BADLY\t\t\t\t\t\t",
+      "id": 788,
+      "line": 206755,
+      "config": "= 788, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_NOT_EXPECTING_TO_WIN_DOING_WELL_HALF_TIME\t\t",
+      "id": 789,
+      "line": 206822,
+      "config": "= 789, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_NOT_EXPECTING_TO_WIN_DOING_OK_HALF_TIME\t\t\t",
+      "id": 790,
+      "line": 206889,
+      "config": "= 790, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_NOT_EXPECTING_TO_WIN_DOING_BADLY_HALF_TIME\t\t",
+      "id": 791,
+      "line": 206956,
+      "config": "= 791, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYED_BRILLIANT_HALF\t\t\t\t\t\t\t",
+      "id": 792,
+      "line": 207023,
+      "config": "= 792, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYED_DREADFUL_HALF\t\t\t\t\t\t\t\t",
+      "id": 793,
+      "line": 207150,
+      "config": "= 793, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_THRILLING_HALF\t\t\t\t\t\t\t\t\t\t",
+      "id": 794,
+      "line": 207277,
+      "config": "= 794, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_ENTERTAINING_HALF\t\t\t\t\t\t\t\t\t\t",
+      "id": 795,
+      "line": 207348,
+      "config": "= 795, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_DISMAL_HALF\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 796,
+      "line": 207475,
+      "config": "= 796, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_MATCH_WON_EASY\t\t\t\t\t\t",
+      "id": 797,
+      "line": 207662,
+      "config": "= 797, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_MATCH_WON\t\t\t\t\t\t\t",
+      "id": 798,
+      "line": 207729,
+      "config": "= 798, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_MATCH_DRAW\t\t\t\t\t\t\t",
+      "id": 799,
+      "line": 207852,
+      "config": "= 799, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_MATCH_LOST\t\t\t\t\t\t\t",
+      "id": 800,
+      "line": 207919,
+      "config": "= 800, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_HAD_BETTER_OF_MATCH_LOST_BADLY\t\t\t\t\t",
+      "id": 801,
+      "line": 208042,
+      "config": "= 801, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_WON_EVEN_MATCH\t\t\t\t\t\t\t\t\t",
+      "id": 802,
+      "line": 208117,
+      "config": "= 802, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DREW_EVEN_MATCH\t\t\t\t\t\t\t\t\t",
+      "id": 803,
+      "line": 208184,
+      "config": "= 803, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_LOST_EVEN_MATCH\t\t\t\t\t\t\t\t\t",
+      "id": 804,
+      "line": 208251,
+      "config": "= 804, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATED_MATCH_WON_EASY\t\t\t\t\t\t\t",
+      "id": 805,
+      "line": 208318,
+      "config": "= 805, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATED_MATCH_WON\t\t\t\t\t\t\t\t",
+      "id": 806,
+      "line": 208385,
+      "config": "= 806, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATED_MATCH_DREW\t\t\t\t\t\t\t\t",
+      "id": 807,
+      "line": 208508,
+      "config": "= 807, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATED_MATCH_LOST\t\t\t\t\t\t\t\t",
+      "id": 808,
+      "line": 208575,
+      "config": "= 808, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_DOMINATED_MATCH_LOST_BADLY\t\t\t\t\t\t",
+      "id": 809,
+      "line": 208650,
+      "config": "= 809, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_NOT_EXPECTING_TO_WIN_DID_WELL_FULL_TIME\t\t\t\t\t\t",
+      "id": 810,
+      "line": 208717,
+      "config": "= 810, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_NOT_EXPECTING_TO_WIN_DID_BADLY_FULL_TIME\t\t\t",
+      "id": 811,
+      "line": 208784,
+      "config": "= 811, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYED_BRILLIANT_SECOND_HALF\t\t\t\t\t\t",
+      "id": 812,
+      "line": 208851,
+      "config": "= 812, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYED_DREADFUL_SECOND_HALF\t\t\t\t\t\t",
+      "id": 813,
+      "line": 208918,
+      "config": "= 813, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_THRILLING_SECOND_HALF\t\t\t\t\t\t\t\t\t",
+      "id": 814,
+      "line": 209117,
+      "config": "= 814, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_ENTERTAINING_SECOND_HALF\t\t\t\t\t\t\t\t",
+      "id": 815,
+      "line": 209208,
+      "config": "= 815, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_DISMAL_SECOND_HALF\t\t\t\t\t\t\t\t\t",
+      "id": 816,
+      "line": 209287,
+      "config": "= 816, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYED_BRILLIANT_MATCH\t\t\t\t\t\t\t",
+      "id": 817,
+      "line": 209382,
+      "config": "= 817, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYED_DREADFUL_MATCH\t\t\t\t\t\t\t",
+      "id": 818,
+      "line": 209473,
+      "config": "= 818, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_THRILLING_MATCH\t\t\t\t\t\t\t\t\t\t",
+      "id": 819,
+      "line": 209580,
+      "config": "= 819, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_ENTERTAINING_MATCH\t\t\t\t\t\t\t\t\t",
+      "id": 820,
+      "line": 209667,
+      "config": "= 820, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_DISMAL_MATCH_WINNER\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 821,
+      "line": 209810,
+      "config": "= 821, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_DISMAL_MATCH_DRAW\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 822,
+      "line": 209969,
+      "config": "= 822, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_TEAM_GETS_POINTS\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 823,
+      "line": 210072,
+      "config": "= 823, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_TEAM_GOES_THROUGH\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 824,
+      "line": 210147,
+      "config": "= 824, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 825,
+      "line": 210334,
+      "config": "= 825, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_HEADER_MADE_SURE",
+      "id": 826,
+      "line": 210481,
+      "config": "= 826, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HEADER_DISTANCE_GOAL",
+      "id": 827,
+      "line": 210916,
+      "config": "= 827, 1, 0, 0, 0, 0, 0, 1, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_HEADER_WELL_WIDE",
+      "id": 828,
+      "line": 210991,
+      "config": "= 828, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_BIG_DISAPPOINTMENT, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_HEADER_WELL_OVER_WIDE",
+      "id": 829,
+      "line": 211482,
+      "config": "= 829, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_BIG_DISAPPOINTMENT, SOUND_RIDICULE_FROM_OPPOSITION"
+    },
+    {
+      "symbol": "EVENT_HEADER_WIDE",
+      "id": 830,
+      "line": 211733,
+      "config": "= 830, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_QUITE_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_OVER",
+      "id": 831,
+      "line": 212156,
+      "config": "= 831, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_QUITE_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_JUST_WIDE",
+      "id": 832,
+      "line": 212579,
+      "config": "= 832, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_JUST_OVER",
+      "id": 833,
+      "line": 213302,
+      "config": "= 833, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_CLIPS_BAR",
+      "id": 834,
+      "line": 214445,
+      "config": "= 834, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_CLIPS_POST",
+      "id": 835,
+      "line": 215468,
+      "config": "= 835, 1, 0, 0, 0, 6, 0, 0, 0, SOUND_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_HITS_BAR",
+      "id": 836,
+      "line": 215771,
+      "config": "= 836, 1, 0, 1, 0, 6, 0, 0, 0, SOUND_HIT_WOODWORK, SOUND_VERY_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_HITS_POST",
+      "id": 837,
+      "line": 216314,
+      "config": "= 837, 1, 0, 1, 0, 6, 0, 0, 0, SOUND_HIT_WOODWORK, SOUND_VERY_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_HEADER_OVER_WIDE",
+      "id": 838,
+      "line": 216557,
+      "config": "= 838, 1, 0, 0, 0, 6, 2, 0, 0, SOUND_QUITE_CLOSE_CALL"
+    },
+    {
+      "symbol": "EVENT_TEAM_KEEP_POSSESSION",
+      "id": 839,
+      "line": 216860,
+      "config": "= 839, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_ADOPT_PATIENT_BUILD_UP",
+      "id": 840,
+      "line": 216935,
+      "config": "= 840, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_ARE_SHOWING_PLENTY_OF_PROMISE",
+      "id": 841,
+      "line": 217010,
+      "config": "= 841, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_JUST_NEED_TO_TURN_CHANCES_INTO_GOALS",
+      "id": 842,
+      "line": 217089,
+      "config": "= 842, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_ARE_LOSING_THEIR_DISCIPLINE",
+      "id": 843,
+      "line": 217164,
+      "config": "= 843, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_ON_COUNTER",
+      "id": 844,
+      "line": 217243,
+      "config": "= 844, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_TEAM_ON_COUNTER_NO_VS_NO",
+      "id": 845,
+      "line": 217434,
+      "config": "= 845, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_OVERHEAD_KICK_CLEARANCE",
+      "id": 846,
+      "line": 217741,
+      "config": "= 846, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_NERVOUS_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_OVERHEAD_KICK_CLEARANCE_BEHIND",
+      "id": 847,
+      "line": 218104,
+      "config": "= 847, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_NERVOUS_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED",
+      "id": 848,
+      "line": 218467,
+      "config": "= 848, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_POOR_GOALIE_KICK",
+      "id": 849,
+      "line": 218722,
+      "config": "= 849, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_POOR_PASS",
+      "id": 850,
+      "line": 218965,
+      "config": "= 850, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_POOR_THROW",
+      "id": 851,
+      "line": 219216,
+      "config": "= 851, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_POOR_CLEARANCE",
+      "id": 852,
+      "line": 219399,
+      "config": "= 852, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_MISSED_HEADER",
+      "id": 853,
+      "line": 219642,
+      "config": "= 853, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_MISSED_INTERCEPT",
+      "id": 854,
+      "line": 219885,
+      "config": "= 854, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_CAUGHT_IN_POS",
+      "id": 855,
+      "line": 220128,
+      "config": "= 855, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_GOALIE_LOST_CHALLENGE",
+      "id": 856,
+      "line": 220371,
+      "config": "= 856, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_MISTAKE_PLAYER_REPRIEVED_LOST_ARIEL_CHALLENGE",
+      "id": 857,
+      "line": 220614,
+      "config": "= 857, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_POOR_GOALIE_KICK\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 858,
+      "line": 220677,
+      "config": "= 858, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_POOR_PASS\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 859,
+      "line": 220808,
+      "config": "= 859, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_POOR_THROW\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 860,
+      "line": 220943,
+      "config": "= 860, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_POOR_CLEARANCE\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 861,
+      "line": 221066,
+      "config": "= 861, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_MISSED_HEADER\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 862,
+      "line": 221197,
+      "config": "= 862, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_MISSED_INTERCEPT\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 863,
+      "line": 221324,
+      "config": "= 863, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_CAUGHT_IN_POS\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 864,
+      "line": 221447,
+      "config": "= 864, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_GOALIE_LOST_CHALLENGE\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 865,
+      "line": 221586,
+      "config": "= 865, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ERROR_RESPONSIBLE_FOR_GOAL_LOST_ARIEL_CHALLENGE\t\t\t\t\t\t\t\t\t\t\t",
+      "id": 866,
+      "line": 221773,
+      "config": "= 866, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_BOOKED_MISSES_NEXT_MATCH",
+      "id": 867,
+      "line": 221896,
+      "config": "= 867, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_BOOKED_BAN_COMING_UP",
+      "id": 868,
+      "line": 222027,
+      "config": "= 868, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_BOOKED_MISSES_FINAL_DEVASTATED",
+      "id": 869,
+      "line": 222150,
+      "config": "= 869, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_BOOKED_MISSES_FINAL_NORMAL",
+      "id": 870,
+      "line": 222341,
+      "config": "= 870, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_LOOKS_MOTIVATED",
+      "id": 871,
+      "line": 222524,
+      "config": "= 871, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_LOOKS_FIRED_UP",
+      "id": 872,
+      "line": 222655,
+      "config": "= 872, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_LOOKS_COMPLACENT",
+      "id": 873,
+      "line": 222798,
+      "config": "= 873, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_LOW_MORALE",
+      "id": 874,
+      "line": 222925,
+      "config": "= 874, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_NERVOUS",
+      "id": 875,
+      "line": 223056,
+      "config": "= 875, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HEADS_FOR_CORNER_FLAG",
+      "id": 876,
+      "line": 223195,
+      "config": "= 876, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HOLDS_BALL_IN_CORNER",
+      "id": 877,
+      "line": 223498,
+      "config": "= 877, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_TAKES_TIME_WITH_THROW",
+      "id": 878,
+      "line": 223741,
+      "config": "= 878, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_TAKES_TIME_WITH_SET_PIECE",
+      "id": 879,
+      "line": 223864,
+      "config": "= 879, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_PLAYER_TAKES_SHORT_CORNER_TIME_WASTE",
+      "id": 880,
+      "line": 224047,
+      "config": "= 880, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HTT_INDIVIDUAL_POSITIVE_REACTION",
+      "id": 881,
+      "line": 224230,
+      "config": "= 881, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_HTT_INDIVIDUAL_GOAL_POSITIVE_REACTION",
+      "id": 882,
+      "line": 224893,
+      "config": "= 882, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_HTT_INDIVIDUAL_NEGATIVE_REACTION",
+      "id": 883,
+      "line": 225256,
+      "config": "= 883, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HTT_TEAM_POSITIVE_REACTION",
+      "id": 884,
+      "line": 226395,
+      "config": "= 884, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_HTT_TEAM_NEGATIVE_REACTION",
+      "id": 885,
+      "line": 226586,
+      "config": "= 885, 0, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_HTT_DETERMINED_PERFECT_SLIDE_TACKLE",
+      "id": 886,
+      "line": 226769,
+      "config": "= 886, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPRECIATION"
+    },
+    {
+      "symbol": "EVENT_HTT_DETERMINED_WINS_BLOCK_TACKLE",
+      "id": 887,
+      "line": 227252,
+      "config": "= 887, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_HTT_CONFIDENT_RUN_PAST_OPPONENT",
+      "id": 888,
+      "line": 227975,
+      "config": "= 888, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_ANTICIPATION"
+    },
+    {
+      "symbol": "EVENT_FTT_TEAM_PLAYED_BRILLIANT_SECOND_HALF",
+      "id": 889,
+      "line": 228578,
+      "config": "= 889, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_FTT_TEAM_PLAYED_BETTER_SECOND_HALF",
+      "id": 890,
+      "line": 229357,
+      "config": "= 890, 0, 0, 0, 0, 0, 0, 0, 0, SOUND_APPLAUSE"
+    },
+    {
+      "symbol": "EVENT_FTT_TEAM_PLAYED_POORLY_SECOND_HALF",
+      "id": 891,
+      "line": 230372,
+      "config": "= 891, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_FTT_TEAM_PLAYED_DREADFUL_SECOND_HALF",
+      "id": 892,
+      "line": 231275,
+      "config": "= 892, 0, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_GOAL_TO_STAND",
+      "id": 893,
+      "line": 232238,
+      "config": "= 893, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_GOAL_TO_STAND",
+      "id": 894,
+      "line": 232381,
+      "config": "= 894, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_GOAL_RULED_OUT_FOUL",
+      "id": 895,
+      "line": 232508,
+      "config": "= 895, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_GOAL_RULED_OUT_FOUL",
+      "id": 896,
+      "line": 232635,
+      "config": "= 896, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_GOAL_RULED_OUT_OFFSIDE",
+      "id": 897,
+      "line": 232762,
+      "config": "= 897, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_GOAL_RULED_OUT_OFFSIDE",
+      "id": 898,
+      "line": 232889,
+      "config": "= 898, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_GOAL_RULED_OUT_HANDBALL",
+      "id": 899,
+      "line": 233016,
+      "config": "= 899, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_GOAL_RULED_OUT_HANDBALL",
+      "id": 900,
+      "line": 233143,
+      "config": "= 900, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_PENALTY_FOR_FOUL",
+      "id": 901,
+      "line": 233270,
+      "config": "= 901, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_PENALTY_FOR_FOUL",
+      "id": 902,
+      "line": 233393,
+      "config": "= 902, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_PENALTY_FOR_HANDBALL",
+      "id": 903,
+      "line": 233516,
+      "config": "= 903, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_PENALTY_FOR_HANDBALL",
+      "id": 904,
+      "line": 233639,
+      "config": "= 904, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_PROTESTS_AGAINST_PENALTY",
+      "id": 905,
+      "line": 233762,
+      "config": "= 905, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_PROTEST_AGAINST_PENALTY",
+      "id": 906,
+      "line": 233885,
+      "config": "= 906, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_PROTESTS_AGAINST_RED_CARD",
+      "id": 907,
+      "line": 234008,
+      "config": "= 907, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_PROTEST_AGAINST_RED_CARD",
+      "id": 908,
+      "line": 234131,
+      "config": "= 908, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_RED_CARD_FOR_FOUL",
+      "id": 909,
+      "line": 234254,
+      "config": "= 909, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_RED_CARD_FOR_FOUL",
+      "id": 910,
+      "line": 234377,
+      "config": "= 910, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_RED_CARD_FOR_PRO_FOUL",
+      "id": 911,
+      "line": 234500,
+      "config": "= 911, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_RED_CARD_FOR_PRO_FOUL",
+      "id": 912,
+      "line": 234623,
+      "config": "= 912, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_PLAYER_WANTS_RED_CARD_FOR_HANDBALL",
+      "id": 913,
+      "line": 234746,
+      "config": "= 913, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_DISSENT_TEAM_WANT_RED_CARD_HANDBALL",
+      "id": 914,
+      "line": 234869,
+      "config": "= 914, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CONTROVERSY_LOOKED_LIKE_A_PENALTY",
+      "id": 915,
+      "line": 234992,
+      "config": "= 915, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CONTROVERSY_LOOKED_LIKE_A_FAIR_GOAL",
+      "id": 916,
+      "line": 235111,
+      "config": "= 916, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CONTROVERSY_LOOKED_LIKE_A_RED_CARD",
+      "id": 917,
+      "line": 235234,
+      "config": "= 917, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CONTROVERSY_HARSH_PENALTY",
+      "id": 918,
+      "line": 235353,
+      "config": "= 918, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CONTROVERSY_DODGY_GOAL",
+      "id": 919,
+      "line": 235472,
+      "config": "= 919, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_CONTROVERSY_HARSH_RED_CARD",
+      "id": 920,
+      "line": 235595,
+      "config": "= 920, 1, 0, 0, 0, 0, 0, 0, 0"
+    },
+    {
+      "symbol": "EVENT_START_MATCH_ONE_OBSERVING_MANAGER_THERE",
+      "id": 921,
+      "line": 235718,
+      "config": "= 921, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_START_MATCH_TWO_OBSERVING_MANAGERS_THERE",
+      "id": 922,
+      "line": 235901,
+      "config": "= 922, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_START_MATCH_SEVERAL_OBSERVING_MANAGERS_THERE",
+      "id": 923,
+      "line": 236084,
+      "config": "= 923, 1, 0, 0, 0, 0, 0, 0, 0, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_TEAM_TEMPO_TOO_SLOW",
+      "id": 924,
+      "line": 236267,
+      "config": "= 924, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TEAM_TEMPO_TOO_QUICK",
+      "id": 925,
+      "line": 236390,
+      "config": "= 925, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYING_TOO_WIDE",
+      "id": 926,
+      "line": 236513,
+      "config": "= 926, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TEAM_PLAYING_TOO_NARROW",
+      "id": 927,
+      "line": 236636,
+      "config": "= 927, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TEAM_SHORT_PASSING_INEFFECTIVE",
+      "id": 928,
+      "line": 236759,
+      "config": "= 928, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TEAM_LONG_PASSING_WASTEFUL",
+      "id": 929,
+      "line": 236882,
+      "config": "= 929, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TEAM_LONG_PASSING_WORKING",
+      "id": 930,
+      "line": 237005,
+      "config": "= 930, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TARGETMAN_USED_WELL",
+      "id": 931,
+      "line": 237128,
+      "config": "= 931, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TARGETMAN_SHUT_DOWN",
+      "id": 932,
+      "line": 237251,
+      "config": "= 932, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TARGETMAN_NOT_USED_WELL",
+      "id": 933,
+      "line": 237374,
+      "config": "= 933, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_NOT_CLOSING_DOWN_WELL",
+      "id": 934,
+      "line": 237497,
+      "config": "= 934, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_CLOSING_DOWN_TOO_MUCH",
+      "id": 935,
+      "line": 237620,
+      "config": "= 935, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_DEFENSIVE_LINE_TOO_DEEP",
+      "id": 936,
+      "line": 237743,
+      "config": "= 936, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_DEFENSIVE_LINE_TOO_HIGH",
+      "id": 937,
+      "line": 237866,
+      "config": "= 937, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TACKLING_TOO_HARD",
+      "id": 938,
+      "line": 237989,
+      "config": "= 938, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TACKLING_TOO_EASY",
+      "id": 939,
+      "line": 238116,
+      "config": "= 939, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TIMEWASTING_BACKFIRES",
+      "id": 940,
+      "line": 238239,
+      "config": "= 940, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_MARKING_TOO_TIGHT",
+      "id": 941,
+      "line": 238362,
+      "config": "= 941, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_MARKING_TOO_LOOSE",
+      "id": 942,
+      "line": 238485,
+      "config": "= 942, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_CREATIVE_FREEDOM_NOT_WORKING",
+      "id": 943,
+      "line": 238608,
+      "config": "= 943, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_CREATIVE_FREEDOM_WORKING",
+      "id": 944,
+      "line": 238731,
+      "config": "= 944, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_FORWARD_RUNS_NOT_WORKING",
+      "id": 945,
+      "line": 238854,
+      "config": "= 945, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_FORWARD_RUNS_WORKING",
+      "id": 946,
+      "line": 238977,
+      "config": "= 946, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PASSING_NOT_TO_TEAM_ORDERS",
+      "id": 947,
+      "line": 239100,
+      "config": "= 947, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_RUNNING_WITH_BALL_TOO_LONG",
+      "id": 948,
+      "line": 239223,
+      "config": "= 948, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_LONG_SHOTS_RUBBISH",
+      "id": 949,
+      "line": 239346,
+      "config": "= 949, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_HALF_TIME_PLAYER_DOMINATING",
+      "id": 950,
+      "line": 239469,
+      "config": "= 950, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_TEAM_NEVER_LOOKED_LIKE_LOSING",
+      "id": 951,
+      "line": 239600,
+      "config": "= 951, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_IMPORTANT_PLAYER_COULD_HAVE_SETTLED_MATCH",
+      "id": 952,
+      "line": 239723,
+      "config": "= 952, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_SMALLER_TEAM_MATCH_BIGGER_TEAM",
+      "id": 953,
+      "line": 239846,
+      "config": "= 953, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_HALF_TIME_ONE_GOAL_DIFFERENCE",
+      "id": 954,
+      "line": 239969,
+      "config": "= 954, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_STUNNING_GOAL_THE_DIFFERENCE",
+      "id": 955,
+      "line": 240152,
+      "config": "= 955, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_TWO_HATTRICKS_FIGHT_FOR_MATCH_BALL",
+      "id": 956,
+      "line": 240335,
+      "config": "= 956, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_CONTROVERSY_BALL_WENT_OUT_BEFORE_GOAL",
+      "id": 957,
+      "line": 240398,
+      "config": "= 957, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_REFEREE_BOOKS_WRONG_PLAYER",
+      "id": 958,
+      "line": 240521,
+      "config": "= 958, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_REFEREE_BOOKS_TWICE_BUT_FAILS_TO_SHOW_RED",
+      "id": 959,
+      "line": 240644,
+      "config": "= 959, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_REFEREE_MAKES_WALL_RETREAT_TEN_YARDS",
+      "id": 960,
+      "line": 240767,
+      "config": "= 960, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_REFEREE_BOOKS_PLAYER_FOR_ENCROACHMENT",
+      "id": 961,
+      "line": 240890,
+      "config": "= 961, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_ENROACHMENT_GOES_UNPUNISHED",
+      "id": 962,
+      "line": 241013,
+      "config": "= 962, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_STOPS_QUICK_FREE_KICK",
+      "id": 963,
+      "line": 241076,
+      "config": "= 963, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_ATTEMPTS_TO_DISTRACT_PENALTY_TAKER",
+      "id": 964,
+      "line": 241139,
+      "config": "= 964, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_GOALKEEPER_OFF_LINE_TOO_EARLY_FOR_PENALTY_RETAKE",
+      "id": 965,
+      "line": 241202,
+      "config": "= 965, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_NEUTRAL_VENUE_FANS_IN_ATTENDANCE",
+      "id": 966,
+      "line": 241265,
+      "config": "= 966, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_WITH_LOW_WORLD_REP_GETS_RECOGNITION",
+      "id": 967,
+      "line": 241448,
+      "config": "= 967, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_YOUNG_DEBUTANT_MAKES_IMPACT",
+      "id": 968,
+      "line": 241571,
+      "config": "= 968, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_REPAYS_TRANSFER_FEE",
+      "id": 969,
+      "line": 241634,
+      "config": "= 969, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_GOALS_IN_GAMES",
+      "id": 970,
+      "line": 241757,
+      "config": "= 970, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TEAM_HANGING_IN_THERE",
+      "id": 971,
+      "line": 241880,
+      "config": "= 971, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TITLE_CLASH_KICK_OFF",
+      "id": 972,
+      "line": 241943,
+      "config": "= 972, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_PROMOTION_CLASH_KICKOFF",
+      "id": 973,
+      "line": 242126,
+      "config": "= 973, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_RELEGATION_CLASH_KICKOFF",
+      "id": 974,
+      "line": 242249,
+      "config": "= 974, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_KICK_OFF"
+    },
+    {
+      "symbol": "EVENT_PLAYER_HAS_MISSED_HATFUL",
+      "id": 975,
+      "line": 242372,
+      "config": "= 975, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_MISSES_BIG_CHANCE",
+      "id": 976,
+      "line": 242495,
+      "config": "= 976, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_SUB_MAKES_IMMEDIATE_IMPACT",
+      "id": 977,
+      "line": 242618,
+      "config": "= 977, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_SUB_CHANGES_GAME",
+      "id": 978,
+      "line": 242741,
+      "config": "= 978, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_KEEPER_DENIES_OPPOSITION_AGAIN",
+      "id": 979,
+      "line": 242864,
+      "config": "= 979, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_GOAL_AGAINST_RUN_OF_PLAY",
+      "id": 980,
+      "line": 243047,
+      "config": "= 980, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_TIRED_PLAYER_MISSES_CHANCE",
+      "id": 981,
+      "line": 243170,
+      "config": "= 981, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_LACKING_MATCH_PRACTICE_MISSES_CHANCE",
+      "id": 982,
+      "line": 243293,
+      "config": "= 982, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PLAYS_OLD_CLUB_POSITIVE",
+      "id": 983,
+      "line": 243416,
+      "config": "= 983, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PLAYS_OLD_CLUB_NEGATIVE",
+      "id": 984,
+      "line": 243539,
+      "config": "= 984, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_PLAYER_PLAYS_OLD_CLUB_NEGATIVE_FAN_PRESSURE",
+      "id": 985,
+      "line": 243662,
+      "config": "= 985, 1, 0, 0, 0, 1, 1, 0, 1"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_PLAYER_DOMINATING",
+      "id": 986,
+      "line": 243785,
+      "config": "= 986, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_MASSIVE_WIN_GREAT_GOAL",
+      "id": 987,
+      "line": 243908,
+      "config": "= 987, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_MASSIVE_WIN_THRILLER",
+      "id": 988,
+      "line": 244031,
+      "config": "= 988, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_MASSIVE_WIN_INSPIRED_BY_PLAYER",
+      "id": 989,
+      "line": 244154,
+      "config": "= 989, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_MASSIVE_WIN_HELD_ON",
+      "id": 990,
+      "line": 244277,
+      "config": "= 990, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_MASSIVE_WIN_WINNING_GOAL",
+      "id": 991,
+      "line": 244400,
+      "config": "= 991, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_MASSIVE_WIN",
+      "id": 992,
+      "line": 244523,
+      "config": "= 992, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_WIN_GREAT_GOAL",
+      "id": 993,
+      "line": 244646,
+      "config": "= 993, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_WIN_THRILLER",
+      "id": 994,
+      "line": 244769,
+      "config": "= 994, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_WIN_INSPIRED_BY_PLAYER",
+      "id": 995,
+      "line": 244892,
+      "config": "= 995, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_WIN_HELD_ON",
+      "id": 996,
+      "line": 245015,
+      "config": "= 996, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_WIN_WINNING_GOAL",
+      "id": 997,
+      "line": 245138,
+      "config": "= 997, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_WIN",
+      "id": 998,
+      "line": 245261,
+      "config": "= 998, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_POINT_KEEPER_EXCELLED",
+      "id": 999,
+      "line": 245384,
+      "config": "= 999, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_POINT_THRILLER",
+      "id": 1000,
+      "line": 245507,
+      "config": "= 1000, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_POINT_HELD_ON",
+      "id": 1001,
+      "line": 245630,
+      "config": "= 1001, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_POINT_DESERVED",
+      "id": 1002,
+      "line": 245753,
+      "config": "= 1002, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_VITAL_POINT",
+      "id": 1003,
+      "line": 245876,
+      "config": "= 1003, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_HALF_TIME_KEEPER_EXCELLED",
+      "id": 1004,
+      "line": 245999,
+      "config": "= 1004, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    },
+    {
+      "symbol": "EVENT_FULL_TIME_KEEPER_EXCELLED",
+      "id": 1005,
+      "line": 246122,
+      "config": "= 1005, 1, 0, 0, 0, 1, 1, 0, 1, SOUND_WHISTLE_FOR_END"
+    }
+  ]
+}

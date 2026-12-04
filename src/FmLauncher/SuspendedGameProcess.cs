@@ -17,6 +17,8 @@ internal sealed partial class SuspendedGameProcess : IDisposable
     internal int ProcessId { get; }
     internal uint LeagueChangesState { get; private set; }
     internal uint PositionBackgroundState { get; private set; }
+    internal uint LeagueLoadBeginObserver { get; private set; }
+    internal uint LeagueLoadReturnObserver { get; private set; }
 
     internal SuspendedGameProcess(string path, string? arguments = null, bool dpiAware = false)
     {
@@ -273,6 +275,12 @@ internal sealed partial class SuspendedGameProcess : IDisposable
         }
     }
 
+    internal void ApplyTransferRefreshGuard(FileStream verifiedGame)
+    {
+        InstallHook(GameTransferRefreshPatch.Address, GameTransferRefreshPatch.Original.Length, verifiedGame,
+            (address, original) => GameTransferRefreshPatch.Build(address, original));
+    }
+
     internal void ApplyAgingDelay(FileStream verifiedGame)
     {
         ReplaceVerified(GameAgingPatch.ThresholdAddress, GameAgingPatch.ThresholdOriginal,
@@ -295,7 +303,7 @@ internal sealed partial class SuspendedGameProcess : IDisposable
         Flush(site, original.Length);
     }
 
-    internal uint ApplyLeagueDiagnostics(FileStream verifiedGame, bool changes = false)
+    internal uint ApplyLeagueDiagnostics(FileStream verifiedGame, bool changes = false, bool sharedUefaLoad = false)
     {
         var state = Allocate(GameLeagueDiagnosticsPatch.StateSize);
         Write(state, new byte[GameLeagueDiagnosticsPatch.StateSize]);
@@ -316,8 +324,27 @@ internal sealed partial class SuspendedGameProcess : IDisposable
             (GameLeagueDiagnosticsPatch.LoadAddress, LeagueDiagnosticKind.LoadBegin),
             (GameLeagueDiagnosticsPatch.ReturnAddress, LeagueDiagnosticKind.LoadReturn)
         })
-            InstallHook(site, 7, verifiedGame,
+        {
+            if (sharedUefaLoad && kind is LeagueDiagnosticKind.LoadBegin or LeagueDiagnosticKind.LoadReturn)
+            {
+                // Do not patch the same EXE entry a second time. The complete
+                // UEFA load owner will call these observers from its entry.
+                byte[] expected = kind == LeagueDiagnosticKind.LoadBegin
+                    ? GameLeagueDiagnosticsPatch.LoadOriginal : GameLeagueDiagnosticsPatch.ReturnOriginal;
+                verifiedGame.Position = site - 0x400000;
+                var original = new byte[expected.Length]; verifiedGame.ReadExactly(original);
+                if (!original.SequenceEqual(expected) || !Read(site, expected.Length).SequenceEqual(expected))
+                    throw new LauncherException("UnexpectedGameMemory");
+                uint address = Allocate(4096);
+                var bytes = GameLeagueDiagnosticsPatch.Build(address, state, kind, original, observerOnly: true);
+                Write(address, bytes); Protect(address, bytes.Length, 0x20); Flush(address, bytes.Length);
+                if (!Read(address, bytes.Length).SequenceEqual(bytes)) throw new LauncherException("UnexpectedGameMemory");
+                if (kind == LeagueDiagnosticKind.LoadBegin) LeagueLoadBeginObserver = address;
+                else LeagueLoadReturnObserver = address;
+            }
+            else InstallHook(site, 7, verifiedGame,
                 (address, original) => GameLeagueDiagnosticsPatch.Build(address, state, kind, original, changesCode));
+        }
         if (changes)
             InstallHook(GameLeagueDiagnosticsPatch.SaveAddress, 7, verifiedGame,
                 (address, original) => GameLeagueDiagnosticsPatch.Build(address, state,
@@ -405,6 +432,38 @@ internal sealed partial class SuspendedGameProcess : IDisposable
     {
         if (!FlushInstructionCache(process, Pointer(address), (nuint)size))
             throw NativeError("FlushInstructionCache");
+    }
+
+    internal uint ArmNewgen(string path)
+        => UefaPrivateBootstrapPatch.Arm(path, NewgenNativeModule.InstallExport, [], null, Allocate, Write,
+            (address, size, protection) => Protect(address, size, protection), Flush, (address, original, replacement) =>
+            {
+                if (!Read(address, original.Length).SequenceEqual(original))
+                    throw new LauncherException("UnexpectedGameMemory");
+                uint previous = Protect(address, replacement.Length, 0x40);
+                Write(address, replacement);
+                Protect(address, replacement.Length, previous);
+                Flush(address, replacement.Length);
+            });
+
+    internal void CompleteNewgenStartup(Process game, uint stateAddress)
+    {
+        var timer = Stopwatch.StartNew();
+        while (timer.Elapsed < TimeSpan.FromSeconds(30) && !game.HasExited)
+        {
+            var state = Read(stateAddress, UefaPrivateBootstrapPatch.StateSize);
+            int status = BitConverter.ToInt32(state, UefaPrivateBootstrapPatch.Status);
+            if (status == 1 && BitConverter.ToUInt32(state, UefaPrivateBootstrapPatch.Module) >= 0x10000
+                && BitConverter.ToInt32(state, UefaPrivateBootstrapPatch.InstallResult) == 1)
+            {
+                Write(stateAddress + UefaPrivateBootstrapPatch.Continue, BitConverter.GetBytes(1));
+                return;
+            }
+            if (status != 0)
+                throw new InvalidOperationException($"Youth intake startup status {status}, native {BitConverter.ToInt32(state, UefaPrivateBootstrapPatch.InstallResult)}, Windows {BitConverter.ToUInt32(state, UefaPrivateBootstrapPatch.LastError)}");
+            Thread.Sleep(10);
+        }
+        throw new InvalidOperationException("FM exited or did not acknowledge youth intake startup");
     }
 
     internal Process Resume()

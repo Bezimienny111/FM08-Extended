@@ -133,3 +133,60 @@ selection before PA reconciliation, so a coherent policy must consider that orde
 CA/PA above200 is not a one-field edit: finalization, PA repair, attribute-target
 clamping and development assume the stock range. Attributes also retain1–100
 raw/1–20 visible caps. No uncapped-player feature is implemented.
+
+
+## 25 November 2026: seasonal-only shaping approved; original x86 arithmetic probe
+
+User approved random1-2 Genie key attributes +1/+2 visible, native-cost compensation, CA/PA unchanged, whole-profile fallback on failed balance. Later approval restricts the first stage to SEASONAL intake only; startup fill/existing/imported/virtual/unresolved donor profiles excluded. Approval records: NEWGEN_POSITIONAL_SHAPING_20261125/APPROVED_SCOPE_20261125.json and APPROVED_SEASONAL_SCOPE_20261125.json.
+
+NEW evidence supersedes the earlier statement that no native iterator has executed ONLY for an OWNED arithmetic fixture: original157f PE D23AE0/A7A860 and helpers run with synthetic player virtuals, captured nativeB15x80 container and explicit x87 precision53.352 synthetic cases/11roles/CA40-165:231 proposals unchanged after TWO original-native normalizer calls;121 return the full original. Zero accepted candidates change in this corpus. Real-player side effects, current game FPU state, actual factory eligibility and save/once-only lifecycle are NOT validated by this fixture.
+
+Prior candidate GK/CA165 crossed T-Q=-0.5 despite Q drift0.0041513 and caused21 native raw changes including weaker foot. A new experimental abs(T-Q)<0.49 guard rejects rounding-unstable proposals; limits4donors/-10raw/.01Q/.49band are disclosed prototype tuning, not separately approved final UI defaults. Native/model mixed-position costs agree <1e-10 in the checked corpus. Seeded SHA256 variety and invalid/non-natural guards checked separately, not a once-only proof.
+
+Factory tail882523 original8B46048B4804 ->882529 still has PLAYER inESI before PERSON conversion88252F. Pinned startup8 and seasonal5 direct callsites recovered; proposed tailESP+3C caller slot still needs runtime validation. PLAYER VT015AB414+168 ->CBA2A0 ->CAE280(0,1,0), CA slot0 ->CBA270(+14), PERSON ageVT015AB12C+88 ->CBA5B0 ->C80B80. Current work is a prototype and static observer boundary, NOT a shipped launcher feature or live-player edit. Source/exact fixture limits/failures: data/research/NEWGEN_POSITIONAL_SHAPING_20261125/REPORT.md; latest native differential comparison-20261125_085858309810/RESULT.json and EXAMPLES.csv. No FM process opened by these probes, no hooks installed, no files deleted.
+
+
+## 25 November 2026: integrated D restore and newgen observer collector
+
+UEFA_LAUNCHER_D.fm and V2 companion authenticated, then ACTUAL native D reload
+passed at4July2008, phase7/active0/result1, generation2/epoch3. Finance, qualifiers
+and cards are byte-identical to the explicit pre-save capture; all502 credits
+and36/36/36 TV receipts remain unchanged. Ordinary load receiver/thread/generation
+also match without dropped events. Evidence: UEFA_MODERN_FINANCE_20261120/
+annual-progress-retry-20261125-092854-889249/EXACT_D_LOAD_ACCEPTED.json;
+UEFA_LAUNCHER_INTEGRATION_20261124/LAUNCHER_D_AUTH_20261125_0920/RESULT.json.
+User holiday to4September2008 is pending. No new live module/DB/source changes.
+
+Newgen observation-only collector source FactoryObserver.h/.c now exists under
+native/NewgenRoleShaping, with4096 bounded entries, explicit busy/invalid/overwrite
+counters, typed snapshot and13 static startup/seasonal caller tags. Owned x86
+fixture passed42 checks including raw copying, PLAYER/attribute immutability,
+invalid-pointer containment and bounded overflow. It is NOT installed: no live
+factory/trampoline/ABI proof, donor eligibility or once-only mutation acceptance.
+Actual callback x87 control is recorded when invoked, but no real FM callback
+has run. Evidence NEWGEN_POSITIONAL_SHAPING_20261125/observer-checks-20261125_093124_3918/RESULT.json.
+Current game remains GUI15936/FM7908, managed7226/nativeadf65. See checkpoint
+UEFA_LAUNCHER_INTEGRATION_20261124/PROGRESS_20261125_0933_D_RELOAD_AND_NEWGEN.md.
+
+
+### 09:34 continuation: owned trampoline preserves machine state
+
+`native/NewgenRoleShaping/FactoryObserverTrampoline.c` is now implemented as
+UNINSTALLED source. It saves GPRs/flags and aligned512-byte FXSAVE state, clears
+DF for C, passes original-tail ESP (saved PUSHFD/PUSHAD frame+36), restores the
+entire saved state, executes exactly original882523 bytes8B46048B4804 once,
+and resumes through an explicit bound continuation. Binding alone never patches
+a process or installs a hook. The real factory's +3C return slot remains a
+STATIC hypothesis, despite testing the trampoline's own +36 stack adjustment.
+
+An owned x86 fixture passed19 checks, including a successful typed collector
+call, disabled and rejected-read branches, all relevant preserved GPRs/flags,
+x87 precision/rounding and live x87 values, XMM0 data and the complete512-byte
+saved FPU/SSE image. The original two MOV instructions produce the expected
+EAX/ECX results. A synthetic frame records the proposed seasonal tag and seven
+arguments. Evidence: NEWGEN_POSITIONAL_SHAPING_20261125/
+trampoline-checks-20261125_093425_9142/RESULT.json. This is synthetic owned
+execution, not a live FM factory observation, concurrent capture, allocator/
+readback proof, donor exclusion or save/once-only acceptance. No hook is installed
+in FM7908. Next independent step is a fresh-process observation-only deployment
+AFTER the current integrated UEFA holiday, not a hotpatch or youth-profile edit.

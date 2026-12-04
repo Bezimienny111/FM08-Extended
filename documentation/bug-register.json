@@ -1,5 +1,5 @@
 {
-  "SnapshotDate": "2026-11-14",
+  "SnapshotDate": "2026-11-18",
   "Scope": "Recorded project findings; not a claim of all undiscovered engine defects",
   "Issues": [
     {
@@ -526,6 +526,31 @@
         "NATIVE-BUILDER"
       ],
       "Chapter": "02_NATIVE_DATABASE_FORMAT.md"
+    },
+    {
+      "ID": "ENG-UEFA-CL-SUBGROUP-01",
+      "Category": "Native modern-format compatibility",
+      "Status": "Mitigated in private build162616624; actual CL/EL first round and holiday21Sep PASS; later stages pending",
+      "Finding": "On19Sep2007 automatic match-detail predicate86FC40 branches on missing fixture+5C subgroup and CL UID1301394, then dereferences that null subgroup at86FE93 (C0000005 read0). Modern single36-team league legitimately has no subgroup. Captured match Atletico1687/Galatasaray1100 agrees with frozen first pair.",
+      "CorrectionOrNextStep": "Shared narrow modern canonical CL fixture predicate guards86FE90/870EB3/871297, resumes86FEA5/870ECC/8712AC only for valid single-table phase; all other original MOVs replay. Complete pinned executable scan exact3; original exception contexts at86FE93 and870EB6 retained. Actual holiday through21Sep pending.",
+      "Evidence": [
+        "UEFA_MODERN_PORT_20261117/runtime-first-round-warning-20261118-160734340700",
+        "UEFA_MODERN_PORT_20261117/native-draw-20261118-161740457/RESULT.json",
+        "UEFA_MODERN_PORT_20261117/actual-first-round-20261118-163309530052/MATCH_CHECKS.json"
+      ],
+      "Chapter": "17_UEFA_NATIVE_INTEGRATION_20261118.md"
+    },
+    {
+      "ID": "ENG-UEFA-ANNUAL-FIXED-FIELD-01",
+      "Category": "Modern UEFA unimplemented annual qualification/reset",
+      "Status": "USER_CONFIRMED_NEXT_SEASON_REUSES_SAME_TEAMS; PRIORITY_NEXT_SESSION",
+      "Finding": "User continued the prototype beyond the first season and saw identical European entrants regardless of domestic standings. Frozen108 first-test seed is reused.",
+      "CorrectionOrNextStep": "Implement annual entrant selection from completed domestic seasons, cup winners, association quotas/titleholders and per-season state reset; full qualification rounds later as agreed. Never treat fixed-field rollover as correct qualification.",
+      "Evidence": [
+        "User2026-11-18session-close report",
+        "UEFA_MODERN_PORT_20261117/NEXT_SESSION_TASKS_20261118.json"
+      ],
+      "Chapter": "17_UEFA_NATIVE_INTEGRATION_20261118.md"
     }
   ]
 }

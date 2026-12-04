@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FM08 · Powtórka 3D</title>
+<style>
+  :root { color-scheme: dark; font: 15px system-ui, sans-serif; background: #0d141a; color: #ebf0f2; }
+  body { margin: 0 auto; max-width: 1320px; padding: 22px; }
+  header, footer { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+  header { justify-content: space-between; margin-bottom: 14px; }
+  h1 { font-size: 21px; margin: 0; }
+  #broadcast { display: grid; gap: 6px; justify-items: start; margin-bottom: 12px; }
+  #broadcast[hidden] { display: none; }
+  #scoreboard { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: stretch;
+    max-width: 100%; min-width: min(100%, 480px); border: 1px solid #3c5870; border-radius: 8px;
+    background: #111d28; overflow: hidden; }
+  .score-team { display: flex; gap: 8px; align-items: center; padding: 8px 12px; min-width: 0; }
+  .score-team:first-child { border-top: 3px solid #d73b30; }
+  .score-team:last-child { border-top: 3px solid #3295d7; text-align: right; justify-content: flex-end; }
+  .score-team img { width: 27px; height: 27px; object-fit: contain; flex: none; }
+  .score-team strong { overflow-wrap: anywhere; }
+  #score-center { display: grid; place-content: center; padding: 4px 12px; background: #29485d; text-align: center;
+    font-variant-numeric: tabular-nums; }
+  #score-value { font-size: 21px; font-weight: 750; white-space: nowrap; }
+  #match-clock, #shootout-value { font-size: 12px; color: #e2edf5; }
+  #scorers { width: min(100%, 660px); padding: 4px 0; font-size: 13px; }
+  details summary { cursor: pointer; }
+  #scorers-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 6px; }
+  .score-goals { padding-left: 18px; margin: 0; }
+  #incidents { margin-top: 13px; max-width: 660px; }
+  #incident-list { display: grid; gap: 4px; padding-left: 20px; margin-top: 8px; font-size: 13px;
+    max-height: 200px; overflow-y: auto; }
+  #incident-list li::marker { color: var(--notice-color, #93b3c7); }
+  #incident-list li[data-kind="yellow"] { --notice-color: #f6c748; }
+  #incident-list li[data-kind="red"], #incident-list li[data-kind="secondYellow"] { --notice-color: #ee736a; }
+  #incident-list li[data-kind="sub"], #incident-list li[data-kind="subs"] { --notice-color: #6dd8a1; }
+  #player-stats { margin-top: 12px; max-width: 800px; }
+  #player-stats table { margin: 8px 0; width: 100%; border-collapse: collapse; font-size: 13px;
+    font-variant-numeric: tabular-nums; }
+  #player-stats th, #player-stats td { padding: 5px 7px; border-bottom: 1px solid #31424f; text-align: right; }
+  #player-stats th:first-child, #player-stats td:first-child { text-align: left; }
+  .stats-scroll { overflow-x: auto; }
+  #pitch-stage { position: relative; overflow: hidden; background: #172530;
+    border: 1px solid #354650; border-radius: 8px; }
+  #match-alert { position: absolute; top: 7%; left: 50%; transform: translateX(-50%);
+    max-width: 85%; min-width: min(70%, 350px); padding: 13px 25px; border: 2px solid #63dba2;
+    background: #102c25f2; box-shadow: 0 5px 25px #0008; border-radius: 8px; pointer-events: none;
+    text-align: center; z-index: 2; }
+  #match-alert strong { display: block; font-size: clamp(21px, 3vw, 38px); }
+  #match-alert span { display: block; font-size: 16px; margin-top: 4px; }
+  #match-alert[data-kind="yellow"] { border-color: #fbd14b; background: #483b0bf2; }
+  #match-alert[data-kind="red"], #match-alert[data-kind="secondYellow"],
+  #match-alert[data-kind="disallowed"] { border-color: #ff6960; background: #4d1919f2; }
+  #stage { min-height: 320px; width: 100%; height: min(70vh, 760px); display: block;
+    cursor: grab; touch-action: none; }
+  #stage:active { cursor: grabbing; }
+  #player-labels { position: absolute; inset: 0; pointer-events: none; }
+  .player-label { position: absolute; top: 0; left: 0; white-space: nowrap;
+    padding: 1px 4px; border-radius: 3px; background: #0b1119db; color: white; font-size: 11px; }
+  footer { margin-top: 14px; }
+  button, input::file-selector-button { border: 1px solid #456171; border-radius: 6px;
+    background: #223946; color: #fff; padding: 7px 12px; font: inherit; }
+  button:disabled { opacity: .48; }
+  label { display: inline-flex; align-items: center; gap: 8px; }
+  [hidden] { display: none; }
+  #seek { flex: 1 1 180px; accent-color: #85c8db; }
+  #status { margin: 12px 0 0; color: #b5c5ce; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">FM08 · Powtórka 3D</h1>
+  <label id="file-label">Odczyt meczu <input id="file" type="file" accept=".json,application/json"></label>
+</header>
+<section id="broadcast" aria-label="Wynik meczu" hidden>
+  <div id="scoreboard">
+    <div class="score-team"><img id="crest-home" alt="" hidden><strong id="score-home"></strong></div>
+    <div id="score-center"><strong id="score-value"></strong><time id="match-clock"></time><span id="shootout-value" hidden></span></div>
+    <div class="score-team"><strong id="score-away"></strong><img id="crest-away" alt="" hidden></div>
+  </div>
+  <details id="scorers" open hidden>
+    <summary>Strzelcy</summary>
+    <div id="scorers-grid"><ul id="goals-home" class="score-goals"></ul><ul id="goals-away" class="score-goals"></ul></div>
+  </details>
+</section>
+<div id="pitch-stage">
+  <canvas id="stage" tabindex="0" aria-label="Widok meczu 3D. Rolka przybliża. Prawy lub środkowy przycisk obraca kamerę. Lewy przesuwa boisko."></canvas>
+  <div id="match-alert" role="status" aria-live="polite" hidden><strong></strong><span></span></div>
+  <div id="player-labels" aria-hidden="true"></div>
+</div>
+<footer>
+  <button id="play" type="button" disabled>Odtwórz</button>
+  <input id="seek" type="range" min="0" max="0" value="0" aria-label="Pozycja w powtórce" disabled>
+  <label>Obrót kamery <input id="angle" type="range" min="-180" max="180" step="0.1" value="-55"></label>
+  <label>Nachylenie <input id="tilt" type="range" min="15" max="75" step="0.1" value="38"></label>
+  <label>Przybliżenie <input id="zoom" type="range" min="75" max="800" step="1" value="100"
+    aria-valuetext="100%"></label>
+  <output id="zoom-value" for="zoom">100%</output>
+  <label><input id="follow-ball" type="checkbox" checked> Śledź piłkę</label>
+  <label><input id="show-names" type="checkbox" checked> Nazwiska</label>
+  <button id="reset-camera" type="button">Wyśrodkuj boisko</button>
+  <label id="events-label" hidden>Zdarzenia <select id="events" aria-label="Przewiń do zdarzenia"></select></label>
+</footer>
+<details id="incidents" open hidden>
+  <summary>Zdarzenia meczowe</summary>
+  <ul id="incident-list"></ul>
+</details>
+<details id="player-stats" hidden>
+  <summary>Statystyki zawodników</summary>
+  <div class="stats-scroll">
+    <table>
+      <thead><tr><th>Zawodnik</th><th>Kon.</th><th>Ocena</th><th>Gole</th><th>Strzały</th>
+        <th>Celne</th><th>Podania</th><th>Faule</th></tr></thead>
+      <tbody id="stats-rows"></tbody>
+    </table>
+  </div>
+</details>
+<p id="status" role="status">Otwórz plik JSON z czytnika powtórki.</p>
+<p id="event" hidden></p>
+<details id="viewer-requirements">
+  <summary>Wymagania i pomoc</summary>
+  <ul>
+    <li>FM08 w oknie lub borderless; otwarte boisko 2D.</li>
+    <li>Kompletna paczka MatchViewer i Python 3.10 lub nowszy.</li>
+    <li>Microsoft Edge lub Google Chrome z obsługą WebGL 2.</li>
+    <li>Przy błędzie grafiki zaktualizuj przeglądarkę oraz sprawdź akcelerację sprzętową i sterownik.</li>
+    <li>Podgląd jest osobnym procesem tylko do odczytu; zamknięcie tego okna nie zamyka FM08.</li>
+  </ul>
+  <p><a href="https://www.python.org/downloads/windows/" target="_blank" rel="noopener">Python</a> ·
+    <a href="https://www.microsoft.com/edge/download" target="_blank" rel="noopener">Microsoft Edge</a> ·
+    <a href="https://www.google.com/chrome/" target="_blank" rel="noopener">Google Chrome</a></p>
+</details>
+<script src="viewer_ui.js"></script>
+<script src="match_webgl.js"></script>
+<script>
+"use strict";
+
+function validateCapture(capture) {
+  if (capture?.format !== "fm08-display-capture-v2" ||
+      capture.exe_sha256 !== "157f484be2ead4ab27006d1002c2c666a7228197b88b14c8d026e76f31b1d62d" ||
+      !Array.isArray(capture.frames) || capture.frames.length === 0 ||
+      capture.frames.length !== capture.frame_count || capture.frames.length > 10000) {
+    throw new Error("Brak zgodnych klatek powtórki.");
+  }
+  const vector = (value) => Array.isArray(value) && value.length === 3 &&
+    value.every((coordinate) => Number.isFinite(coordinate) && Math.abs(coordinate) <= 4096);
+  const facing = (value) => Number.isInteger(value) && value >= 0 && value < 360;
+  let previousTime = -1;
+  const first = capture.frames[0];
+  for (const frame of capture.frames) {
+    if (!frame || !Number.isFinite(frame.capture_ms) || frame.capture_ms < previousTime ||
+        frame.capture_ms < 0 || frame.match !== first.match || frame.controller !== first.controller ||
+        !Number.isInteger(frame.absolute_tick) || frame.absolute_tick < 0 ||
+        frame.requested_display_tick !== Math.max(0, frame.absolute_tick - 1) ||
+        !Number.isInteger(frame.active_tick) || frame.active_tick < 0 ||
+        !Number.isInteger(frame.pitch_width) || frame.pitch_width < 650 || frame.pitch_width > 1000 ||
+        !Number.isInteger(frame.pitch_length) || frame.pitch_length < 1000 || frame.pitch_length > 1300 ||
+        !vector(frame.ball_xyz) || !Array.isArray(frame.score) || frame.score.length !== 2 ||
+        !frame.score.every((goals) => Number.isInteger(goals) && goals >= 0 && goals <= 255) ||
+        !Array.isArray(frame.players) || frame.players.length > 100 ||
+        !frame.players.every((actor) => actor && (actor.side === 0 || actor.side === 1) &&
+          Number.isInteger(actor.actor) && actor.actor > 0 && vector(actor.xyz) &&
+          (actor.facing_raw === undefined || facing(actor.facing_raw)) &&
+          (actor.goalkeeper === undefined || typeof actor.goalkeeper === "boolean") &&
+          (actor.name === undefined || (typeof actor.name === "string" && actor.name.trim() && actor.name.length <= 80)) &&
+          (actor.shirt_number === undefined ||
+            (Number.isInteger(actor.shirt_number) && actor.shirt_number >= 1 && actor.shirt_number <= 99)) &&
+          Number.isInteger(actor.lineup_state_raw) && actor.lineup_state_raw >= 0 && actor.lineup_state_raw <= 255 &&
+          actor.on_pitch === (actor.lineup_state_raw === 1))) {
+      throw new Error("Nieprawidłowe współrzędne lub zegar w klatce.");
+    }
+    if (frame.referee != null && (!vector(frame.referee.xyz) || !facing(frame.referee.facing_raw))) {
+      throw new Error("Nieprawidłowa pozycja sędziego w klatce.");
+    }
+    if (frame.players.some(player => player.stats !== undefined && (!player.stats ||
+        ["goals", "shots", "on_target", "fouls", "pass_attempts", "passes"]
+          .some(key => !Number.isInteger(player.stats[key]) || player.stats[key] < 0 || player.stats[key] > 255) ||
+        !Number.isInteger(player.stats.condition) || player.stats.condition < 1 || player.stats.condition > 100 ||
+        (player.stats.rating !== null &&
+          (!Number.isInteger(player.stats.rating) || player.stats.rating < 1 || player.stats.rating > 10))))) {
+      throw new Error("Nieprawidłowe statystyki zawodnika.");
+    }
+    if (frame.ball_holder != null && !frame.players.some(player => player.actor === frame.ball_holder)) {
+      throw new Error("Posiadacz piłki nie pasuje do klatki.");
+    }
+    if (frame.shootout != null && (!Array.isArray(frame.shootout) || frame.shootout.length !== 2 ||
+        frame.shootout.some(value => !Number.isInteger(value) || value < 0 || value > 50))) {
+      throw new Error("Nieprawidłowy wynik serii rzutów karnych.");
+    }
+    if (frame.team_names !== undefined && (!Array.isArray(frame.team_names) || frame.team_names.length !== 2 ||
+        frame.team_names.some(name => name !== null && (typeof name !== "string" || name.length < 1 || name.length > 64)))) {
+      throw new Error("Nieprawidłowe nazwy drużyn w klatce.");
+    }
+    if (frame.club_uids !== undefined && (!Array.isArray(frame.club_uids) || frame.club_uids.length !== 2 ||
+        frame.club_uids.some(uid => uid !== null && (!Number.isInteger(uid) || uid < 1 || uid >= 0x7fffffff)))) {
+      throw new Error("Nieprawidłowe identyfikatory klubów.");
+    }
+    if (frame.goals !== undefined && (!Array.isArray(frame.goals) || frame.goals.length > 100 ||
+        frame.goals.some(goal => !goal || ![0, 1].includes(goal.side) || !Number.isInteger(goal.minute) ||
+          goal.minute < 1 || goal.minute > 125 || !["goal", "own", "penalty"].includes(goal.kind) ||
+          (goal.name !== undefined && (typeof goal.name !== "string" || !goal.name.trim() || goal.name.length > 80)) ||
+          (goal.shirt_number !== undefined &&
+            (!Number.isInteger(goal.shirt_number) || goal.shirt_number < 1 || goal.shirt_number > 99))) ||
+        frame.score.some((goals, side) => frame.goals.filter(goal => goal.side === side).length > goals))) {
+      throw new Error("Nieprawidłowa lista strzelców.");
+    }
+    if ((frame.recent_contacts !== undefined &&
+        (!Array.isArray(frame.recent_contacts) || frame.recent_contacts.length > 29 ||
+          frame.recent_contacts.some(event => !event))) ||
+        (frame.incidents !== undefined &&
+        (!Array.isArray(frame.incidents) || frame.incidents.length > 32 || frame.incidents.some(event => !event)))) {
+      throw new Error("Nieprawidłowa lista kontaktów w klatce.");
+    }
+    if (frame.native_commentary != null && (typeof frame.native_commentary.text !== "string" ||
+        frame.native_commentary.text.length > 1200 || !Number.isInteger(frame.native_commentary.cursor) ||
+        !Number.isInteger(frame.native_commentary.fragment))) throw new Error("Invalid native commentary");
+    if (frame.team_colours != null && (!Array.isArray(frame.team_colours) || frame.team_colours.length !== 2 ||
+        frame.team_colours.some(rgb => !Array.isArray(rgb) || rgb.length !== 3 || rgb.some(v => !Number.isFinite(v) || v < 0 || v > 1)))) {
+      throw new Error("Invalid native team colours");
+    }
+    for (const player of frame.players) {
+      if (["hands_state_raw", "planned_action_raw", "action_raw"].some(key => player[key] !== undefined &&
+          (!Number.isInteger(player[key]) || player[key] < -1 || player[key] > 65535))) throw new Error("Invalid native pose state");
+    }
+    for (const event of [frame.commentary, ...(frame.recent_contacts ?? []), ...(frame.incidents ?? [])]) {
+      if (event == null) continue;
+      if (!Number.isInteger(event.id) || event.id < 0 || event.id > 1005 ||
+        !Number.isInteger(event.index) || event.index < 0 || event.index > 32766 ||
+        !Number.isInteger(event.tick) || event.tick < 0 || event.tick > frame.requested_display_tick ||
+        (event.active_tick !== undefined && (!Number.isInteger(event.active_tick) || event.active_tick < 0 ||
+          event.active_tick > 60_000)) ||
+        (event.symbol !== undefined && (typeof event.symbol !== "string" || !/^EVENT_[A-Z0-9_]{1,100}$/.test(event.symbol)))) {
+        throw new Error("Zdarzenie nie pasuje do klatki.");
+      }
+      if ([event.actor, event.secondary_actor].some(id => id !== undefined &&
+          !frame.players.some(player => player.actor === id))) {
+        throw new Error("Uczestnik zdarzenia nie pasuje do klatki.");
+      }
+      if ([event.actor_name, event.secondary_name].some(name => name !== undefined &&
+          (typeof name !== "string" || !name.trim() || name.length > 80))) {
+        throw new Error("Nieprawidłowa nazwa uczestnika zdarzenia.");
+      }
+    }
+    previousTime = frame.capture_ms;
+  }
+  return capture.frames;
+}
+
+function frameAtTime(frames, time) {
+  let low = 0;
+  let high = frames.length - 1;
+  while (low < high) {
+    const mid = Math.ceil((low + high) / 2);
+    if (frames[mid].capture_ms <= time) low = mid;
+    else high = mid - 1;
+  }
+  return low;
+}
+
+async function startMatchViewer() {
+  const select = (id) => document.getElementById(id);
+  const stage = select("stage");
+  const play = select("play");
+  const seek = select("seek");
+  const status = select("status");
+  const eventLine = select("event");
+  const events = select("events");
+  const followBall = select("follow-ball");
+  const labelLayer = select("player-labels");
+  const labels = new Map();
+  let center = [0, 0];
+  let targetCenter = [0, 0];
+  let cameraYaw = null, cameraTilt = null, cameraZoom = null;
+  let requestedDraw = 0;
+  let graphicsFailed = false;
+  let lastRenderTime = -Infinity;
+  let camera;
+  let displayedPitch;
+  let pointer;
+  let lastCameraTime = null;
+  let cameraAnimation = 0;
+  const live = document.body?.dataset.live === "true";
+  let frames = [];
+  let frameIndex = 0;
+  let animation = 0;
+  let contacts = [];
+  const history = new Map();
+  const matchAlerts = new MatchAlerts();
+  let alertTimer;
+  function resetAlerts() {
+    matchAlerts.reset(); clearTimeout(alertTimer); select("match-alert").hidden = true;
+  }
+  let lastBroadcast = "";
+  let lastStats = "";
+  let broadcastFrame = null;
+  let livePaused = false;
+  let render;
+  try {
+    render = await window.createSkeletalMatchWebGL(stage);
+    stage.dataset.renderer = "webgl";
+  } catch (error) {
+    status.textContent = viewerText("Nie mo\u017cna uruchomi\u0107 widoku 3D. ") + error.message;
+    select("viewer-requirements").open = true;
+    status.textContent += " " + viewerText("Wymagana jest przeglądarka z WebGL 2. Sprawdź pomoc poniżej.");
+    select("file").disabled = true;
+    return;
+  }
+
+  function draw(renderTime = frames[frameIndex]?.capture_ms, frame = frames[frameIndex]) {
+    cancelAnimationFrame(cameraAnimation);
+    cancelAnimationFrame(requestedDraw);
+    cameraAnimation = requestedDraw = 0;
+    if (graphicsFailed || document.hidden) return;
+    const drawNow = performance.now();
+    if (drawNow - lastRenderTime < 1000 / 30 - 1) {
+      cameraAnimation = requestAnimationFrame(() => draw(renderTime, frame));
+      return;
+    }
+    lastRenderTime = drawNow;
+    eventLine.hidden = !(frame?.commentary || frame?.native_commentary?.text);
+    const desiredYaw = Number(select("angle").value) * Math.PI / 180;
+    const desiredTilt = Number(select("tilt").value) * Math.PI / 180;
+    const desiredZoom = select("zoom").valueAsNumber / 100;
+    const now = performance.now();
+    const mix = lastCameraTime === null ? 1 : 1 - Math.exp(-Math.max(0, now - lastCameraTime) / 95);
+    cameraYaw ??= desiredYaw;
+    cameraTilt ??= desiredTilt;
+    cameraZoom ??= desiredZoom;
+    const turn = Math.atan2(Math.sin(desiredYaw - cameraYaw), Math.cos(desiredYaw - cameraYaw));
+    cameraYaw += turn * mix;
+    cameraTilt += (desiredTilt - cameraTilt) * mix;
+    cameraZoom += (desiredZoom - cameraZoom) * mix;
+    const yaw = cameraYaw, pitch = cameraTilt, zoom = cameraZoom;
+    const next = frames[frameIndex + 1];
+    const duration = next && frame ? next.capture_ms - frame.capture_ms : 0;
+    const pose = duration > 0 && duration <= 250 && renderTime > frame.capture_ms
+      ? interpolateMatchFrame(frame, next, (renderTime - frame.capture_ms) / duration, frames[frameIndex - 1], frames[frameIndex + 2])
+      : frame;
+    const active = new Map();
+    for (const contact of contacts) {
+      const offset = (renderTime - contact.time) / 150;
+      const previous = active.get(contact.actor);
+      if (Math.abs(offset) <= 1 && (!previous || Math.abs(offset) < Math.abs(previous.offset))) {
+        active.set(contact.actor, {...contact, offset});
+      }
+    }
+    displayedPitch = pose;
+    if (pose) {
+      if (followBall.checked) targetCenter = boundCenter(webglFieldPoint(pose.ball_xyz, pose));
+      center = center.map((coordinate, axis) => coordinate + (targetCenter[axis] - coordinate) * mix);
+      lastCameraTime = now;
+      const unsettled = Math.hypot(center[0] - targetCenter[0], center[1] - targetCenter[1]) > .00002
+        || Math.abs(turn) > .0002 || Math.abs(desiredTilt - pitch) > .0002 || Math.abs(desiredZoom - zoom) > .0002;
+      if (unsettled) cameraAnimation = requestAnimationFrame(() => draw(renderTime, frame));
+    } else lastCameraTime = null;
+    stage.dataset.cameraPose = JSON.stringify({yaw, pitch, zoom});
+    stage.dataset.cameraCenter = JSON.stringify(center);
+    stage.dataset.followBall = String(followBall.checked);
+    try { camera = render(pose, yaw, pitch, renderTime, active, zoom, center); }
+    catch (error) {
+      graphicsFailed = true;
+      status.textContent = viewerText("Błąd podglądu 3D. Otwórz pomoc i odśwież okno.");
+      select("viewer-requirements").open = true;
+      return;
+    }
+    drawLabels(pose, active);
+    drawBroadcast(frame);
+    broadcastFrame = frame;
+    drawPlayerStats(frame);
+    if (!frame) return;
+    if (frame.commentary || frame.native_commentary?.text) {
+      const event = frame.commentary ?? {};
+      const original = frame.native_commentary?.text ?? event.text;
+      const nativeText = typeof original === "string" && original.length <= 1200 ? original : null;
+      const incident = [...history.values()].find(item => item.tick === event.tick);
+      const contact = contacts.find(item => item.tick === event.tick);
+      const names = {shot:"Strza\u0142", pass:"Podanie", header:"Gra g\u0142ow\u0105", cross:"Do\u015brodkowanie",
+        catch:"Interwencja bramkarza", parry:"Interwencja bramkarza", punch:"Interwencja bramkarza", dribble:"Drybling"};
+      eventLine.textContent = nativeText ? viewerText("Komentarz FM") + " \u00b7 " + nativeText
+        : incident ? incidentLabel(incident.kind) : viewerText(names[contact?.kind] || "Zdarzenie");
+    }
+    seek.value = frameIndex;
+    const home = frame.team_names?.[0] || viewerText("Gospodarze");
+    const away = frame.team_names?.[1] || viewerText("Go\u015bcie");
+    const viewMode = live ? (livePaused ? viewerText("na \u017cywo \u00b7 zatrzymane") : viewerText("na \u017cywo") + " \u00b7 " + viewerText("bufor do 8 takt\u00f3w"))
+      : viewerText("klatka ") + (frameIndex + 1) + "/" + frames.length;
+    status.textContent = `${home} ${frame.score[0]}:${frame.score[1]} ${away} · ${viewMode} · ${viewerText("takt odczytu")} ${frame.requested_display_tick} · ${viewerText("takt meczu")} ${frame.active_tick} · ${viewerText("gracze na obrazie")} ${frame.players.filter(player => player.on_pitch).length}`;
+  }
+
+  function drawBroadcast(frame) {
+    select("broadcast").hidden = !frame;
+    select("incidents").hidden = true;
+    if (!frame) {
+      resetAlerts();
+      lastBroadcast = "";
+      for (const side of ["home", "away"]) {
+        const image = select("crest-" + side);
+        image.hidden = true;
+        image.removeAttribute("src");
+      }
+      return;
+    }
+    const state = matchBroadcastState(frame, history);
+    const notice = matchAlerts.update(state.incidents, frame.requested_display_tick);
+    if (notice) {
+      const banner = select("match-alert");
+      banner.dataset.kind = notice.kind;
+      banner.querySelector("strong").textContent = incidentLabel(notice.kind);
+      banner.querySelector("span").textContent = [notice.clock, notice.primary || state.names[notice.side]].filter(Boolean).join(" \u00b7 ");
+      banner.hidden = false; clearTimeout(alertTimer);
+      alertTimer = setTimeout(() => { banner.hidden = true; }, 4500);
+    }
+    select("match-clock").textContent = state.clock;
+    const signature = JSON.stringify([state.names, state.score, state.shootout, state.goals, state.incidents, frame.club_uids]);
+    select("incidents").hidden = state.incidents.length === 0;
+    if (lastBroadcast === signature) return;
+    lastBroadcast = signature;
+    select("score-value").textContent = state.score.join(" – ");
+    select("shootout-value").hidden = state.shootout === null;
+    select("shootout-value").textContent = state.shootout ? viewerText("Karne ") + state.shootout.join(" – ") : "";
+    select("scorers").hidden = !state.score.some(Boolean);
+    for (const [i, side] of ["home", "away"].entries()) {
+      select("score-" + side).textContent = state.names[i];
+      const list = select("goals-" + side);
+      list.setAttribute("aria-label", state.names[i]);
+      const items = state.goals[i].map(label => Object.assign(document.createElement("li"), {textContent: label}));
+      if (state.missingGoals[i] > 0) {
+        const count = state.missingGoals[i];
+        items.push(Object.assign(document.createElement("li"),
+          {textContent: count === 1 ? viewerText("Brak danych o jednym golu") : viewerText("Gole bez opisu: ") + count}));
+      }
+      list.replaceChildren(...items);
+      const image = select("crest-" + side);
+      const uid = frame.club_uids?.[i];
+      const url = live && uid ? "crest/" + uid + ".png" : "";
+      if (url !== (image.getAttribute("src") || "")) {
+        image.hidden = true;
+        if (url) image.setAttribute("src", url);
+        else image.removeAttribute("src");
+      }
+    }
+    select("incident-list").replaceChildren(...state.incidents.map(event => {
+      const item = document.createElement("li");
+      item.dataset.kind = event.kind;
+      const participants = event.kind === "sub"
+        ? [event.primary && "↑ " + event.primary, event.secondary && "↓ " + event.secondary].filter(Boolean).join("  ")
+        : event.primary;
+      const team = event.side === null ? "" : state.names[event.side];
+      item.textContent = [event.clock, incidentLabel(event.kind), participants || team].filter(Boolean).join(" · ");
+      return item;
+    }));
+  }
+
+  function drawPlayerStats(frame) {
+    const panel = select("player-stats");
+    const players = frame?.players.filter(player => player.stats && (player.name || player.shirt_number)) ?? [];
+    panel.hidden = players.length === 0;
+    if (panel.hidden) lastStats = "";
+    if (panel.hidden || !panel.open) return;
+    const rows = players.sort((a, b) => a.side - b.side || a.actor - b.actor).map(player => {
+      const stats = player.stats;
+      const name = [player.shirt_number, player.name].filter(Boolean).join(" ");
+      return [frame.team_names?.[player.side] || (player.side === 0 ? viewerText("Gospodarze") : viewerText("Go\u015bcie")), name,
+        stats.condition + "%", stats.rating ?? "—", stats.goals, stats.shots, stats.on_target,
+        stats.passes + "/" + stats.pass_attempts, stats.fouls];
+    });
+    const signature = JSON.stringify(rows);
+    if (lastStats === signature) return;
+    lastStats = signature;
+    select("stats-rows").replaceChildren(...rows.map(([team, name, ...values]) => {
+      const row = document.createElement("tr");
+      const heading = Object.assign(document.createElement("th"), {scope: "row", textContent: name});
+      heading.title = team;
+      row.append(heading, ...values.map(value => Object.assign(document.createElement("td"), {textContent: value})));
+      return row;
+    }));
+  }
+
+  function boundCenter(value) {
+    if (!displayedPitch) return value;
+    const halfWidth = displayedPitch.pitch_width / displayedPitch.pitch_length / 2;
+    return [Math.max(-halfWidth, Math.min(halfWidth, value[0])),
+      Math.max(-.5, Math.min(.5, value[1]))];
+  }
+
+  function requestDraw() {
+    if (!requestedDraw) requestedDraw = requestAnimationFrame(() => draw());
+  }
+
+  function drawLabels(frame, active) {
+    const visible = new Set();
+    if (camera && select("show-names").checked) {
+      const occupied = [];
+      for (const actor of frame.players) {
+        const name = actor.name || (actor.shirt_number ? viewerText("Nr ") + actor.shirt_number : "");
+        if (!actor.on_pitch || !name) continue;
+        const contact = active.get(actor.actor);
+        const jump = contact?.kind === "header" ? (1 - Math.abs(contact.offset)) * .0035 : 0;
+        const [x, y] = camera.project(...webglFieldPoint(actor.xyz, frame), .022 + jump);
+        if (x < 0 || y < 0 || x > stage.clientWidth || y > stage.clientHeight) continue;
+        let label = labels.get(actor.actor);
+        if (!label) {
+          label = document.createElement("span");
+          label.className = "player-label";
+          labelLayer.append(label);
+          labels.set(actor.actor, label);
+        }
+        if (label.textContent !== name) {
+          label.textContent = name;
+          label.hidden = false;
+          label.dataset.width = label.offsetWidth;
+          label.dataset.height = label.offsetHeight;
+        }
+        const width = Number(label.dataset.width);
+        const height = Number(label.dataset.height) + 2;
+        const left = Math.max(0, Math.min(stage.clientWidth - width, x - width / 2));
+        let top = Math.max(0, y - height);
+        for (const box of occupied.slice().sort((a, b) => b.top - a.top)) {
+          if (top < box.bottom && top + height > box.top && left < box.right && left + width > box.left) {
+            top = Math.max(0, box.top - height);
+          }
+        }
+        occupied.push({top, bottom: top + height, left, right: left + width});
+        label.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
+        label.hidden = false;
+        visible.add(actor.actor);
+      }
+    }
+    for (const [actor, label] of labels) {
+      label.hidden = !visible.has(actor);
+      if (!visible.has(actor) && !frame?.players.some(player => player.actor === actor)) {
+        label.remove();
+        labels.delete(actor);
+      }
+    }
+  }
+
+  function pan(dx, dy) {
+    if (!camera) return;
+    followBall.checked = false;
+    const movement = camera.drag(dx, dy);
+    targetCenter = boundCenter(targetCenter.map((coordinate, axis) => coordinate + movement[axis]));
+    requestDraw();
+  }
+
+  function stop() {
+    cancelAnimationFrame(animation);
+    animation = 0;
+    play.textContent = viewerText("Odtw\u00f3rz");
+  }
+
+  function updateEventList() {
+    const prompt = new Option(viewerText("Przewi\u0144 do zdarzenia"), "");
+    events.replaceChildren(prompt);
+    const tickIndex = new Map();
+    for (const [i, frame] of frames.entries()) {
+      if (!tickIndex.has(frame.requested_display_tick)) tickIndex.set(frame.requested_display_tick, i);
+    }
+    const seen = new Set();
+    for (const [i, frame] of frames.entries()) {
+      for (const event of [frame.commentary, ...(frame.recent_contacts ?? []), ...(frame.incidents ?? [])]) {
+        if (!event) continue;
+        const key = [event.index, event.tick, event.id].join("/");
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const label = event.symbol || "Zdarzenie " + event.id;
+        const contact = contacts.find(item => item.tick === event.tick);
+        const index = contact ? frameAtTime(frames, contact.time) : (tickIndex.get(event.tick) ?? i);
+        const option = new Option("Takt " + event.tick + " · " + label, key);
+        option.dataset.index = index;
+        if (contact) option.dataset.time = contact.time;
+        events.add(option);
+      }
+    }
+    select("events-label").hidden = events.length <= 1;
+  }
+
+  events.addEventListener("change", () => {
+    if (events.value === "") return;
+    stop();
+    const {index, time} = events.selectedOptions[0].dataset;
+    frameIndex = Number(index);
+    lastCameraTime = null;
+    draw(time === undefined ? undefined : Number(time));
+    events.value = "";
+  });
+
+  async function loadCapture(file) {
+    stop();
+    try {
+      if (!file || file.size > 60_000_000) throw new Error("Plik odczytu jest niedostępny albo przekracza 60 MB.");
+      const recorded = validateCapture(JSON.parse(await file.text()));
+      contacts = findReplayContacts(recorded);
+      history.clear();
+      resetAlerts();
+      for (const frame of recorded) collectMatchIncidents(frame, history);
+      frames = recorded.filter((frame, i) => {
+        const previous = recorded[i - 1];
+        return !previous || frame.requested_display_tick !== previous.requested_display_tick ||
+          frame.commentary?.index !== previous.commentary?.index ||
+          JSON.stringify(frame.goals) !== JSON.stringify(previous.goals) ||
+          JSON.stringify(frame.shootout) !== JSON.stringify(previous.shootout) ||
+          frame.score.some((score, side) => score !== previous.score[side]);
+      });
+      frameIndex = 0;
+      lastCameraTime = null;
+      seek.max = frames.length - 1;
+      seek.disabled = frames.length < 2;
+      play.disabled = frames.length < 2;
+      updateEventList();
+      draw();
+    } catch (error) {
+      frames = [];
+      contacts = [];
+      history.clear();
+      resetAlerts();
+      play.disabled = seek.disabled = true;
+      updateEventList();
+      draw();
+      status.textContent = error.message;
+    }
+  }
+  select("file").addEventListener("change", event => loadCapture(event.target.files[0]));
+  seek.addEventListener("input", () => {
+    stop();
+    frameIndex = Number(seek.value);
+    lastCameraTime = null;
+    draw();
+  });
+  play.addEventListener("click", () => {
+    if (animation) {
+      stop();
+      return;
+    }
+    if (frameIndex === frames.length - 1) frameIndex = 0;
+    const beginning = frames[frameIndex].capture_ms;
+    const start = performance.now() - beginning;
+    play.textContent = viewerText("Pauza");
+    const step = (now) => {
+      const replayTime = Math.max(beginning, now - start);
+      frameIndex = frameAtTime(frames, replayTime);
+      draw(replayTime);
+      if (frameIndex < frames.length - 1) animation = requestAnimationFrame(step);
+      else stop();
+    };
+    animation = requestAnimationFrame(step);
+  });
+  select("angle").addEventListener("input", requestDraw);
+  select("tilt").addEventListener("input", requestDraw);
+  select("zoom").addEventListener("input", event => {
+    const percent = event.target.value + "%";
+    event.target.setAttribute("aria-valuetext", percent);
+    select("zoom-value").value = percent;
+    requestDraw();
+  });
+  followBall.addEventListener("change", () => { lastCameraTime = null; draw(); });
+  select("show-names").addEventListener("change", () => draw());
+  select("player-stats").addEventListener("toggle", () => drawPlayerStats(broadcastFrame));
+  for (const side of ["home", "away"]) {
+    const image = select("crest-" + side);
+    image.addEventListener("load", () => { image.hidden = image.naturalWidth === 0; });
+    image.addEventListener("error", () => { image.hidden = true; });
+  }
+  select("reset-camera").addEventListener("click", () => {
+    followBall.checked = false;
+    targetCenter = [0, 0];
+    requestDraw();
+  });
+  stage.addEventListener("wheel", event => {
+    event.preventDefault();
+    const zoom = select("zoom");
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? stage.clientHeight : 1;
+    const pixels = event.deltaY * unit;
+    const factor = Math.exp(Math.max(-.6, Math.min(.6, -pixels * .0015)));
+    zoom.value = Math.max(Number(zoom.min), Math.min(Number(zoom.max), zoom.valueAsNumber * factor));
+    zoom.dispatchEvent(new Event("input"));
+  }, {passive: false});
+  stage.addEventListener("contextmenu", event => event.preventDefault());
+  stage.addEventListener("pointerdown", event => {
+    if (![0, 1, 2].includes(event.button)) return;
+    event.preventDefault();
+    stage.focus({preventScroll: true});
+    pointer = {id: event.pointerId, x: event.clientX, y: event.clientY, rotate: event.button !== 0};
+    stage.setPointerCapture(event.pointerId);
+  });
+  stage.addEventListener("pointermove", event => {
+    if (pointer?.id !== event.pointerId) return;
+    const dx = event.clientX - pointer.x, dy = event.clientY - pointer.y;
+    if (pointer.rotate) {
+      const angle = select("angle"), tilt = select("tilt");
+      angle.value = ((angle.valueAsNumber + dx * .35 + 180) % 360 + 360) % 360 - 180;
+      tilt.value = Math.max(Number(tilt.min), Math.min(Number(tilt.max), tilt.valueAsNumber - dy * .25));
+      requestDraw();
+    } else pan(dx, dy);
+    pointer.x = event.clientX;
+    pointer.y = event.clientY;
+  });
+  stage.addEventListener("pointerup", event => {
+    if (pointer?.id !== event.pointerId) return;
+    pointer = null;
+    if (stage.hasPointerCapture(event.pointerId)) stage.releasePointerCapture(event.pointerId);
+  });
+  stage.addEventListener("pointercancel", () => { pointer = null; });
+  stage.addEventListener("lostpointercapture", () => { pointer = null; });
+  stage.addEventListener("keydown", event => {
+    const directions = {ArrowLeft: [35, 0], ArrowRight: [-35, 0], ArrowUp: [0, 35], ArrowDown: [0, -35]};
+    if (!directions[event.key]) return;
+    event.preventDefault();
+    pan(...directions[event.key]);
+  });
+  window.addEventListener("resize", () => draw());
+  draw();
+
+  stage.addEventListener("webglcontextlost", event => {
+    event.preventDefault();
+    graphicsFailed = true;
+    select("viewer-requirements").open = true;
+    stop();
+    status.textContent = viewerText("Kontekst WebGL utracony. Od\u015bwie\u017c widok.");
+  });
+
+  if (live) {
+    select("title").textContent = viewerText("FM08 \u00b7 Mecz 3D na \u017cywo");
+    select("file-label").hidden = play.hidden = seek.hidden = true;
+    let revision = null;
+    let stream = null;
+    let liveAnimation = 0;
+    const buffer = new LiveMatchBuffer();
+
+    function animateUpdate(previous, next, duration) {
+      cancelAnimationFrame(liveAnimation);
+      liveAnimation = 0;
+      const contactInGap = previous && contacts.some(contact =>
+        contact.time > previous.capture_ms && contact.time < next.capture_ms);
+      if (!previous || duration <= 0 ||
+          (!contactInGap && ![1, 2].includes(next.requested_display_tick - previous.requested_display_tick))) {
+        draw();
+        return;
+      }
+      const start = performance.now();
+      function animate(now) {
+        const fraction = Math.max(0, Math.min(1, (now - start) / duration));
+        const replayTime = previous.capture_ms + (next.capture_ms - previous.capture_ms) * fraction;
+        draw(replayTime, interpolateMatchFrame(previous, next, fraction,
+          buffer.frames.find(f=>f.requested_display_tick===previous.requested_display_tick-1),
+          buffer.frames.find(f=>f.requested_display_tick===next.requested_display_tick+1)));
+        if (fraction < 1) liveAnimation = requestAnimationFrame(animate);
+      }
+      liveAnimation = requestAnimationFrame(animate);
+    }
+    let lastValidAt = -Infinity;
+    const frameHoldMs = 350;
+
+    function waitForPitch(message) {
+      cancelAnimationFrame(liveAnimation);
+      liveAnimation = 0;
+      buffer.clear();
+      contacts = [];
+      history.clear();
+      resetAlerts();
+      if (frames.length) {
+        frames = [];
+        draw();
+      }
+      revision = null;
+      stream = null;
+      lastValidAt = -Infinity;
+      status.textContent = message;
+    }
+
+    async function followGame() {
+      if (document.hidden || graphicsFailed) {
+        setTimeout(followGame, 250);
+        return;
+      }
+      const control = new AbortController();
+      const deadline = setTimeout(() => control.abort(), frameHoldMs);
+      try {
+        const response = await fetch("frame", {cache: "no-store", signal: control.signal});
+        if (!response.ok) throw new Error("Odczyt niedostępny");
+        const update = await response.json();
+        let retryMs = 50;
+        if (update.state === "error") {
+          waitForPitch(viewerText("Błąd odczytu podglądu. Ponawiam połączenie; FM08 pozostaje niezależny."));
+          retryMs = 1000;
+        } else if (update.state === "waiting") {
+          const waiting = {
+            "Windowed or verified borderless mode required": viewerText("Przełącz FM08 w tryb okienkowy lub borderless przez launcher."),
+            "Waiting for FM08 process": viewerText("Oczekuj\u0119 na uruchomienie FM08."),
+            "FM08 process unavailable or unsupported": viewerText("Nie mo\u017cna po\u0142\u0105czy\u0107 si\u0119 z t\u0105 instancj\u0105 FM08."),
+            "Multiple FM08 processes": viewerText("Otwartych jest kilka instancji FM08. Podgl\u0105d czeka na jedn\u0105 gr\u0119.")
+          };
+          if (update.detail === "Frame changed during read" || update.detail === "Match step is not published") {
+            if (!frames.length) status.textContent = viewerText("Synchronizuj\u0119 klatk\u0119 z FM08\u2026");
+          } else {
+            waitForPitch(waiting[update.detail] || viewerText("Oczekuj\u0119 na aktywny widok boiska w FM08."));
+            retryMs = 150;
+          }
+        } else {
+          if (update.state !== "live") throw new Error("Nieznany stan podglądu.");
+          const now = performance.now();
+          const previous = frames[0];
+          let reset = false;
+          if (revision !== update.revision || stream !== update.stream) {
+            const [incoming] = validateCapture(update.capture);
+            reset = buffer.push(incoming, update.stream, now);
+            if (reset) { history.clear(); resetAlerts(); }
+            collectMatchIncidents(incoming, history);
+            revision = update.revision;
+            stream = update.stream;
+          }
+          const {frame, paused, contacts: pending} = buffer.read(now);
+          const pauseChanged = livePaused !== paused;
+          livePaused = paused;
+          contacts = pending;
+          if (previous !== frame || pauseChanged) {
+            frames = [frame];
+            frameIndex = 0;
+            if (reset) lastCameraTime = null;
+            const elapsed = reset || paused || !previous ? 0 : frame.capture_ms - previous.capture_ms;
+            animateUpdate(previous, frame, elapsed > 0 && elapsed <= 480 ? Math.min(100, elapsed) : 0);
+          }
+          lastValidAt = now;
+        }
+        setTimeout(followGame, retryMs);
+      } catch (error) {
+        if (performance.now() - lastValidAt >= frameHoldMs) {
+          waitForPitch(viewerText("Ponawiam po\u0142\u0105czenie z lokalnym podgl\u0105dem\u2026"));
+        }
+        setTimeout(followGame, 250);
+      } finally {
+        clearTimeout(deadline);
+      }
+    }
+    followGame();
+  }
+}
+
+
+</script>
+<script type="importmap">
+{"imports":{"three":"./skeletal-contact-preview/three/build/three.module.js","three/addons/":"./skeletal-contact-preview/three/examples/jsm/"}}
+</script>
+<script type="module">
+import {createSkeletalMatchWebGL} from "./match_skeletal.js";
+window.createSkeletalMatchWebGL = createSkeletalMatchWebGL;
+localizeViewer();
+document.title="FM08 · 3D · R3";
+startMatchViewer();
+</script>
+</body>
+</html>

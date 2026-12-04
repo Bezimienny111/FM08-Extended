@@ -1,0 +1,207 @@
+{
+  "result": "PASS",
+  "geometricCases": 8,
+  "nativeGoal": {
+    "file": "WEBGL_NATIVE_SHOT_1254_532388973.json",
+    "frames": 42,
+    "heldFrames": 26,
+    "sourceUnmodified": true
+  },
+  "browser": {
+    "normal": {
+      "engine": "three.js r179",
+      "benchPlayers": "[7,7]",
+      "benchBuilds": "1",
+      "benchLabels": "none",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "native",
+      "ballWorld": "[0,-0.4868421052631579,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "131",
+      "triangles": "956064",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "1",
+      "referee": "true",
+      "tick": "1",
+      "animations": "[{\"actor\":93686512,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93691192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93695872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93700552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93705232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93709912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93714592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93719272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93723952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93728632,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93733312,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93794152,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93798832,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93803512,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93808192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93812872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93817552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93822232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93826912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93831592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93836272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93840952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":0,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":-1,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":-2,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0}]",
+      "ball": "[365,15,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "inNet": {
+      "engine": "three.js r179",
+      "benchPlayers": "[7,7]",
+      "benchBuilds": "1",
+      "benchLabels": "none",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "goal-net",
+      "ballWorld": "[0,-0.5297368421052632,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "131",
+      "triangles": "956064",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "2",
+      "referee": "true",
+      "tick": "2",
+      "animations": "[{\"actor\":93686512,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93691192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93695872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93700552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93705232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93709912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93714592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93719272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93723952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93728632,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93733312,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93794152,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93798832,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93803512,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93808192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93812872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93817552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93822232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93826912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93831592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93836272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93840952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":0,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":-1,\"kind\":\"movement\",\"clip\":\"movement/sprint/000_idlelevel1\",\"time\":0.2142858378285788,\"speed\":12.96997075145081,\"gaitPhase\":0.44642883878800127,\"runBlend\":1},{\"actor\":-2,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.13500000536441803,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0}]",
+      "ball": "[365,-65,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "afterReset": {
+      "engine": "three.js r179",
+      "benchPlayers": "[7,7]",
+      "benchBuilds": "3",
+      "benchLabels": "none",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "native",
+      "ballWorld": "[0,-0.4868421052631579,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "130",
+      "triangles": "956052",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "24",
+      "referee": "true",
+      "tick": "1",
+      "animations": "[{\"actor\":93686512,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93691192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93695872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93700552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93705232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93709912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93714592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93719272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93723952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93728632,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93733312,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93794152,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93798832,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93803512,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93808192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93812872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93817552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93822232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93826912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93831592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93836272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93840952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":0,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":-1,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":-2,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.1875,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0}]",
+      "ball": "[365,15,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "afterSub": {
+      "engine": "three.js r179",
+      "benchPlayers": "[6,7]",
+      "benchBuilds": "2",
+      "benchLabels": "none",
+      "lastAnimation": "movement/idle/000_idlelevel1",
+      "ballMode": "native",
+      "ballWorld": "[0,-0.4868421052631579,0.005350877192982456]",
+      "teamColours": "null",
+      "renderCalls": "131",
+      "triangles": "955936",
+      "renderer": "three-skeletal",
+      "skeletalPlayers": "22",
+      "assistants": "2",
+      "assistantSource": "presentation",
+      "surroundings": "runoff-walkway-benches",
+      "goalDepth": "35",
+      "poseUpdates": "4",
+      "referee": "true",
+      "tick": "4",
+      "animations": "[{\"actor\":93691192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93695872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93700552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93705232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93709912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93714592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93719272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93723952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93728632,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93733312,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93794152,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93798832,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93803512,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93808192,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93812872,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93817552,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93822232,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93826912,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93831592,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93836272,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93840952,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":0,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":-1,\"kind\":\"movement\",\"clip\":\"movement/walk/000_accel\",\"time\":0.4285716756571576,\"speed\":1.9928479658991947,\"gaitPhase\":0.8928576775760025,\"runBlend\":0},{\"actor\":-2,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0},{\"actor\":93737992,\"kind\":\"movement\",\"clip\":\"movement/idle/000_idlelevel1\",\"time\":0.03000001609325409,\"speed\":0,\"gaitPhase\":0,\"runBlend\":0}]",
+      "ball": "[365,15,0.1]",
+      "skinnedMeshes": "125"
+    },
+    "cachedBenches": true,
+    "slow": {
+      "actor": 93686512,
+      "kind": "movement",
+      "clip": "movement/walk/000_accel",
+      "time": 0.2321556277579357,
+      "speed": 1.9999983369425618,
+      "gaitPhase": 0.4836575686396218,
+      "runBlend": 0
+    },
+    "fast": {
+      "actor": 93686512,
+      "kind": "movement",
+      "clip": "movement/sprint/000_idlelevel1",
+      "time": 0.440000828604387,
+      "speed": 13.999988358597932,
+      "gaitPhase": 0.9166684134149419,
+      "runBlend": 1
+    },
+    "pausedPhase": 0.9166684134149419,
+    "slideStart": {
+      "actor": 93686512,
+      "kind": "slide",
+      "clip": "sliding/sprint/000",
+      "time": 0,
+      "speed": 13.999998424507554,
+      "gaitPhase": 0.33333532961707646,
+      "runBlend": 1,
+      "pose": [
+        [
+          0.07114465579813459,
+          -0.4057599932411144,
+          0.0017836651712374008
+        ],
+        [
+          0.069016152304687,
+          -0.40425961825727214,
+          0.0009583102994452429
+        ],
+        [
+          0.06974927204497881,
+          -0.4016952513364354,
+          0.013040386529159289
+        ]
+      ]
+    },
+    "slideEnd": {
+      "actor": 93686512,
+      "kind": "slide",
+      "clip": "sliding/sprint/000",
+      "time": 0.5625,
+      "speed": 13.999999996094745,
+      "gaitPhase": 0.58333607822348,
+      "runBlend": 1,
+      "pose": [
+        [
+          0.10694275482123503,
+          -0.39671946849735024,
+          0.0012214978846174793
+        ],
+        [
+          0.10247110276344137,
+          -0.39812748203918025,
+          0.0010848897247526894
+        ],
+        [
+          0.10778127785819214,
+          -0.4066488611373615,
+          0.005349456142872804
+        ]
+      ]
+    },
+    "recovered": {
+      "actor": 93686512,
+      "kind": "movement",
+      "clip": "movement/idle/000_idlelevel1",
+      "time": 0.23250089585781097,
+      "speed": 0,
+      "gaitPhase": 0,
+      "runBlend": 0
+    },
+    "cycles": [
+      {
+        "name": "movement/sprint/000_idlelevel1",
+        "sourceDuration": 0.23999999463558197,
+        "cycleDuration": 0.47999998927116394,
+        "seam": 0
+      },
+      {
+        "name": "movement/walk/000_accel",
+        "sourceDuration": 0.23999999463558197,
+        "cycleDuration": 0.47999998927116394,
+        "seam": 0
+      }
+    ],
+    "cameraOnlyNoPoseChange": true,
+    "glError": 0,
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "pageErrors": []
+}

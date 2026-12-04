@@ -1,0 +1,48 @@
+{
+  "Status": "USER_REQUESTED_FINAL_STOP_SUMMARY_SAVED",
+  "GoalStatus": "paused_already_confirmed",
+  "FurtherAdditionalIncomeInvestigation": "DEFERRED_BY_USER_DO_NOT_RESUME_WITHOUT_NEW_REQUEST",
+  "Documents": [
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\09_FINANCES_REPUTATION_SPONSORS.md",
+      "Mirror": "J:\\FM08dev\\documentation\\09_FINANCES_REPUTATION_SPONSORS.md",
+      "SHA256": "de6d72f8103e2ee1d29b1c5a1fce496fa9effdf88174111c2f21b76c5bd3ed35",
+      "ByteIdentical": true
+    },
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\FOUR_FEATURES_PROGRESS_20261126.md",
+      "Mirror": "J:\\FM08dev\\documentation\\FOUR_FEATURES_PROGRESS_20261126.md",
+      "SHA256": "f9c275398441b0f2a9a149919e5923961b106a6c3e578a633d26ddd66af80c13",
+      "ByteIdentical": true
+    },
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\ENGINE_MAP.md",
+      "Mirror": "J:\\FM08dev\\documentation\\ENGINE_MAP.md",
+      "SHA256": "79ca7e5112b57fac7720fc02a1935073a201e07742750fb1d0c2dd342a29cb0a",
+      "ByteIdentical": true
+    },
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\SESSION_CHECKPOINT_20261126_FOUR_FEATURES_PAUSED.md",
+      "Mirror": "J:\\FM08dev\\documentation\\SESSION_CHECKPOINT_20261126_FOUR_FEATURES_PAUSED.md",
+      "SHA256": "628fe2348c5b76fb4973cde746b0e15eeb29b9ffa404de8edd2aa381aa2c136d",
+      "ByteIdentical": true
+    },
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\SESSION_CHECKPOINT_20261126_FINAL.md",
+      "Mirror": "J:\\FM08dev\\documentation\\SESSION_CHECKPOINT_20261126_FINAL.md",
+      "SHA256": "351237fdba8c138d46518f9ccc155a103410026195ed42780e50333f60d22815",
+      "ByteIdentical": true
+    },
+    {
+      "Canonical": "J:\\FM08dev\\FmLauncher\\documentation\\MATCH_ENGINE_AND_3D_RESEARCH.md",
+      "Mirror": "J:\\FM08dev\\documentation\\MATCH_ENGINE_AND_3D_RESEARCH.md",
+      "SHA256": "9fa82b05aebbed1c97075faf2e1fcfe6529a27dda302da110e0dbab30dacf9fa",
+      "ByteIdentical": true
+    }
+  ],
+  "Checkpoint": "J:\\FM08dev\\FmLauncher\\documentation\\SESSION_CHECKPOINT_20261126_FINAL.md",
+  "ResumeFileSHA256": "7ecbe7226aa022f229946218c398fe95d6e85ae05992692173e7c13c3782131f",
+  "RuntimeReadForThisHandoff": false,
+  "GameOrSaveOrDatabaseWrites": false,
+  "FurtherWorkStarted": false
+}

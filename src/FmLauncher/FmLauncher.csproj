@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
+    <StartupObject>FmLauncher.Program</StartupObject>
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <Nullable>enable</Nullable>
@@ -17,5 +18,67 @@
     <EmbeddedResource Include="PositionAttributeWeights.csv" />
     <None Update="FmLauncher.languages.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <InternalsVisibleTo Include="FmLauncher.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/capture_replay.py;../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/live_replay.py;../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/match_webgl.js;../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/viewer_ui.js;../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/match_skeletal.js;../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/replay_3d.html"
+             Link="MatchViewer/pkm_playback_29/%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/cmu-kicks.js"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/cmu-kicks.js"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/cmu-shot.json"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/cmu-shot.json"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/three/build/three.module.js"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/three/build/three.module.js"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/three/build/three.core.js"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/three/build/three.core.js"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/three/examples/jsm/loaders/GLTFLoader.js"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/three/examples/jsm/loaders/GLTFLoader.js"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/three/examples/jsm/utils/BufferGeometryUtils.js"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/three/examples/jsm/utils/BufferGeometryUtils.js"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/tpose_sculpted.glb"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/tpose_sculpted.glb"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/clips.glb"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/clips.glb"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/LICENSE"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/LICENSE"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/THIRD_PARTY_NOTICES.md"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/THIRD_PARTY_NOTICES.md"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/three/LICENSE"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/three/LICENSE"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_01.bvh"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_01.bvh"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_02.bvh"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_02.bvh"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_03.bvh"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_03.bvh"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_05.bvh"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_05.bvh"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_06.bvh"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/10_06.bvh"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/11_01.bvh"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/11_01.bvh"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/SOURCES.json"
+             Link="MatchViewer/pkm_playback_29/skeletal-contact-preview/assets/alternatives/cmu-soccer-kicks/SOURCES.json"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../data/research/MATCH_ENGINE_3D_20261123/commentary_event_inventory.json"
+             Link="MatchViewer/commentary_event_inventory.json"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

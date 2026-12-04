@@ -1,5 +1,22 @@
 # FM08 Extended: engine research documentation
 
+## Current additions — 18 November 2026
+
+The living [engine map](ENGINE_MAP.md) indexes confirmed functions, ABI/structures, evidence and remaining gaps. Updating this map and the relevant knowledge-base chapter is now part of every implementation, edit and investigation. The existing dated chapters and their evidence remain preserved.
+
+- [15. Separate UEFA companion files](15_UEFA_COMPANION_SAVE_20261117.md): selected external storage and native save/load observations.
+- [16. Typed UEFA state and pre-save gate](16_UEFA_TYPED_STATE_AND_SAVE_GATE_20261118.md): five concrete state families, atomic publication and save sessions (81 combined checks), and private gate (13 actual x86 fixture cases). Integrated native handshake, restore and modern competition gameplay are still pending.
+- [17. Native UEFA integration](17_UEFA_NATIVE_INTEGRATION_20261118.md): draw DLL (34 native checks), X40 Conference record (SI PASS), native bindings and remaining gameplay work.
+- Current protected launcher package: R23; accepted database: X38. X39 remains a separate candidate. This UEFA work does not change those binaries/databases.
+- New selected OpenFM reference: `reference/OpenFM2007_20261117`, commit prefix `3b52c1a`. The older commit cited in the historical snapshot below is retained for provenance.
+
+- [18. England work permits](18_ENGLAND_WORK_PERMITS_20261118.md): rule predicates, actual permit state and domestic-transfer design; STATIC only.
+- [19. Player knowledge and national pools](19_PLAYER_KNOWLEDGE_NATIONAL_POOLS_20261118.md): discovery gates, candidate indexes, editable pool and additive refresh design; STATIC only.
+- [20. AI transfer discovery and interest](20_AI_TRANSFER_DISCOVERY_AND_INTEREST_20261118.md): recognition, suitability, offers and interest registry; STATIC only.
+- 18November21:05: paired TEST_X44(classic<-X39) / TEST_X44EXT(enhanced<-X43) Kevin patch Native PASS, SI/new-career pending. Annual qualifier source components tested outside FM; no connected multi-season build yet. See chapters02/17 and ENGINE_MAP for current evidence.
+
+## Historical snapshot — 14 November 2026
+
 English knowledge base, consolidated on 14 November 2026. Thirteen topic chapters,46 registered issues/corrections and81 pinned source files;194 source/report inventory rows. This folder covers the research recorded in this workspace: FM08 engine behaviour, native database formats, launcher integrations, failures and corrections, and the pinned OpenFM2007 reference.
 
 Start with the topic matching your task. Each chapter links its evidence through [SOURCES.md](SOURCES.md). The source manifest preserves paths and SHA256 values; the research inventory also lists historical material that has not been promoted to a current conclusion. This is a synthesis of existing evidence, not a fresh execution of every historical experiment or a reconstruction of all engine functions.
@@ -38,3 +55,6 @@ Additional indexes: [sources](SOURCES.md), [research inventory](RESEARCH_INVENTO
 `STATIC` means the code path was traced, not played. `RUNTIME` means a particular state was observed. `NATIVE` means output files passed technical checks. `SI`, `NEW_CAREER` and `SEASON` are independent acceptance dimensions. `DESIGN` and `UNKNOWN` are not implemented features.
 
 A later correction overrides an older assertion only within the stated scope. Keep the old report for provenance. In particular, read the CA normalizer correction, the personality-order correction, and the save-completion warning before reusing old notes.
+
+
+19 November 2026: [21. Incremental transfer updates](21_INCREMENTAL_TRANSFER_UPDATES_20261119.md) records the local Transfermarkt SDK source probe, offline delta prototype, complete-versus-net change distinction and separate CLASSIC/EXT import requirements. No new FM engine behavior is claimed.

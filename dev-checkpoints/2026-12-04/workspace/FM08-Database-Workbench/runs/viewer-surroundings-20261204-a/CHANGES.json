@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "J:\\FM08dev\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\MatchViewer\\pkm_playback_29\\match_webgl.js",
+      "before": "2b07b30b05a70934edfe85d74db2496df867a4f40b7cc414e25cb7a06cc5791b",
+      "after": "ad350ea8f689ee6db93996afc4fa8fcfacc9b3c3ca1e6ec6920e999b0b42d8b4"
+    },
+    {
+      "path": "J:\\FM08dev\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\MatchViewer\\pkm_playback_29\\match_skeletal.js",
+      "before": "f8774969b2916f66b1bf4604eea733b1fd3e3ddbe1eb637ba00c64a8c591204c",
+      "after": "3a06fd22a47d5783d6636691a8d2b564e292d444aea29da5efa76b718b95d2da"
+    },
+    {
+      "path": "J:\\FM08dev\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\match_webgl.js",
+      "before": "90536a33312c550ca771e3056711defc9301207b6034b4cd7880d0dfce51a9f4",
+      "after": "65279090107a0b8d384a586c8472b97da78edbe149982e60d7c52f1ea1d7bc52"
+    },
+    {
+      "path": "J:\\FM08dev\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\match_skeletal.js",
+      "before": "22bdc415ddcc7925eb3db9cf8b24294d61468d29a786dd08b3392970a591c126",
+      "after": "79bcd592377778aff4b519d7750ee22f81142b3d5117eb84ab330276b98178bf"
+    }
+  ],
+  "basePackageUnchanged": true
+}

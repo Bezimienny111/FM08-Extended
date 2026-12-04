@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "status": "USER_APPROVED_REQUIREMENTS_NOT_RUNTIME_IMPLEMENTATION",
+  "decision_date": "2026-11-30",
+  "scope": "CLOSED_SUPERLEAGUE_PILOT",
+  "substitutions": {
+    "source": "UEFA_CHAMPIONS_LEAGUE_2026_27_ARTICLES_55_56",
+    "normal_time": 5,
+    "bench": 12,
+    "normal_time_stoppages": 3,
+    "half_time_consumes_stoppage": false,
+    "league_extra_time": false,
+    "future_cup_extra_substitution": 1,
+    "future_cup_extra_stoppage": 1,
+    "future_cup_extra_time_not_enabled_in_pilot": true,
+    "native_getter_override_available": true,
+    "stoppage_enforcement_in_fm08": "NOT_IMPLEMENTED_REQUIRES_SCOPED_HUMAN_AND_AI_ADAPTER",
+    "stock_three_from_seven_is_not_the_approved_rule": true
+  },
+  "lineup_nationality_limit": null,
+  "lineup_nationality_limit_enabled": false,
+  "preserve_club_and_player_nationalities": true,
+  "financial_requirements": {
+    "win_draw_per_match_bonus_gbp": 0,
+    "tv_scale": "CONTEMPORARY_REAL_PREMIER_LEAGUE_GBP",
+    "zero_tv_proposal_rejected": true,
+    "allocation_formula": "USER_APPROVED_V1",
+    "native_credit_currency_conversion": "PENDING_NOT_ASSUMED",
+    "sponsor_agreements": "PRESERVE",
+    "approved_model": "config/superleague_tv_approved_20261130.json",
+    "approved_model_sha256": "b422ad2b04e78088df84b96eeee7c30f1201b2ed7b68c49514866b97ffa12bb6"
+  },
+  "official_sources": [
+    "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-55-Match-sheet-Online",
+    "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-56-Player-replacements-and-substitutions-Online"
+  ],
+  "user_decisions": [
+    "od razu zr\u00f3b limit taki jak jest w dzisiejszej lidze mistw\u00f3w",
+    "Tak \u2014 bez limitu narodowo\u015bci",
+    "od razu ustal kwoty - bez premii za mecz, ale wyp\u0142aty TV jak w lidze angielskiej",
+    "Wsp\u00f3\u0142czesne rzeczywiste kwoty Premier League"
+  ]
+}

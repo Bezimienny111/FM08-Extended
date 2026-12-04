@@ -17,6 +17,13 @@ internal static class Program
         Application.ThreadException += (_, args) =>
             MessageBox.Show(localizer.Text("UnexpectedError", args.Exception.Message),
                 localizer.Text("ErrorTitle"), MessageBoxButtons.OK, MessageBoxIcon.Error);
-        Application.Run(new MainForm(AppContext.BaseDirectory, localizer, DisplayService.Detect));
+        UefaLauncherPackage? uefaPackage;
+        try { uefaPackage = UefaLauncherPackage.ReadOptional(AppContext.BaseDirectory); }
+        catch (LauncherException error)
+        {
+            MessageBox.Show(localizer.Error(error), localizer.Text("ErrorTitle"), MessageBoxButtons.OK, MessageBoxIcon.Error);
+            return;
+        }
+        Application.Run(new MainForm(AppContext.BaseDirectory, localizer, DisplayService.Detect, uefaPackage));
     }
 }

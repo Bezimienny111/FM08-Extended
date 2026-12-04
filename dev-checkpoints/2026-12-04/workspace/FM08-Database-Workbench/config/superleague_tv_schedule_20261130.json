@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "status": "USER_APPROVED_12_EQUAL_INSTALLMENTS_AND_FINAL_MERIT_NOT_NATIVE_CREDITS",
+  "decision_date": "2026-11-30",
+  "user_reply": "12 rat części równej; premia za miejsce na koniec (zalecane)",
+  "approved_annual_model": "config/superleague_tv_approved_20261130.json",
+  "approved_annual_model_sha256": "b422ad2b04e78088df84b96eeee7c30f1201b2ed7b68c49514866b97ffa12bb6",
+  "equal_installments": 12,
+  "season_start_month": 7,
+  "installment_day": 1,
+  "date_convention": "Project implementation convention: July1 through June1; final June installment precedes Scottish June20 reset",
+  "rounding": "Integer GBP; remainder GBP1 to earliest installments; preserve annual total exactly",
+  "merit": "Once after verified completed final standings; never current or predicted standings",
+  "pre_start": "Earlier simulated season obligations must be accounted for; missing bootstrap/receipt proof blocks credits, not automatic arrears repayment",
+  "native_currency_conversion": "PENDING",
+  "credit_receipts_and_atomicity": "PENDING_NATIVE_ADAPTER",
+  "runtime_ready": false
+}

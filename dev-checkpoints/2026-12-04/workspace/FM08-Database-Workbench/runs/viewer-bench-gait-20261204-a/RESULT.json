@@ -1,0 +1,16 @@
+{
+  "status": "IMPLEMENTED_CHECKS_PASS_LIVE_R2_OPEN_USER_MOVEMENT_REVIEW_PENDING",
+  "checks": "CHECKS.json",
+  "fmPid": 9548,
+  "viewerPid": 13452,
+  "browserWindow": 592902,
+  "benchLiveCounts": [
+    5,
+    10
+  ],
+  "noNames": true,
+  "gait": "distance-driven, closed mirrored cycles, idle/walk/run mix",
+  "slides": "native900 visual signal, non-looping clip and recovery",
+  "oldStandaloneViewerStopped": 11644,
+  "activeLauncherPackageUnchanged": true
+}

@@ -1,0 +1,2685 @@
+{
+  "date": "2026-12-04",
+  "kind": "source checkpoint, not a release",
+  "files": [
+    {
+      "source": "AGENTS.md",
+      "backup": "workspace\\AGENTS.md",
+      "bytes": 305965,
+      "sha256": "0689dd910d4ac1aaa8ef83626e0bbfe81456144f84b4d170497535c2e2f92bb4"
+    },
+    {
+      "source": "wznowienie.md",
+      "backup": "workspace\\wznowienie.md",
+      "bytes": 612388,
+      "sha256": "5012c47d22faecaeb30967b5f8d0a04c8da12bdb4bda098a1f2ae68aba91257a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\ability_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\ability_fixture.py",
+      "bytes": 1408,
+      "sha256": "5aa409a820d9e6ac1d6c0af5ee6c806973c9f0233d8a6fc8bf3627cf4f57e38a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\batch_execute.py",
+      "backup": "workspace\\FM08-Database-Workbench\\batch_execute.py",
+      "bytes": 2623,
+      "sha256": "f803c93e9f02ea3d782256141c21b7ccd0a443db1610a8cc23c073482552876a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\batch_plan.py",
+      "backup": "workspace\\FM08-Database-Workbench\\batch_plan.py",
+      "bytes": 19614,
+      "sha256": "864b8f86d6b66eeaa63835668977cd7146273d1870450380f0ef9a89f4f6c2d8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\club_names.py",
+      "backup": "workspace\\FM08-Database-Workbench\\club_names.py",
+      "bytes": 12590,
+      "sha256": "e3cffdb21e9c621aeab2f71d626af4ba9b689fd27009d001515d61c6253b6b91"
+    },
+    {
+      "source": "FM08-Database-Workbench\\club_overview.py",
+      "backup": "workspace\\FM08-Database-Workbench\\club_overview.py",
+      "bytes": 5877,
+      "sha256": "9ded73c26f8ccadf64f1f99979aec607f7f0911edb5f95db33f238203739ead1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\club_team_source.py",
+      "backup": "workspace\\FM08-Database-Workbench\\club_team_source.py",
+      "bytes": 8668,
+      "sha256": "60059f41e05df059750ee70d677a0ee615ef20c57638aab77923946b8a2cc8f6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\competition_inventory.py",
+      "backup": "workspace\\FM08-Database-Workbench\\competition_inventory.py",
+      "bytes": 6630,
+      "sha256": "78e68d8e4f7753b8459cd13cdebf66b51de11ee4f404f97ae2d537e2a5d694f1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\consumer_closure.py",
+      "backup": "workspace\\FM08-Database-Workbench\\consumer_closure.py",
+      "bytes": 6900,
+      "sha256": "7d7e94515f68b2e4a21c1061c1f77660f495eeda0399df798e1e4faca2d5f50f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_assets.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_assets.py",
+      "bytes": 6822,
+      "sha256": "d1456799ad318f7f1a6ea4dfe0d89e2deb3a7084c8c5b4d7b6174c4f3a86869e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_audit.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_audit.py",
+      "bytes": 10808,
+      "sha256": "d681d9e250cb2e0f235ad12dc6470390a6baab8f9de8d326b741bdc95173387e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_binding.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_binding.py",
+      "bytes": 6883,
+      "sha256": "f338f6bdf1da69deed4e93925dda0c6d4e629a4681018fdcd69f48b63c0461f9"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_bundle.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_bundle.py",
+      "bytes": 12457,
+      "sha256": "9a574b41adb3e3dc43a7f27936f780a005562e69fd85c680733ee23f9f716641"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_catalog.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_catalog.py",
+      "bytes": 3631,
+      "sha256": "2b630457da72a4f44992f68e4d4350ba6fc470b285996d3218f86ccd4514ba0d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_database.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_database.py",
+      "bytes": 11617,
+      "sha256": "8a1affcc0b033615d1ed8dfc46d6aa086660ee5fe4a6d2e4f6e461cb599932a1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_finalize.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_finalize.py",
+      "bytes": 15502,
+      "sha256": "151808ee7f39c4d3e673a17ab120362614a2b79bbb8892d164db2c38ea4b62f3"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_language.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_language.py",
+      "bytes": 6539,
+      "sha256": "c44f33b80577f7cfc252382e03c6e25ab4c7106f8681f444848da13868fd905b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_native.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_native.py",
+      "bytes": 5264,
+      "sha256": "d644fab37520fa0ef10f0c332474da581cf9bbb482db5577f8463d8242cb21a4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_package.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_package.py",
+      "bytes": 11260,
+      "sha256": "ee6eb9a81f1f9b9e710e02e19591aef76e3d3894121dff529d334f1a0489a3c6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_plan.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_plan.py",
+      "bytes": 6979,
+      "sha256": "ead6483ffb0ec5af47d26b9cff1988b9c8a5c70798e7af35f4f7f1f2bea9bdd8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_probe.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_probe.py",
+      "bytes": 4849,
+      "sha256": "da68641bab32a9d0ab1935dda089c62f08339cee731405ac57f9312898ae562f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\conversion_stage.py",
+      "backup": "workspace\\FM08-Database-Workbench\\conversion_stage.py",
+      "bytes": 8637,
+      "sha256": "3bf6cee67f0f53b87fd69fea5bf3fa29aa1d746f4686f60ea9a7509dae8665aa"
+    },
+    {
+      "source": "FM08-Database-Workbench\\database_inspect.py",
+      "backup": "workspace\\FM08-Database-Workbench\\database_inspect.py",
+      "bytes": 7194,
+      "sha256": "89f669eb8644564181e7c99ebd00b5661d966a67a2d9358615e0b0a50738f6ec"
+    },
+    {
+      "source": "FM08-Database-Workbench\\domestic_refs.py",
+      "backup": "workspace\\FM08-Database-Workbench\\domestic_refs.py",
+      "bytes": 5042,
+      "sha256": "544d45a520e8b1213c9bcaa15b3bcd29f9c3b0acf1333dc6cdb670ac25c97d8a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\duplicate_decisions.py",
+      "backup": "workspace\\FM08-Database-Workbench\\duplicate_decisions.py",
+      "bytes": 7910,
+      "sha256": "5dbbb4d5d0aa3314b0ba444ffa0b84b5123af1192f9e906b35f799556a5391b2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\efa_override.py",
+      "backup": "workspace\\FM08-Database-Workbench\\efa_override.py",
+      "bytes": 6629,
+      "sha256": "c56884ec77524213b03a70d5bb1beae1efcf837309db473520ac0e422f52c635"
+    },
+    {
+      "source": "FM08-Database-Workbench\\era_consumer.py",
+      "backup": "workspace\\FM08-Database-Workbench\\era_consumer.py",
+      "bytes": 6720,
+      "sha256": "538e9b738e04bb6975b105a871452de12b3a9fc2b29d2ba5f91470ccdfa41b0d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\ext_profile.py",
+      "backup": "workspace\\FM08-Database-Workbench\\ext_profile.py",
+      "bytes": 16345,
+      "sha256": "d715593de1477b2ee8c64e2537bd78f051413f8cf4617bd47b232c6783a19306"
+    },
+    {
+      "source": "FM08-Database-Workbench\\family_team_tail.py",
+      "backup": "workspace\\FM08-Database-Workbench\\family_team_tail.py",
+      "bytes": 2084,
+      "sha256": "785b0be52288755126c11599f28d6a7c020ca3419f8bed0714f4d197dc986c4a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\history_receipts.py",
+      "backup": "workspace\\FM08-Database-Workbench\\history_receipts.py",
+      "bytes": 6453,
+      "sha256": "6cfbb94ee6ba2095c28cc935aa23b4ba5f7904ce57f9a280caf8ea8a6e972cb8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\identity_registry.py",
+      "backup": "workspace\\FM08-Database-Workbench\\identity_registry.py",
+      "bytes": 8789,
+      "sha256": "28f07a579e2ea74f5eab342545e1a6cafeb2492c0c51ed71cc9163b600e7bf94"
+    },
+    {
+      "source": "FM08-Database-Workbench\\loan_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\loan_fixture.py",
+      "bytes": 5757,
+      "sha256": "b20e3dc38cff512051d6194c3646f978085fa49712fccdb8881efffe01bf85fc"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed_profile_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\managed_profile_checks.py",
+      "bytes": 3768,
+      "sha256": "ebb358546b982cf4a99df1869a72efc3d3ae47e6d30cb81ab5b125c5ce62d782"
+    },
+    {
+      "source": "FM08-Database-Workbench\\manager_delta.py",
+      "backup": "workspace\\FM08-Database-Workbench\\manager_delta.py",
+      "bytes": 9465,
+      "sha256": "d6f7eabe02400c56294e14db98300399f27169faebbf1ff99b607b5cdc10c7ee"
+    },
+    {
+      "source": "FM08-Database-Workbench\\manager_execute.py",
+      "backup": "workspace\\FM08-Database-Workbench\\manager_execute.py",
+      "bytes": 2391,
+      "sha256": "42ed3b7e9f26ee38ce9625b5b9073b0c8ee0f58b0abe35dfb55e62d114da7618"
+    },
+    {
+      "source": "FM08-Database-Workbench\\manager_names.py",
+      "backup": "workspace\\FM08-Database-Workbench\\manager_names.py",
+      "bytes": 3813,
+      "sha256": "3d724fe06aa760d2a79ee3b533b67e828c65385a4ae739e6f15644291eb6355f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\manager_plan.py",
+      "backup": "workspace\\FM08-Database-Workbench\\manager_plan.py",
+      "bytes": 14800,
+      "sha256": "ce357d9ebfdd03d14750235d909de8bf2ddb0c831082f0877ff1dbdab95e0126"
+    },
+    {
+      "source": "FM08-Database-Workbench\\manager_snapshot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\manager_snapshot.py",
+      "bytes": 8157,
+      "sha256": "10c01f038db7e6f21b5b66ef78ca3f1d14d421b95bfcfe60670f2d05b44da3bc"
+    },
+    {
+      "source": "FM08-Database-Workbench\\movement_compound.py",
+      "backup": "workspace\\FM08-Database-Workbench\\movement_compound.py",
+      "bytes": 6429,
+      "sha256": "de50bea3f684042227faf1b382f5e01e40176af3e9e1c5a57a20ca3bbe569da3"
+    },
+    {
+      "source": "FM08-Database-Workbench\\movement_timeline.py",
+      "backup": "workspace\\FM08-Database-Workbench\\movement_timeline.py",
+      "bytes": 21941,
+      "sha256": "bdebe5c1ce28e752ddbb5d1472259c2bd9d04dfe9910bdcd6302c3cacf7add19"
+    },
+    {
+      "source": "FM08-Database-Workbench\\name_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\name_fixture.py",
+      "bytes": 9001,
+      "sha256": "7d84dcb5d1f76ec740ea552187121d9c98548759cdee4f7e2e8f90a1bc8c8608"
+    },
+    {
+      "source": "FM08-Database-Workbench\\name_snapshot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\name_snapshot.py",
+      "bytes": 8059,
+      "sha256": "0a11f75fea666c4939e3bcf8c4af03afdadc4818232619b31ad11eaa36621fc6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\nation_export.py",
+      "backup": "workspace\\FM08-Database-Workbench\\nation_export.py",
+      "bytes": 3139,
+      "sha256": "092f95561085609c4143daf64dc241f1c79cedd319a579327990ff853bd9fff1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native_export.py",
+      "backup": "workspace\\FM08-Database-Workbench\\native_export.py",
+      "bytes": 8772,
+      "sha256": "a5b9c3a92f20376f1cf131273cec7d1cb59567076c974eb52b490ad389036dfa"
+    },
+    {
+      "source": "FM08-Database-Workbench\\OPERATOR_RULES.md",
+      "backup": "workspace\\FM08-Database-Workbench\\OPERATOR_RULES.md",
+      "bytes": 85698,
+      "sha256": "c160b236886ca58062dd157def1f2b2ea753ac0de371a8a91eff6535dcd4fc06"
+    },
+    {
+      "source": "FM08-Database-Workbench\\pilot_candidates.py",
+      "backup": "workspace\\FM08-Database-Workbench\\pilot_candidates.py",
+      "bytes": 8250,
+      "sha256": "22c43c4c7db9976642ffe8f186739d01170afa28031386a956a8e2d84de12742"
+    },
+    {
+      "source": "FM08-Database-Workbench\\PLAN_STATUS.md",
+      "backup": "workspace\\FM08-Database-Workbench\\PLAN_STATUS.md",
+      "bytes": 4314,
+      "sha256": "767ffe613a889a875d8b49c4712348be60d4c0cbf2023126b7afe4e99960cb93"
+    },
+    {
+      "source": "FM08-Database-Workbench\\player_index.py",
+      "backup": "workspace\\FM08-Database-Workbench\\player_index.py",
+      "bytes": 5412,
+      "sha256": "068c3ba9c60fdef9d0b0a44a7d3359a14420e48df8f60afd05ad054fdae0ec71"
+    },
+    {
+      "source": "FM08-Database-Workbench\\queue_view.py",
+      "backup": "workspace\\FM08-Database-Workbench\\queue_view.py",
+      "bytes": 8606,
+      "sha256": "23ac20e7d2c8b76163b997133847bbf19dba4cafffc1b202b7caf68f0317a927"
+    },
+    {
+      "source": "FM08-Database-Workbench\\README.md",
+      "backup": "workspace\\FM08-Database-Workbench\\README.md",
+      "bytes": 130685,
+      "sha256": "bf650e7afad307c1eb2a3e2c7bb8b670ecb539fe63f2835066d7fb4f34a20810"
+    },
+    {
+      "source": "FM08-Database-Workbench\\relation_index.py",
+      "backup": "workspace\\FM08-Database-Workbench\\relation_index.py",
+      "bytes": 5632,
+      "sha256": "1ebf317e6241d1ad0ab9ed20b59274f996a5ee591f0a1cde93cc9b78c82b2b69"
+    },
+    {
+      "source": "FM08-Database-Workbench\\relation_snapshot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\relation_snapshot.py",
+      "bytes": 7201,
+      "sha256": "cdb4c5c146dc2abc702e3904b0a4fc82c524f02d27b2472c0ee2aca20f0aa601"
+    },
+    {
+      "source": "FM08-Database-Workbench\\release_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\release_fixture.py",
+      "bytes": 2229,
+      "sha256": "46ce21819ae30f98b7fb8734f5e1db71624a7ca82269a7c448afbeb394b15623"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_accepted_chains.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_accepted_chains.py",
+      "bytes": 2792,
+      "sha256": "d44ece366aba89c3b065673ffe8baebddcb74326402db4cf2141efc1789fb312"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_all_publication_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_all_publication_checks.py",
+      "bytes": 5405,
+      "sha256": "55f86456b61f9cd561a3ccd9fb6558d01a9758b1b7c380597b70f4171a289700"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_annual_adjustment_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_annual_adjustment_checks.py",
+      "bytes": 7821,
+      "sha256": "c1fed8fec194a196a914c6b401ab52122e0deb710360b33f1b5b482ef4b68b9c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_annual_count_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_annual_count_checks.py",
+      "bytes": 4721,
+      "sha256": "2d8bbe2ed866b9986d8fac3a9d26670db3106a569418cc340787231fa9e86fb7"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_historical_count_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_historical_count_checks.py",
+      "bytes": 6147,
+      "sha256": "4be5ef7fc3b2420075354c2300d6976569eea76062e73c979d427712977d2ab5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_league_gate_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_league_gate_checks.py",
+      "bytes": 4257,
+      "sha256": "25255d2ff62f6b22625869defaef3af4cca1868f8194141f999ed4f4afff9142"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_match_input_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_match_input_checks.py",
+      "bytes": 4922,
+      "sha256": "37229006d0e70512f301fb949d2a1f789b30007af9e221623d5b36aae99a2888"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_match_input_document_20261202.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_match_input_document_20261202.py",
+      "bytes": 4267,
+      "sha256": "626193633a034eaec655304ec7256e4d482d270f73ab86a18ab1e23dc488af8e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_observer_build.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_observer_build.py",
+      "bytes": 6231,
+      "sha256": "28b77272c9e92fa6213731091973ef76eb901529ef9126497e303b25b10e1e67"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_observer_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_observer_checks.py",
+      "bytes": 3367,
+      "sha256": "2b0887f826469852b80a6146dc91ccc29f91a38d49d9c5943d80fd7420868645"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_observer_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_observer_read.py",
+      "bytes": 4877,
+      "sha256": "21514c34c170c0df1729e44729482ec34d0801fbcb3e75faa2d191f315887e19"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_phase_publication_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_phase_publication_checks.py",
+      "bytes": 6273,
+      "sha256": "c60e0b090859d2436408b6229131d7523b8317ff957279bc64783fbeedf13039"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_query_trace_cold_g.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_query_trace_cold_g.py",
+      "bytes": 7835,
+      "sha256": "dceb644e67cde2abdcb506d1f04c707732e52c5a7e6bb60b5936adfa5c4e9562"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rank_archive_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rank_archive_checks.py",
+      "bytes": 5259,
+      "sha256": "0aec4baf75414ca6ffcfb5ed21feacdcb7104b3d98a8fbf6d495607c93a2670e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rank_gate_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rank_gate_checks.py",
+      "bytes": 5632,
+      "sha256": "14a05b78e503c74acf52427bff74ce3c5147357acd4dcba073cad6383fe7bb37"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rank_parser_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rank_parser_checks.py",
+      "bytes": 6684,
+      "sha256": "6b7f9f8c08056f62686c2998724dae20960b6b3a8cad2f68adb40663b7d0a4c0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_annual_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_annual_read.py",
+      "bytes": 8939,
+      "sha256": "d00fa44b1a286b486d875a9b6102aec64ebeac274d767ab69d863d421f8892ed"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_annual_save_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_annual_save_read.py",
+      "bytes": 7600,
+      "sha256": "1c8f0d32f2ad81cf6f52422df680b14b750414dc21588a353e7e17f36e4fa8c2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_book_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_book_checks.py",
+      "bytes": 4676,
+      "sha256": "a2750673d79dc82231df0f7d5997d371749cbc4c2143d59e0aeae469049d4f30"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_bootstrap_build.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_bootstrap_build.py",
+      "bytes": 4162,
+      "sha256": "54f76d6a5d9896686bdd7423d665fc3eff6fbb7ef9e959b9413fcf012a6f0f8d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_bootstrap_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_bootstrap_checks.py",
+      "bytes": 4183,
+      "sha256": "756db6f499cfd20558bd24cef95af706b2b8a985158239f72fcee3e55ea1aa33"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_bootstrap_fix.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_bootstrap_fix.py",
+      "bytes": 7037,
+      "sha256": "4d914abb16697ac051aa31515b23e0ebd50826e8c6299e1de5d2a19a6f491c37"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_byte_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_byte_checks.py",
+      "bytes": 5939,
+      "sha256": "7d0dd9701404846fd2eac98cc222d4125ce1ada653b2b9bdc232edb372543719"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_byte_delivery.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_byte_delivery.py",
+      "bytes": 7316,
+      "sha256": "94c5403dea24021cc8d418954d785ed3fe2773578e0994791136324262b81f13"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_byte_regressions.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_byte_regressions.py",
+      "bytes": 4689,
+      "sha256": "9c96c1d5066e2955049a026b9fdadcc2e311660b563e1abf750441c3a42f8cba"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_cache_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_cache_checks.py",
+      "bytes": 6318,
+      "sha256": "18f0ac3982bb4901c8e32681b866c2ff2e3ee418344d119aabea0ea93a4296a3"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_cold_start_fix.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_cold_start_fix.py",
+      "bytes": 5928,
+      "sha256": "da7d6fec7492c5688632b28cd03142a1a1f5c9834a4bc8248286ae25da401f5c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_constructor_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_constructor_checks.py",
+      "bytes": 5297,
+      "sha256": "a11d9304f1f7affc3223eb37438618ec074212b53e30fc33b9d8b9324a5221a1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_dispatch_delivery.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_dispatch_delivery.py",
+      "bytes": 7467,
+      "sha256": "eef0d0d0e7a84046f067f7f59a9398c20b479d35dd957cc2d0d4ca5de24b7db7"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_finals_save_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_finals_save_read.py",
+      "bytes": 7148,
+      "sha256": "a2f84286619ad59ff23ddfb7c4aa3e37aceb7e76fa888d1fc9227b281e62cc06"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_first_reload_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_first_reload_read.py",
+      "bytes": 7511,
+      "sha256": "b8a33c405c80b17199de15a851892266d46adf7628ac136c3b2461b19ad3f2d4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_full_pair_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_full_pair_checks.py",
+      "bytes": 4585,
+      "sha256": "b8984fb9f11c1ed8523dc6a2a204a9def31168df4ec4043f6c624b8f9630c253"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_gate_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_gate_checks.py",
+      "bytes": 6834,
+      "sha256": "d1f6704e35927568db7d6a0b8d08a06c6c0baa82187078de5505245eb850e9ed"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_gate_delivery.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_gate_delivery.py",
+      "bytes": 7522,
+      "sha256": "3144819f5fc6919fff90116621986fc9da16d6c2514b4445d9b7e61d05f3d2c2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_hookup_build.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_hookup_build.py",
+      "bytes": 11016,
+      "sha256": "b5a2dc75595f5ec7574a8576e59f0314ca6a0974599a1bba0b682fdd4195e181"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_initial_q1_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_initial_q1_read.py",
+      "bytes": 8382,
+      "sha256": "0204587248ab45370d060603653950662a2aceff91dc4f278858fdf5a2576289"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_initial_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_initial_read.py",
+      "bytes": 8492,
+      "sha256": "015ca3e1d61b4e3fe4e084757c2d31b5b13bc9e7f1bf4a5fdc97655afd7adc27"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_initial_save_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_initial_save_read.py",
+      "bytes": 7424,
+      "sha256": "848ff4e05bc3670c23af1531d2d291c274820f3fc0fff160318eeeb626a70b14"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_install_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_install_checks.py",
+      "bytes": 5248,
+      "sha256": "05ebbb036f34291185db82193b95c7b7f0a2840766f1555528d2b73dd0d55493"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_j_history_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_j_history_checks.py",
+      "bytes": 4895,
+      "sha256": "bb6c1ddf17284e02a951fdff5efdfd67932d0905a5604887e3a8b787d552c1b1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_live_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_live_read.py",
+      "bytes": 8482,
+      "sha256": "592ae9266f4c92310f6d3fc12e7ea32f6e86e48ab9c379b7fd4eb4d7013fe9a0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_load_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_load_checks.py",
+      "bytes": 8432,
+      "sha256": "341d4cf5b3bd0a0c154c3a7c283d67d49f12755e855d16735b262419b3ecb0cf"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_load_delivery.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_load_delivery.py",
+      "bytes": 7809,
+      "sha256": "aca4099bb1d82e0d42c37bf9b19c287d7b05cc811a5ae2bd7ba37ae70a7cb831"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_native_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_native_checks.py",
+      "bytes": 4027,
+      "sha256": "b7ee0cda92cd04c3f770c70f735dae61dffaaee09c3af6a72e8cd439a30f07f3"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_owner_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_owner_checks.py",
+      "bytes": 4595,
+      "sha256": "9a3a3187d95cf5bea315442c857c61e4182dac404889a9fe5057a5fbe93b484c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_package.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_package.py",
+      "bytes": 6972,
+      "sha256": "785cb797e861cc7f2b6b5219ffa0e675d724e385030c0ddedaf07f644f325095"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_plan_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_plan_checks.py",
+      "bytes": 2863,
+      "sha256": "4cf884aa7d7168d35b6ee235e70b3659590a783723124aad1addd35f29ce46d8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_progress_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_progress_read.py",
+      "bytes": 7230,
+      "sha256": "7e5707c1e02d62a5e65cafedcb5ede9ebf0ec608a882a4aae7b699f47ab3e5fa"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_qualifiers_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_qualifiers_read.py",
+      "bytes": 10802,
+      "sha256": "0c56828dde2ff82f532680a0063cb4d14f731ab3c3659fac912ad8ae0012e7d6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_query_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_query_checks.py",
+      "bytes": 3869,
+      "sha256": "bfdeb09bc69cddeee6338f1bdc54ff5d84ff0ebfe97c842e85ef8c99fbc20033"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_ready_checkpoint_20261203.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_ready_checkpoint_20261203.py",
+      "bytes": 8865,
+      "sha256": "43cd7cd65fea9a260e0496f3e0d5041712f95c3a9fb1cdcc953965233311a72d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_reload_c_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_reload_c_read.py",
+      "bytes": 8417,
+      "sha256": "ee2d8547c087d1806b137f256708b8f01bdd45f18a005ce8d433ecc57ee78dbf"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_reload_d_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_reload_d_read.py",
+      "bytes": 5266,
+      "sha256": "415382fccbd204e6f33f40f08dfbea3b5ef34963f901f165f9f1f157b7294dec"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_reload_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_reload_read.py",
+      "bytes": 4187,
+      "sha256": "c767c67fdea14e073f16125b3105ef6c814829d0eaf462c0cce4d1b15196ef5d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_save_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_save_read.py",
+      "bytes": 7076,
+      "sha256": "f122e9115525d22e63fec2758212c7263e1e15baf72511119de07e48de96fdae"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_scope_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_scope_checks.py",
+      "bytes": 6686,
+      "sha256": "c59ca7a82f8401a2d5a6a93b478c454f194cff81a815033c49095c3592560dc8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_scope_delivery.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_scope_delivery.py",
+      "bytes": 7144,
+      "sha256": "e428d6ba0e76a41f91e5b4deda8ea5a1ca71a247cd9bfd2cfd94d729d78273d2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_session_save_20261203.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_session_save_20261203.py",
+      "bytes": 10163,
+      "sha256": "8e8af5cb5e04794f607c047b37a8f0d666a58b9b5569a431724b468386bb03f5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_startup_hold_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_startup_hold_read.py",
+      "bytes": 5902,
+      "sha256": "21118c3369b75818cffa1c56decb2eeb4c5c40c1c5f0f936c222a721f5e7ef9d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_template_fix.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_template_fix.py",
+      "bytes": 4748,
+      "sha256": "7a19c63d2b40f21cce4e7857a1a8d002445bdc94baf8127acfe5e38719088c66"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_trace_build.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_trace_build.py",
+      "bytes": 6940,
+      "sha256": "a9b4107add2cbcaefa4bcdac1a6e8d2bf12eb4661f19004f1a880c9acbec17ce"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_trace_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_trace_checks.py",
+      "bytes": 4989,
+      "sha256": "b9bfb5b2dcabb028722c203f73fc2f48cd35e27b11f83a5e89419fddf501ce55"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_trace_decode.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_trace_decode.py",
+      "bytes": 6376,
+      "sha256": "66f99f884554b1cb231bb1cf571cd1a52391436d114b9beb270124903f6fc702"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_trace_install_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_trace_install_checks.py",
+      "bytes": 2888,
+      "sha256": "0bd08bfe8cc9be4adf798fc26a8305f10d6546efdf98f17a68f99cb40e7ce67e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_trace_package.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_trace_package.py",
+      "bytes": 5617,
+      "sha256": "ac50287894f3d95a6dcf32ef19ffc9ebd004f33c591ec775182583b0e98f232a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_trace_pair_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_trace_pair_checks.py",
+      "bytes": 3702,
+      "sha256": "09fce716e874076f91b709f6752d8411f0d601f773b6ad716da0caa92af30583"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_trace_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_trace_read.py",
+      "bytes": 5174,
+      "sha256": "3db93dc13e3029278b6dc0710d167b5044cd703aafe95e311fd3d39090bfe26f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_rankinfo_warm_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_rankinfo_warm_checks.py",
+      "bytes": 3939,
+      "sha256": "f5a369c085419eab4ad729ade6f85a509d17694e35ba8c55ebc780ad28375182"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_ranking_prototype.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_ranking_prototype.py",
+      "bytes": 6858,
+      "sha256": "2ee8a4a1a92b1f57c8da17e7f0898329c920a7bcd18f7c28d5f8260cc1f6cde4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_ranking_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_ranking_read.py",
+      "bytes": 10392,
+      "sha256": "fdc12d1fa6166c53d05b7b8883465673b10dac9328338b351bb13d29701dff1a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_ranking_round_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_ranking_round_read.py",
+      "bytes": 9265,
+      "sha256": "9a60e25d64ba05b459f57df09a87de5d22b811d4944c4c341eba47e7bdf9c11c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_refusal_build.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_refusal_build.py",
+      "bytes": 4500,
+      "sha256": "bee31a88a2639f9931ec867677585e4a8abdb9ce3812d3e936f905ef387b5a11"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_refusal_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_refusal_checks.py",
+      "bytes": 3903,
+      "sha256": "130a1772873187494ec2f213a5a1b33fa29c69f0d93ce15999d3b169f2821034"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_refusal_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_refusal_read.py",
+      "bytes": 4653,
+      "sha256": "0b08534c37502c67a8e67055578767ad78ed325fa7c94e93bfcc76d04f324937"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_roster_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_roster_read.py",
+      "bytes": 6801,
+      "sha256": "b7626d36e29b4c879c385dbfca50a477f1611747c28fc5c8280bb4a911c8919e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_save_e_check_20261202.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_save_e_check_20261202.py",
+      "bytes": 4623,
+      "sha256": "0cd11c4672a664cdfc98efe3ea5c07945cdd9e0033021d5522c89e5c4bb63770"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_save_f_check_20261202.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_save_f_check_20261202.py",
+      "bytes": 6259,
+      "sha256": "e3e99f04118ea4c425ac4c0f04f7c6b161814921ec11ef70990a51c7aac63de6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_save_g_check_20261202.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_save_g_check_20261202.py",
+      "bytes": 5874,
+      "sha256": "37299401ec685f86c96c91e30927b726255f2a333d1a7d7296cbf2f016ade11a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_virtual_match_gate_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_virtual_match_gate_checks.py",
+      "bytes": 6504,
+      "sha256": "b57255b9f41ed9c4934705664eee0c70512e434536e99484e5d210ed7d4d28ca"
+    },
+    {
+      "source": "FM08-Database-Workbench\\reputation_virtual_strength_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\reputation_virtual_strength_checks.py",
+      "bytes": 5364,
+      "sha256": "8e914025e819d47f3b81917204ed0fc6a04b7ff3a6f5d0a5beaddf68914311d2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\retirement_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\retirement_fixture.py",
+      "bytes": 5132,
+      "sha256": "68437a372a9b9249b4608a0f5ad0a994e242df40890b27c7fdb1880f420556f4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\review_location.py",
+      "backup": "workspace\\FM08-Database-Workbench\\review_location.py",
+      "bytes": 4645,
+      "sha256": "acd0471f6580e3f1c515f960cfdb00a64d27ab46429f55f6a545d76fee900b8e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runtime_pair_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\runtime_pair_checks.py",
+      "bytes": 11288,
+      "sha256": "fd4826d3846cffd6b595e98d55556b9993d69fc85050946718d206405c7b9c4f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\season_inputs.py",
+      "backup": "workspace\\FM08-Database-Workbench\\season_inputs.py",
+      "bytes": 19454,
+      "sha256": "5b24f5cfa2e51944c78056d9bc528ce14e5e75dec2405174b04085e9e6105040"
+    },
+    {
+      "source": "FM08-Database-Workbench\\source_era_gui.py",
+      "backup": "workspace\\FM08-Database-Workbench\\source_era_gui.py",
+      "bytes": 2212,
+      "sha256": "4b8467a4f7d15c6560ca17289b52c065389bda984c8a24a70163f022d9de2f64"
+    },
+    {
+      "source": "FM08-Database-Workbench\\source_era_seed.py",
+      "backup": "workspace\\FM08-Database-Workbench\\source_era_seed.py",
+      "bytes": 12637,
+      "sha256": "2cbca01e0cfaf54c146c762527c23dce36fd2448a9f3986b87e2d1dbcd0a59c3"
+    },
+    {
+      "source": "FM08-Database-Workbench\\source_team_gate.py",
+      "backup": "workspace\\FM08-Database-Workbench\\source_team_gate.py",
+      "bytes": 2671,
+      "sha256": "1f8397df0a1bb5beff2841941366f379af7f0ebde50c97c097564f0155c46a02"
+    },
+    {
+      "source": "FM08-Database-Workbench\\STAGES.json",
+      "backup": "workspace\\FM08-Database-Workbench\\STAGES.json",
+      "bytes": 83358,
+      "sha256": "41d7ce8bd83a667581f7b322e904e1bf67e4344c13b51c61611f123885597f47"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_activity_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_activity_checks.py",
+      "bytes": 6010,
+      "sha256": "b4f70a942473a96e89fca7970876c3555b3ea916c96ecdd09697d90720a7df5f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_bootstrap.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_bootstrap.py",
+      "bytes": 5551,
+      "sha256": "b5132a45ae4a43587130a04fe49897a2c57d48af67e8cfa6f65d654453d2c168"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_creation.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_creation.py",
+      "bytes": 4808,
+      "sha256": "daf6298332c3aefceea67c3b2787d2d00409eea919bd2b629a8934164d5f6072"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_group_map.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_group_map.py",
+      "bytes": 7718,
+      "sha256": "910cb6c574a7389de969dc6c12e6caa0c1bd2234cbd0bd1679262f6183d8a38f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_map_owner_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_map_owner_checks.py",
+      "bytes": 7941,
+      "sha256": "5ed76d326487311eca44000e04b522deedca1513da626d942b0a09a01b27229e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_money_archive.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_money_archive.py",
+      "bytes": 7819,
+      "sha256": "4e43b460a53438d8c135240b5081e0e86a53f6c6c389450b7fb72c2eae0d0759"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_native.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_native.py",
+      "bytes": 13796,
+      "sha256": "1ccaf797489cb1fde059663539fc5e0408b38470b691f808c027d8c79e2eb2ec"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_owner_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_owner_checks.py",
+      "bytes": 3580,
+      "sha256": "1bfdda3effde3d4e5f031e6d0ea96ac89974e08c771b6e54fb83a589d30e744b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_pilot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_pilot.py",
+      "bytes": 9492,
+      "sha256": "fcc1403360f68e0625cb46412c626c326a82a8b9d2d80e6766ae0505efcbb70c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_registration.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_registration.py",
+      "bytes": 5886,
+      "sha256": "afa55ee4c8fc70c4ecbda6387b8e10dc5530084a50eeffc6829ebc1ff200388a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_resources.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_resources.py",
+      "bytes": 12316,
+      "sha256": "f9a2944476088fcd0ab13f8e15fcc4bc17733133693ef46d81b79884fe78abd8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_seeding.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_seeding.py",
+      "bytes": 4520,
+      "sha256": "382a2ff134d93c26d7e5c18dcb7f241287ece3701364792d487bf43097b107ae"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_tv.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_tv.py",
+      "bytes": 4627,
+      "sha256": "313e2157f94f0105ca0942c580ef662312305dc93739fe0b297cc8c54a863fa1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\superleague_tv_schedule.py",
+      "backup": "workspace\\FM08-Database-Workbench\\superleague_tv_schedule.py",
+      "bytes": 6027,
+      "sha256": "e90c9094a595968ea33c40af5e13c95036f6793d592b4b6e003859274fea5db1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\team_identity.py",
+      "backup": "workspace\\FM08-Database-Workbench\\team_identity.py",
+      "bytes": 15102,
+      "sha256": "b01ce6fd3d1866a05aaa2fe997c0e6baa5d3f2b547685926f8f618b9771c3aa1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\team_tail.py",
+      "backup": "workspace\\FM08-Database-Workbench\\team_tail.py",
+      "bytes": 3526,
+      "sha256": "2688e8fc090d7737ff9ac78c16379c690c4743b736eb5fb1cc6cd26af4a7cb6a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_ability_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_ability_fixture.py",
+      "bytes": 2081,
+      "sha256": "e4ead07686b860670484803f7b01166b0cbd2606e2127cd0aadf9fc3584dddbf"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_batch_plan.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_batch_plan.py",
+      "bytes": 5438,
+      "sha256": "a1206a9949dd900e1b74ad466c7efbb16575b3b239de40193ab60c1357adbbba"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_club_names.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_club_names.py",
+      "bytes": 2632,
+      "sha256": "1ca711f87c2eed12cb6334e350b18c85897ef8752d101e1f475f7dc92bb9b0a7"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_club_overview.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_club_overview.py",
+      "bytes": 1519,
+      "sha256": "25ec8d0ffb104f49b9d44f98384838317c68f1372b7b5351876da84de2d3d8af"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_club_team_source.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_club_team_source.py",
+      "bytes": 4324,
+      "sha256": "50773a3992f6c9d01ed45e919eef86b38c18b37c442425f61ef783e46a822eb2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_competition_inventory.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_competition_inventory.py",
+      "bytes": 1447,
+      "sha256": "fab598be68ccb6089924ec750d404b313f7dcff51db0e59a56b56bed96b325c6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_consumer_closure.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_consumer_closure.py",
+      "bytes": 1431,
+      "sha256": "3f6b14edf5ffd89adde3b22e4f093aee8007376ab1bec26c1a83d01c514fbed8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_assets.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_assets.py",
+      "bytes": 2045,
+      "sha256": "7ccf33994af0ed1f748918a38de2a56bfc5d6dc4195c7bd381c88c0a50aee5aa"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_audit.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_audit.py",
+      "bytes": 2898,
+      "sha256": "9e6afa994e45db162a1e3c496161455748e0ba82e30a58ea758bb16ad5fc60f6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_binding.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_binding.py",
+      "bytes": 1997,
+      "sha256": "3a45cf69cacad5750a15a9c9f1666fe88ee291d396863942d7ba95b60721e7c0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_bundle.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_bundle.py",
+      "bytes": 3336,
+      "sha256": "1688133dadb9f95373c94b83034a5a09bda8167e0ccdf93ff448cf4e2ee1ea8f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_catalog.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_catalog.py",
+      "bytes": 1337,
+      "sha256": "b3dcf64329f69967b1acb40c2daf8323f41f02b0b46f3b11561e1a9ebee99260"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_database.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_database.py",
+      "bytes": 5737,
+      "sha256": "3b38f3d6ab8e73a794e7536da28ecc06af7af9769bbb69ada3110c078df5b4d5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_finalize.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_finalize.py",
+      "bytes": 5577,
+      "sha256": "b524c937c0f35c03b2f2e17cfdeb8bd453a284a76d08b4c9b445568027dd0d3d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_language.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_language.py",
+      "bytes": 3279,
+      "sha256": "e3cec1daf8c491c9ad620adc96f96f175ee4428261499c609a085e3db1bd2590"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_native.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_native.py",
+      "bytes": 2239,
+      "sha256": "560617d3f393d65d2e359c7251c0fcd59553900e9f547b289e6dbe3ee7db2a0f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_package.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_package.py",
+      "bytes": 2206,
+      "sha256": "fc606dc05a8277aa569174af1f47962e797f04a406a7eb1070def0a7a7631330"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_plan.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_plan.py",
+      "bytes": 2835,
+      "sha256": "cf5c56aef49335c882c9453a780c9d6243f95f8a9a2a8757693bab9ee648e2f9"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_probe.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_probe.py",
+      "bytes": 1526,
+      "sha256": "7e218d8c2f1723ce44fc6cba8cbb3e074e367645a77935f3554494f060e91cb1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_conversion_stage.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_conversion_stage.py",
+      "bytes": 4405,
+      "sha256": "1be51ff7be63cf4a6491c6e8f0ace03269f2b1f0ce725ae1f1d347356fa0f007"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_database_inspect.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_database_inspect.py",
+      "bytes": 3624,
+      "sha256": "36028e158805fc961c7ec0a9c15feac9aae84685762d29d9dcc4c294e314b5be"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_duplicate_decisions.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_duplicate_decisions.py",
+      "bytes": 12014,
+      "sha256": "7d47ac5b25e01503ac6e71509db97c83ff41449e6cb5ea21e8f824f156bbee31"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_efa_override.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_efa_override.py",
+      "bytes": 3006,
+      "sha256": "11d1448079a1f7f79c5cfdaa1d2626cb591307f1f727c6700a40117b7e177bab"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_ext_profile.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_ext_profile.py",
+      "bytes": 5799,
+      "sha256": "ac0af66e0f1c8932e5a99e24cc5023a9f163073d21480061fcc3392690dc9a09"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_history_receipts.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_history_receipts.py",
+      "bytes": 4785,
+      "sha256": "c6ffc83927ba956cd547abf94845c341061445b88390c8cede38ea8ee702ff02"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_identity_registry.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_identity_registry.py",
+      "bytes": 1717,
+      "sha256": "d4bd4be1c49980714fa848e0d4810671ad132523feb3852ec1eb14c29b5f7f64"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_identity_revision.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_identity_revision.py",
+      "bytes": 8562,
+      "sha256": "73fbbf7a2da812b9bf6a91e17d6b5f8aceb71078012371e00c4570b982dfb251"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_loan_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_loan_fixture.py",
+      "bytes": 2540,
+      "sha256": "f6ff506ef489e0f97ce6d5bbb91acd401b806092763457585bdee7434e7f5009"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_manager_delta.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_manager_delta.py",
+      "bytes": 2480,
+      "sha256": "0c482a7049b4b6e255d029e8c44ae405effbbf5ea22464a1468dd376ba2b7614"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_manager_names.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_manager_names.py",
+      "bytes": 4071,
+      "sha256": "c898a7524ae5b32b81699e6009b7247394e33fc31db745c968d69149661af0bd"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_manager_plan.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_manager_plan.py",
+      "bytes": 4085,
+      "sha256": "648634c4a6d458c9b09430c5a86cccf5bf7d0421732ae181c656c6e81eb936be"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_manager_snapshot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_manager_snapshot.py",
+      "bytes": 3626,
+      "sha256": "54d8d27acbd920d179fd26af40b2166fea73a366a47efc9bdad695835aed216b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_movement_compound.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_movement_compound.py",
+      "bytes": 8067,
+      "sha256": "8a2df74bc54ec4ee34b473b71de936310c9cf3c16e18f680e8ee8a5266b88cbb"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_movement_timeline.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_movement_timeline.py",
+      "bytes": 11368,
+      "sha256": "8f59283c4e1db7811c595e820eb4d97b30daf219eb261ab4d425d62ba6d42d2c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_name_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_name_fixture.py",
+      "bytes": 5100,
+      "sha256": "8406243484258383c1412d218dd10a7cf7cd3844c9d404a88e9af31a2d9efcde"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_name_snapshot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_name_snapshot.py",
+      "bytes": 1444,
+      "sha256": "97c919a0bd3da9cbc581aba0e5493ef4c7e39154e8971877b4456a948e2f1e12"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_nation_export.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_nation_export.py",
+      "bytes": 2024,
+      "sha256": "8377fa5aa38477f6f4c7faf67505c740723cadf8236095ddd4000d4063c1e391"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_native_team_tail.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_native_team_tail.py",
+      "bytes": 1339,
+      "sha256": "8126aed771cfdb5715713d432955560c861305f4da09142acf04f3dd3184f17b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_pilot_candidates.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_pilot_candidates.py",
+      "bytes": 2029,
+      "sha256": "d77a00710979287a9850c5745e7b609a6578b85b15697d1563e786cdbbf7795f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_player_index.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_player_index.py",
+      "bytes": 2176,
+      "sha256": "c0fe33a2af81ade65cdc6de6618a7546fa3a67eb392dea5691c2cd79e84c955a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_queue_view.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_queue_view.py",
+      "bytes": 1519,
+      "sha256": "2c77fc272aca1518a4eec08047a5e9cb0d270fd64e9ee71d3d673f6693553d2f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_relation_index.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_relation_index.py",
+      "bytes": 3285,
+      "sha256": "6fde800d4068a23ad79c157bb2c47502fb1c3a5d689245db671a11b62aecda40"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_relation_snapshot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_relation_snapshot.py",
+      "bytes": 1161,
+      "sha256": "340aed66028752d3c2d426cf6013454bbdb9a9e4f7e5791590dc8299efe5540b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_release_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_release_fixture.py",
+      "bytes": 2635,
+      "sha256": "ed2544eefe7e3f001316bfacd362f6cdba4064f70c00e1266c4b75bbf48978f2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_reloan_compound.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_reloan_compound.py",
+      "bytes": 4865,
+      "sha256": "8fe89cb4bab8b1534acd66b96cf651986bf37bfbb007924fc2a8d2b8f7716530"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_reputation_accepted_chains.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_reputation_accepted_chains.py",
+      "bytes": 1055,
+      "sha256": "d0f9e06c38452600b33a9596af3124f95b51bf995c99259955470edb38c7e3b4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_reputation_observer_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_reputation_observer_read.py",
+      "bytes": 2088,
+      "sha256": "f30aa11b68b776fb7a2bc1ccb67f99acbeaa27cb123160ad11e9839f463e14a9"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_reputation_refusal_read.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_reputation_refusal_read.py",
+      "bytes": 1123,
+      "sha256": "1711d714b122d0c130f9091f8dea041f3a579818a8bab67d3a9664018080e2fa"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_reputation_season_readback.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_reputation_season_readback.py",
+      "bytes": 1219,
+      "sha256": "e6caca8ecbdc4859feb96041242a1602413887e9575fcda6b826d8fdf80f4375"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_retirement_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_retirement_fixture.py",
+      "bytes": 3776,
+      "sha256": "e4ed0243fbedc33a6f82dac5efd74bdde11d8de1104b79dbb0d49ba7ccd8b70d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_review_location.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_review_location.py",
+      "bytes": 2488,
+      "sha256": "9af1a204a0a48911b23d94fdc3225f91ca77b3099a645279331cb6de51e81af8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_runtime_pair_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_runtime_pair_checks.py",
+      "bytes": 2628,
+      "sha256": "74e0c0271df3b51ff83006c0b86d6d7a8c232e68cdbde0bfe72d88329abc57a1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_season_inputs.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_season_inputs.py",
+      "bytes": 10411,
+      "sha256": "19475967f56512153b9b3665e9c7f44a3ef6bcd7028438e53d1db283fc4fa879"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_source_era_seed.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_source_era_seed.py",
+      "bytes": 8042,
+      "sha256": "3bcfee101d704f73ce4a34fbc16567ca581b6751222a57fb38444fb9e0015fb5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_source_team_gate.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_source_team_gate.py",
+      "bytes": 2834,
+      "sha256": "e7fcbe59bfa0c36f0f1acd67983f6156781c32878d09b0e2324a7b59951e5cd6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_activity_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_activity_checks.py",
+      "bytes": 1356,
+      "sha256": "503492fdba9e2230248172db16db63b0c639fb50221e764e9de5f1f713065bf7"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_bootstrap.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_bootstrap.py",
+      "bytes": 2088,
+      "sha256": "2454d52813ee58ec3938848a948dbc7e336b264cdc970e929406a3fec6cea6f0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_creation.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_creation.py",
+      "bytes": 1791,
+      "sha256": "a95230a4d4fdfa88b6f5c5b5cc248aac15c4dd932d45acf8f39a0ba919aa22ce"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_group_map.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_group_map.py",
+      "bytes": 7596,
+      "sha256": "a8ad287971b3953ab5eb8eeddaaf708b98669de0f6b9452b8e93439088442be5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_map_owner_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_map_owner_checks.py",
+      "bytes": 4126,
+      "sha256": "9b5d6572e8bab99c1c3fefa6a915c5c11b44427c1e8c113839cc6de9c1256ee0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_money_archive.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_money_archive.py",
+      "bytes": 3193,
+      "sha256": "b2eb741f5dc2f2d7e7327c6ac25f29af71b7cbb58dcd3d70aa0d5a52e66eb4a6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_native.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_native.py",
+      "bytes": 1591,
+      "sha256": "1a42b2ab4bc2a3e2fb641055ba8183edc0e0e46f545d57bbfbdc33ed24e4893c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_owner_checks.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_owner_checks.py",
+      "bytes": 587,
+      "sha256": "139c48d21f2f7bbe6efa05b2c33a36104526c14fefbb72dcb15f668a92c06928"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_pilot.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_pilot.py",
+      "bytes": 3098,
+      "sha256": "f0e4a557921b8cd18fa9feee0b6f4f1c27a8f1d53add028ace9a0d8e3d6fa372"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_registration.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_registration.py",
+      "bytes": 2192,
+      "sha256": "83206b38e4029948f48e8e6b31bc35ef3124880aae10ec8369b2d634c3a0eebd"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_resources.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_resources.py",
+      "bytes": 3238,
+      "sha256": "3e2ffe51beff7302dab98c856ac6a7d6300359fcd643d311ca21e7387b1329c1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_seeding.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_seeding.py",
+      "bytes": 1682,
+      "sha256": "d856d0f6d84ec51649d43e67564622d674c9b0db7a54cd6f8029e6c22bca4f0e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_tv.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_tv.py",
+      "bytes": 1682,
+      "sha256": "958c94011e5268b1bdb55a6c5b3d9436eecdc6d38b243baf2443de3a46c320e1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_superleague_tv_schedule.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_superleague_tv_schedule.py",
+      "bytes": 2999,
+      "sha256": "eb7bf9328f0d8f1e2dddaf5e9abd849ee99918bbc27b1eeffa68e37804724ae8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_team_identity.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_team_identity.py",
+      "bytes": 6343,
+      "sha256": "bfdccfdbc11750a7d2b7cca0e8bee2b18dd2d2c5d600c97f06828808d8fce1d6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_team_tail.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_team_tail.py",
+      "bytes": 2938,
+      "sha256": "09d37e9b17abf7c98665b12894facf6147199697b850ddcb367aa14ec25a3de2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_tm_collect.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_tm_collect.py",
+      "bytes": 8192,
+      "sha256": "e28206407697931070389157384516e581cfa8b047b3c31b3701b67ca27a55e3"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_tm_source.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_tm_source.py",
+      "bytes": 2377,
+      "sha256": "499b2efb2eb654eb76c516f0fa86287547ed942ba062d528101cc261b0e371c4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_tm_transport.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_tm_transport.py",
+      "bytes": 12342,
+      "sha256": "420f766d56a57b57047039c9a469fa88c6be8c3031a494bd9a0a80c0facece4f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_transfer_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_transfer_fixture.py",
+      "bytes": 1764,
+      "sha256": "a1290c443ddf288274cb499f8ecd2e916348e38124738b32e4d2a8e9e4698d10"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_transfer_team_gate.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_transfer_team_gate.py",
+      "bytes": 5708,
+      "sha256": "7a4d6383b2a861d50a40a9a8e52498340feb70b520eada88017d38b6c58e9a4a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_uid_queue.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_uid_queue.py",
+      "bytes": 3206,
+      "sha256": "f8c4ce8d5ad2628803a3ae3898b1227ae8a6fc4b315c2839845fe74a9b5152a7"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_verify_conversion_stage.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_verify_conversion_stage.py",
+      "bytes": 1794,
+      "sha256": "353982911aec48a4e3bea292d84a3df84fcca87e903755af35912157b854b7e8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_verify_superleague_native.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_verify_superleague_native.py",
+      "bytes": 911,
+      "sha256": "1fa8b44f5cd26f5b4d5c94fa778ecb94a92aa16c9c370728a3613a955246c071"
+    },
+    {
+      "source": "FM08-Database-Workbench\\test_workbench.py",
+      "backup": "workspace\\FM08-Database-Workbench\\test_workbench.py",
+      "bytes": 2061,
+      "sha256": "d44a35eddc650f774b585e3b9b703bc445ac159325b0b2a52e498a3c46b09a09"
+    },
+    {
+      "source": "FM08-Database-Workbench\\tm_collect.py",
+      "backup": "workspace\\FM08-Database-Workbench\\tm_collect.py",
+      "bytes": 11396,
+      "sha256": "a8f8b77e239e5e5a42113a61b2f090def6142133477217904f983c06ad379b72"
+    },
+    {
+      "source": "FM08-Database-Workbench\\tm_replay.py",
+      "backup": "workspace\\FM08-Database-Workbench\\tm_replay.py",
+      "bytes": 5280,
+      "sha256": "89fde74b3e1c843726a5164965aaa3d30e8a135ea29fc7c0edffe6a4d9f766b4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\tm_source.py",
+      "backup": "workspace\\FM08-Database-Workbench\\tm_source.py",
+      "bytes": 5098,
+      "sha256": "079305aa3721a7c032902abf78f19aca2ae607c5a96aa5874e418fde62ae8b63"
+    },
+    {
+      "source": "FM08-Database-Workbench\\tm_transport.py",
+      "backup": "workspace\\FM08-Database-Workbench\\tm_transport.py",
+      "bytes": 16852,
+      "sha256": "079868cc567752446b15ff695984d9cd4831de6d40ac8125ff3044bb646d4ef1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\transfer_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\transfer_fixture.py",
+      "bytes": 6208,
+      "sha256": "eb6e11c4f70134f2f2129a4cb5934b38e599a95a17b3fa8b22936ca609053eb9"
+    },
+    {
+      "source": "FM08-Database-Workbench\\transfer_team_gate.py",
+      "backup": "workspace\\FM08-Database-Workbench\\transfer_team_gate.py",
+      "bytes": 3868,
+      "sha256": "69ab989bd8bcdee250a2aedcaad6cc1b565c4bc530cdd2969cc51e4d14d6e86a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\uid_queue.py",
+      "backup": "workspace\\FM08-Database-Workbench\\uid_queue.py",
+      "bytes": 10890,
+      "sha256": "6d17a063a74b8fe416d78c983fdb7a5075aafe3f544b056bdc647289e9302395"
+    },
+    {
+      "source": "FM08-Database-Workbench\\verify_conversion_stage.py",
+      "backup": "workspace\\FM08-Database-Workbench\\verify_conversion_stage.py",
+      "bytes": 5820,
+      "sha256": "f4a79c14f6bb8bd55b52495d084d0dbebb39834bd1cf7e8659cf2ecba3206292"
+    },
+    {
+      "source": "FM08-Database-Workbench\\verify_loan_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\verify_loan_fixture.py",
+      "bytes": 4728,
+      "sha256": "9223051a5a78e98ff42d1c2ff272a5ba64df6d9500333ea55e6549ea1655f989"
+    },
+    {
+      "source": "FM08-Database-Workbench\\verify_mixed_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\verify_mixed_fixture.py",
+      "bytes": 11739,
+      "sha256": "755a3e251382c17fa5f2eb97f3c14fe7d89c35d9ba224735cf8221a70d90059d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\verify_release_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\verify_release_fixture.py",
+      "bytes": 8034,
+      "sha256": "63162e062193aeb79b526ae1c738d3da9c263c9e4a100871d96e4fb446733226"
+    },
+    {
+      "source": "FM08-Database-Workbench\\verify_superleague_native.py",
+      "backup": "workspace\\FM08-Database-Workbench\\verify_superleague_native.py",
+      "bytes": 8757,
+      "sha256": "d645308617023a75fd93c2697319d776c7dc187f3effa500a7503743385cd68a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\verify_transfer_fixture.py",
+      "backup": "workspace\\FM08-Database-Workbench\\verify_transfer_fixture.py",
+      "bytes": 4316,
+      "sha256": "2a047dea84ad08136d5441321118c9efb5ff555775b38b9723750171c81be24e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\workbench.py",
+      "backup": "workspace\\FM08-Database-Workbench\\workbench.py",
+      "bytes": 5316,
+      "sha256": "246bc2cfce29020adb24bd7cd400f92ddb182105f8fc2037232eaf53df1687bc"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\conversion_era_policy.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\conversion_era_policy.json",
+      "bytes": 486,
+      "sha256": "582c26e54e27d5d8b9cada7afea1967fbccc5f5d755774e95c9b3c91941b1053"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\duplicate_decisions.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\duplicate_decisions.json",
+      "bytes": 220434,
+      "sha256": "65322f2a19da80540bd37e93a6beb4741d75902f32e091c983b6cd20c44b0c4f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\identity_reviews.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\identity_reviews.json",
+      "bytes": 197,
+      "sha256": "b6c2827ab669d38bdc016c061ccd624a604b25a56ff1ca8fac375f77b2d6f3ee"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\premierleague_tv_source_2025_26.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\premierleague_tv_source_2025_26.json",
+      "bytes": 1415,
+      "sha256": "0a3afbea3282d1276f7806a82d5a06352e9c9d2b537b5a363c83c7449a4cf7ab"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\superleague_future_design.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\superleague_future_design.json",
+      "bytes": 992,
+      "sha256": "a44a55803a2e6f14d4600b45d15d0add2ca3756ef0a886b1f0a1305f49d4575c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\superleague_match_policy_20261130.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\superleague_match_policy_20261130.json",
+      "bytes": 1968,
+      "sha256": "826ebd0f2ea6f6969aa76f8848b29af209fb5406380f5f31acf3599f3c745e3e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\superleague_pilot_policy.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\superleague_pilot_policy.json",
+      "bytes": 8851,
+      "sha256": "783a3c8dae9ca7ff0af8407f0f780fa814d75e99882646e03e24c275dd416516"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\superleague_tv_approved_20261130.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\superleague_tv_approved_20261130.json",
+      "bytes": 6432,
+      "sha256": "b422ad2b04e78088df84b96eeee7c30f1201b2ed7b68c49514866b97ffa12bb6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\superleague_tv_schedule_20261130.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\superleague_tv_schedule_20261130.json",
+      "bytes": 1097,
+      "sha256": "fdaaee566978ae171bd7aa941ea624d86d8c4c1cfe00eab514b142029da19cd2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\tool_catalog.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\tool_catalog.json",
+      "bytes": 71392,
+      "sha256": "4f08833d2b6d3bbd5536f87a71110d283a0acc43fe73fc0b445ad11cee7e9b30"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\transfer_cycle_policy.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\transfer_cycle_policy.json",
+      "bytes": 484,
+      "sha256": "1a2e910625f6fdcc309928ff574e08403805a38b6953bdbe3e7594fed3549cab"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\transfermarkt_retained_jobs.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\transfermarkt_retained_jobs.json",
+      "bytes": 519,
+      "sha256": "a258be3559c7a5b622f4ca9e18d4c9e6cfab8de0931c969c6fabd37e9551db50"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\transfermarkt_sdk.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\transfermarkt_sdk.json",
+      "bytes": 7646,
+      "sha256": "8108535197cf7903c2bcc1f6d2fcb7c395c6b286458748ea526ea269744ec1e8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\config\\uefa_targets.json",
+      "backup": "workspace\\FM08-Database-Workbench\\config\\uefa_targets.json",
+      "bytes": 2491,
+      "sha256": "aeea9239d16a3d82de14ed08b02a01766e792deccb133b0353804cea6dd7dd9e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\ClubTeamSourceChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\ClubTeamSourceChecks.cs",
+      "bytes": 8086,
+      "sha256": "7bb65f8f3faa964a95662a82e642ef75487570b061112f9148934673ae93d1f6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\ConvertedCatalogChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\ConvertedCatalogChecks.cs",
+      "bytes": 2967,
+      "sha256": "7a0ccebbb10c67d9a53f23e6311105054cc823783e3f21e4d7af4ed389ac7193"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\ConvertedPackageChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\ConvertedPackageChecks.cs",
+      "bytes": 4319,
+      "sha256": "281b5dc154451f655e4fcf4a0d7130144acc4e8c8b87052932e7d4a64be83457"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\ConvertedPackageRuntimeChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\ConvertedPackageRuntimeChecks.cs",
+      "bytes": 5140,
+      "sha256": "db057e5349fc22db3a5b9e6f9467da4bb7a8297c0858151faf6765aed730174a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\FinalDatabaseBindingChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\FinalDatabaseBindingChecks.cs",
+      "bytes": 5817,
+      "sha256": "190e91f7aa1f944b48824ebce9979a348d4de04f63defe00527201e799c39644"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\GuiEntryChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\GuiEntryChecks.cs",
+      "bytes": 1075,
+      "sha256": "ebd72e58925a919d3c28a1a8994e90d4fd45d975c5376994e07604ee14a77674"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\ProfileChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\ProfileChecks.cs",
+      "bytes": 3535,
+      "sha256": "3e5a810967f1fa6c67379ec8e82715139d7013c59da30248f145cdcc65c9c5e2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\ReputationRankingPackageChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\ReputationRankingPackageChecks.cs",
+      "bytes": 2840,
+      "sha256": "9a3648540fbef48ffffa5934f12717233f9894186915af5821064aa4ecd8598d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\RuntimeBundleChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\RuntimeBundleChecks.cs",
+      "bytes": 7791,
+      "sha256": "205b5911b1d092610ea741c80ab3e6194cf0e91629097b4bf58f437d1c830306"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\RuntimePolicySourceChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\RuntimePolicySourceChecks.cs",
+      "bytes": 2363,
+      "sha256": "ebc9c92a79ef3b557fa2f5cd63bc85f1c19e8e8e5d2effb429aeb9313fdc6698"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\SourceEraReaderChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\SourceEraReaderChecks.cs",
+      "bytes": 11688,
+      "sha256": "0b9c8590c4b951ed1fb5e50797b62f599dc492fe3bdbc2524c690052ac10155a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\SourceEraSeedChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\SourceEraSeedChecks.cs",
+      "bytes": 6795,
+      "sha256": "5b0db900f55c02c879fa1358c9f192f4b037fa88a63404dd4882f4336f89583b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\TeamIdentityChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\TeamIdentityChecks.cs",
+      "bytes": 4730,
+      "sha256": "6020de464db5174937a395eecd55afa2fd5361bd16d9fc64af72dab239ad46de"
+    },
+    {
+      "source": "FM08-Database-Workbench\\managed\\TeamTailChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\managed\\TeamTailChecks.cs",
+      "bytes": 7470,
+      "sha256": "230d3acd7b47e4fdea81da1b37d15fc9311169ea88266117cc8e8bfb15ca18b9"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\BatchWriter.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\BatchWriter.cs",
+      "bytes": 20996,
+      "sha256": "5c32b54ddef9a18942661519cdbc5dd01d6ecb30e5ce6ed70ccafd6456f630ed"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ClubNameBatch.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ClubNameBatch.cs",
+      "bytes": 3858,
+      "sha256": "a63f7b246c4f50cbcbdfe1e911aa849e03044d4f373ce4284a9531518d1db558"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ExportClubOverview.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ExportClubOverview.cs",
+      "bytes": 3907,
+      "sha256": "d06427e1d28df57329a684534a0bd2b1510c616be843d2a09ac32458afa6a025"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ExportNameChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ExportNameChecks.cs",
+      "bytes": 1710,
+      "sha256": "b4db2068d2d064c0457eb57f53e8b00077d3f0d458763d91b3bf09a1da4a7b8e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ExportNameTables.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ExportNameTables.cs",
+      "bytes": 305,
+      "sha256": "e5550df61d492f178c7aed125dcdbb1efc3a5199559d1d678133140feefea390"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ExportNations.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ExportNations.cs",
+      "bytes": 1745,
+      "sha256": "dbc73a08ac2486b73580dc96eca3cf631dc469a9e4c1bc3c4cf9bb7f72326e93"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ExportPlayers.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ExportPlayers.cs",
+      "bytes": 4746,
+      "sha256": "7833f2734fb49812a277059f2f22b195326b58b8531469d8a86fa0187e4d9efd"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ExportRelations.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ExportRelations.cs",
+      "bytes": 7798,
+      "sha256": "b3fb7cc400a54f14672dd245e79120aed99eba135eb7584f702f516007514c50"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ManagerBatch.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ManagerBatch.cs",
+      "bytes": 10712,
+      "sha256": "304631c545e98ee4015b6e0eb7771a96ade66ef7e1e122ce51518a2f77efb92e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\ManagerSnapshot.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\ManagerSnapshot.cs",
+      "bytes": 5673,
+      "sha256": "83122ce8017da22e89318c066fe4a41447072d3b9672f99bde04985a0a55e1d3"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\MixedBatch.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\MixedBatch.cs",
+      "bytes": 34706,
+      "sha256": "bbecb1ffaada24b40fbcea6a8795b8dc4b09c024600996338cb9557917e55118"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\NameBatch.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\NameBatch.cs",
+      "bytes": 7598,
+      "sha256": "9a23b265318beb0f579fe2908d38d0a1e3f95ff7abd4ef3a0b25da2bf4883338"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\NameTables.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\NameTables.cs",
+      "bytes": 6688,
+      "sha256": "0ef410c41902059881ab558fee15669d6e96eb27c8ef143173f897bd0afcea7f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SubstitutionWindowChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SubstitutionWindowChecks.cs",
+      "bytes": 4765,
+      "sha256": "6d30b6b4930a2b9ccc135f4600472993a7215f844d2331370b519678220de2d4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SubstitutionWindowCore.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SubstitutionWindowCore.cs",
+      "bytes": 5331,
+      "sha256": "c0c75511bd9a58c77b50812a3e4766e24bac58c671b716997cb814501522eacd"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueActivity.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueActivity.c",
+      "bytes": 4097,
+      "sha256": "22fd192e621da0d34c2a032587f0f29f644d9b65651738d2649ba931c2539e93"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueActivity.h",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueActivity.h",
+      "bytes": 1626,
+      "sha256": "8aa0ebf21d696e0a55fb5f4dcd55b0c8b03060f9a4f386c888739ef8ba53c9e0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueActivityChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueActivityChecks.c",
+      "bytes": 8209,
+      "sha256": "282d6b26ce16e5c60cff64f8938a265e07a3fe77e9093802d279df33b1ff09ae"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueActivityRawChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueActivityRawChecks.c",
+      "bytes": 4809,
+      "sha256": "e60fa6b3517291cfbbc175015c1f56f703b5a6be31f781c130e927d29f1d6bff"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueBootstrapChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueBootstrapChecks.c",
+      "bytes": 5473,
+      "sha256": "4a39df37f538f88523cd33e97496c4c195dcf24d9d74e51d0b316fec58cbc2ca"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueEmptyGroupChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueEmptyGroupChecks.c",
+      "bytes": 5931,
+      "sha256": "8919d5cd85834270ca4b80139a8d20e43bef7861a13ecdaca7465c36c36c9827"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueMapOwnerChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueMapOwnerChecks.c",
+      "bytes": 4550,
+      "sha256": "d9cd6ee416813e56026c20630048cd28207a7a5471f48d4ad548ec0a19327337"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueMoneyChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueMoneyChecks.c",
+      "bytes": 5106,
+      "sha256": "a1ff40111294476958e20b5c6fbcb856272b798432d89f14fc5578417b4df6da"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueMoneyNative.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueMoneyNative.c",
+      "bytes": 4710,
+      "sha256": "282382b18e8c2055303dd6f7870fc05a8c3ddaeb387b387089ae95d9c6858575"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueMoneyNative.h",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueMoneyNative.h",
+      "bytes": 1943,
+      "sha256": "2d4245ca4ff3d8be39948f82c6afe540622b6fae8692f0e64a3eac2bcd866472"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueMoneyYear.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueMoneyYear.c",
+      "bytes": 5416,
+      "sha256": "5edaaa5712411ad6d74e1021ab9a89dca04bc4583cd0e989d910e92da5053f63"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueMoneyYear.h",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueMoneyYear.h",
+      "bytes": 1619,
+      "sha256": "3cd68639ffffab1ff2bb818ff55ca1873a95d27bd1b3ecbe7f8bf89393dcc991"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueMoneyYearChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueMoneyYearChecks.c",
+      "bytes": 5896,
+      "sha256": "1c474c9c30b96acb7891a744df5352e0e1efd16d479a75b9f3ab237416e92f9a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueRegistration.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueRegistration.c",
+      "bytes": 1165,
+      "sha256": "c8ade7ab632beeb35fe715df5504bf44332961d25baa565b545a2ee735dabc0d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueRegistration.h",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueRegistration.h",
+      "bytes": 796,
+      "sha256": "89d4f7397bc91e0717811ec28cbbee5f9e419df85004de1db25d73255d11d87b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueRegistrationChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueRegistrationChecks.c",
+      "bytes": 8873,
+      "sha256": "972d4bc6468a835800361d2bd5205feb897c00c837b01ed8495c309ffe33ff43"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueRegistrationOwner.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueRegistrationOwner.c",
+      "bytes": 5752,
+      "sha256": "18c916a0fb9ee8329aff43c7f227f3384f60b28f17c36ff2917812e1d998b640"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueRegistrationOwner.h",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueRegistrationOwner.h",
+      "bytes": 2082,
+      "sha256": "779ea2dabe55ba15550e7d45199f02ff38bc05b8e0a488ff288623a5fbde625e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueRegistrationOwnerChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueRegistrationOwnerChecks.c",
+      "bytes": 13004,
+      "sha256": "d77ec916424f6a089911ffb302371a1e5a583c4e39e19bd0779e157368de8520"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\SuperleagueSeedingChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\SuperleagueSeedingChecks.c",
+      "bytes": 5894,
+      "sha256": "6504b80468e62ecdc7560f5e97a64de130bfa54e3de1cd56e95f1484226752d6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\TeamSourceReadChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\TeamSourceReadChecks.c",
+      "bytes": 2923,
+      "sha256": "f9acb101377897bb30285a17465666624bd1788854cecde3a2b951f1a1fa0998"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\TeamTail.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\TeamTail.cs",
+      "bytes": 4160,
+      "sha256": "e762a6d68332329c4e0075f3b2fb14a1f9c66fcf5c47eb4ed97dec0d8f8543a0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\TeamTailChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\TeamTailChecks.cs",
+      "bytes": 3270,
+      "sha256": "3ad2645594f9c30ae50844dd61e066291931d0ce12a2be456a43ecd925c3b3fc"
+    },
+    {
+      "source": "FM08-Database-Workbench\\native\\TransferTeamGateChecks.cs",
+      "backup": "workspace\\FM08-Database-Workbench\\native\\TransferTeamGateChecks.cs",
+      "bytes": 5826,
+      "sha256": "ef940e7f6170278f9bf652119f5e5a9c9088e5667b0ac962cad7996161c99939"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoBookChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoBookChecks.c",
+      "bytes": 3813,
+      "sha256": "f1a44f38ac88a9607e426c4bf84f37f7f027c29685d2d39a86104c3e1861d68f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoByteChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoByteChecks.c",
+      "bytes": 3353,
+      "sha256": "37f66741f2ba7966f6a9eea842d2c78184ee8ba0f208b8c6eddee04be414f030"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoConstructorChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoConstructorChecks.c",
+      "bytes": 9963,
+      "sha256": "2b11324f842c697c6fe29ccea436f037f102ec8ee18a43245000a59e38045f64"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoCountsChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoCountsChecks.c",
+      "bytes": 2822,
+      "sha256": "3d6f4eb59237b424ca4547f0e9868b03bb8ee72860a5808fd0f8c22de938f839"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoDispatchChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoDispatchChecks.c",
+      "bytes": 5379,
+      "sha256": "1482df48ed2dda7935b5a3662c3a228d622f973e99aa8d440debfbf982acb9a2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoForeignStartupChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoForeignStartupChecks.c",
+      "bytes": 7619,
+      "sha256": "f2f0c63b1655698a1365461314784d503325b2767730221e611002505c8b7980"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoGateChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoGateChecks.c",
+      "bytes": 10736,
+      "sha256": "e590eb400449bc0d27fe52944ee6290b3a9cf2c1c7b9f2142734d5c46dedd282"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoInstallChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoInstallChecks.c",
+      "bytes": 3264,
+      "sha256": "b3219dbda0e2849e61605594319fc6b565373d2783773b871232eb1baf528bc4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoLoadChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoLoadChecks.c",
+      "bytes": 7736,
+      "sha256": "0b73970a7d7f8d7893646ccc72e33e435f40c3da7fdc726109446c740b700d4c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoNativeChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoNativeChecks.c",
+      "bytes": 6553,
+      "sha256": "0542154939b274e34f74c10ce37a599d7cda64ac66c20dd681779a93239a4318"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoOwnerChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoOwnerChecks.c",
+      "bytes": 11688,
+      "sha256": "90c8c792a665faba072bc253bba148f78d7b84a6d4a98af64d1c906a5e9c75c1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoPlanChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoPlanChecks.c",
+      "bytes": 4514,
+      "sha256": "834d067c6524c841d3332d7912f2e3c8afc20a0d28be4e7679e9009c12635310"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryChecks.c",
+      "bytes": 9258,
+      "sha256": "8c13f44f2a185ac4fe7dec635377d3e2627523480e4220d5cdbe6140d20bce2f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTrace.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTrace.c",
+      "bytes": 7123,
+      "sha256": "242017285adb0ae910d405908e560e09ee2df0de0c4a51434ba0c1909d4bfadb"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTrace.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTrace.h",
+      "bytes": 1242,
+      "sha256": "d8adc66ee9fe381aa6220af7c3fd8fc5e8882928347ba7def8a1efe065a9bb82"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceChecks.c",
+      "bytes": 9384,
+      "sha256": "2951bda2656136428695b708b0dd7d8e08a39c375e3188fb29527d3fb6658911"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceInstall.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceInstall.c",
+      "bytes": 2763,
+      "sha256": "11d25b4f35cea3db7c5b668a33a4f6d809ac3db0bf87ba1b5bcf6295655b4627"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceInstall.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceInstall.h",
+      "bytes": 324,
+      "sha256": "63c625dd46899b3ad4c76e31b78857efd13239b7a7ec4bebf8b4e6816e0d059d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceInstallChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoQueryTraceInstallChecks.c",
+      "bytes": 1520,
+      "sha256": "c97929f3bb6e1f0705cfbe7bfa6a3818a19344ea90524622d3d64df46565f2eb"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoReadScopeChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoReadScopeChecks.c",
+      "bytes": 9065,
+      "sha256": "0d4e0d9b52f20b99e6b9dc936698289f467a5cd32e71de70a045292a98d6f3e1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoSites.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoSites.h",
+      "bytes": 1673,
+      "sha256": "2d8cce3a870c76edd389ba9ad4d8d4cf79e6a5392276bed87a9cb9c8b057bd92"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoWarmChecks.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\RankInfoWarmChecks.c",
+      "bytes": 2500,
+      "sha256": "f363ff23079771e0c67f69aace55a61ef7a8f8cd6698d9c5ad70939e0bbc8d4c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReadHistoricalRankCounts.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReadHistoricalRankCounts.c",
+      "bytes": 747,
+      "sha256": "8aac7ff8ac742d5124e8fcbbf2d992c71ac92b27d4d8d16b32e7ae82e0fb168e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBinding.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBinding.c",
+      "bytes": 2097,
+      "sha256": "4895ea6fa88e8ce2e1dd7e7fdf8951adcbdcff297ec2298b80e42c96fabfc6d2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBinding.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBinding.h",
+      "bytes": 854,
+      "sha256": "b2fb1eb095371288f6dfca2ead8b255c70ba34faaa5f4ac0f0b242d198b60094"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBook.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBook.c",
+      "bytes": 908,
+      "sha256": "d12b964daadd08f9863dc8a41598ba102fbeab036a8df48c0904b07692602017"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBook.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoBook.h",
+      "bytes": 588,
+      "sha256": "2860c0705498e2a06a73e0bee18c885606122cb7c1802ddc52882f02a2c2b066"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCalls.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCalls.c",
+      "bytes": 3603,
+      "sha256": "ee939f5a3da68765c2246dfb646c02b6cabe1d51a9f38944b84d18461739875c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCalls.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCalls.h",
+      "bytes": 1463,
+      "sha256": "60b6574bdb628ea9ada90bef0cbc9c8f5ca4341d1e67d03d0304a8ffa2ca8975"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoConstructor.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoConstructor.c",
+      "bytes": 4707,
+      "sha256": "cf1e41ac472ea30c251ea3d51585e696e26f10d4e604fa3a27576ce7cf2c59f8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoConstructor.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoConstructor.h",
+      "bytes": 1153,
+      "sha256": "4d460f0be733cdfe692aa399f87d7e4ffce7360b3826cfa11f8132e08c43c028"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCounts.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCounts.c",
+      "bytes": 1151,
+      "sha256": "5af6e11f1f47dfa3b1ba854a9e9fb465fc8179d25c3e162c783e059152575731"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCounts.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoCounts.h",
+      "bytes": 325,
+      "sha256": "e48cd6320b5a125112106204b5c8e9e96a1e89ef4b5efd2f706167ae73cf0cbf"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoDispatch.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoDispatch.c",
+      "bytes": 5285,
+      "sha256": "e564458e6b4e63f3e434031e0842513289ba3ff1eecdc20542174691d8444e39"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoDispatch.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoDispatch.h",
+      "bytes": 1074,
+      "sha256": "a07a1d94901dacacec4fe27b115917d20ac38f3507d250c3f22742aa537cb897"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoGate.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoGate.c",
+      "bytes": 3392,
+      "sha256": "40c21513ebd6ca044eea308e8f9c7692f377629ce3f561973aeb18272bbaf0d5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoGate.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoGate.h",
+      "bytes": 1487,
+      "sha256": "06a912714863fd017f32ac9a902cc01f7f945be3080c506f593fdd8f82f2e18e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoInstall.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoInstall.c",
+      "bytes": 5740,
+      "sha256": "c926377c93b35d15781cf5eb9fc2473f06a2ca07f018223984cd5d2b3ae77881"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoInstall.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoInstall.h",
+      "bytes": 821,
+      "sha256": "fd02f27cf76c044241136d4e45f80a53c4db56282e88bf1c09b3c726aceb97b5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoNative.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoNative.c",
+      "bytes": 5641,
+      "sha256": "4bf43ccc8c30cde2d5447aa0708d8bbc04e5d0389069f887438df24d0e927a1c"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoNative.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoNative.h",
+      "bytes": 1111,
+      "sha256": "3e3cdb031fc07fd4f75b285929194290e915bc67eec8a0bf81221dea14aadd07"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoOwner.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoOwner.c",
+      "bytes": 15595,
+      "sha256": "67037c19705671941e8e087526ea68cbffb636ca545162a1820ebf24665c5466"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoOwner.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoOwner.h",
+      "bytes": 5264,
+      "sha256": "6f3b7582f22443c4bdc71008df65166b426389d3401585c298e5e045e8cdadc2"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoQuery.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoQuery.c",
+      "bytes": 3240,
+      "sha256": "85e7bb9b448988d3f62a4fe8f7252a17d53baff7749579b76dd55ac48a73726a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoQuery.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoQuery.h",
+      "bytes": 1453,
+      "sha256": "2be4e4dbb80414a88ab740c5d4bb70309b82be6f3cf736c2e1de5ffb77985beb"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoRuntime.c",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoRuntime.c",
+      "bytes": 6891,
+      "sha256": "b1052d17c1f06bb8be95a3891745cb16a4289126a657b0e69f41836ca85d2528"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoRuntime.h",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\reputation-rankinfo-cold-start-fix-20261203-a\\source\\ReputationRankInfoRuntime.h",
+      "bytes": 1861,
+      "sha256": "ec731e5bffde2bd67bab78e06f8f5c36a7140d8a5347f8a089435b14a235a5a0"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\CHANGES.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\CHANGES.json",
+      "bytes": 1305,
+      "sha256": "c0a46edeaf357c7cb4b5c6cb26d3f9443c95334680b01167a35a3c3976689180"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\check_viewer.cjs",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\check_viewer.cjs",
+      "bytes": 9020,
+      "sha256": "55bce5e595e193b805532446f0ee0d6ec6afe1b4d55a32f1b68e3a3cc6025e79"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\CHECKS.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\CHECKS.json",
+      "bytes": 10696,
+      "sha256": "1c15a32ebe1b9496d7972580744a3fb5d022e4c3f5675a07c143358c3ece9f1a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\PACKAGE_PREFLIGHT.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\PACKAGE_PREFLIGHT.json",
+      "bytes": 152,
+      "sha256": "7f3aaeacac632353c98c0c03360955339739d689ebf5c7a75407e1cd9e26d2e5"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\RESULT.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\RESULT.json",
+      "bytes": 413,
+      "sha256": "a8e121ba6ff2c4f1823a920205a2b5105f830731b1cdcd88ef3e67000715874b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\update_viewer.py",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-surroundings-20261204-a\\update_viewer.py",
+      "bytes": 10332,
+      "sha256": "f40f7bdf27236932e68d9a02b174d9c5799e18eb89d65016adf3451e26398d0f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\CHANGES.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\CHANGES.json",
+      "bytes": 1809,
+      "sha256": "ae9b5937484f3d30c6e72a4922917d95efbe496813ac5531c4834a2d1dda46f7"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\check_viewer.cjs",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\check_viewer.cjs",
+      "bytes": 14566,
+      "sha256": "f278dc303450d98f00410e33ec55c2de9288dcd22c612d0929b19786ce270044"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\CHECKS.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\CHECKS.json",
+      "bytes": 20660,
+      "sha256": "76df80bc5c5b09ae65ec9c0e40dc8c7983b328412be5168913a2e627061b3687"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\RESULT.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\RESULT.json",
+      "bytes": 475,
+      "sha256": "9fa843bb84cb1aef2742a3214d524ecd62695fe4f0f587807fd2eece77f7bc5d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\update.py",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-bench-gait-20261204-a\\update.py",
+      "bytes": 11410,
+      "sha256": "df4743a41fff05d8c43a9b5cb5c2dea405fb65402fffa11099248de09340137a"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\capture_live.py",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\capture_live.py",
+      "bytes": 2467,
+      "sha256": "03a1b9b237902863ddeb9339c88a311790fd658c8fddac3188759f90009ae7a4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\CHANGES.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\CHANGES.json",
+      "bytes": 1803,
+      "sha256": "9d28fa4d7aed3200b9e244c05a233ae7758cd30faa031e801e83af78795bca19"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\check_viewer.cjs",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\check_viewer.cjs",
+      "bytes": 15907,
+      "sha256": "1d5a6e1620071b3492bfcf18cf88c0b09a7687e181769c0959c9cc79a0e0fd84"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\CHECKS.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\CHECKS.json",
+      "bytes": 37047,
+      "sha256": "023d81188e32c66af51c946aafffe7d60e578a095b78a962378486d2bba24ce9"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\RESULT.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\RESULT.json",
+      "bytes": 365,
+      "sha256": "47880bc91a518a8576d9fe6e07e3aba9c5328348349bd2ba1622d990d7835b11"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\update.py",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\update.py",
+      "bytes": 11363,
+      "sha256": "f0adcb73a30d97f3f9a34498b0bb0112d73c6e4ae7117fe773a09a7d51b61a07"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\commentary_event_inventory.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\commentary_event_inventory.json",
+      "bytes": 166468,
+      "sha256": "2d907369c8a1d53fa5596e79bec87d0b3b94964cac31f2207e0cb5e4f21ab821"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\capture_replay.py",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\capture_replay.py",
+      "bytes": 33883,
+      "sha256": "d283179fc0f53a2134beaa34b62f6bd689ed71460373fbec2a40961e7ed617b1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\live_replay.py",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\live_replay.py",
+      "bytes": 16609,
+      "sha256": "e0168b9bb9187f8cbe88450e7b20c820049ff2e62ff2d030d6f0c19e90d43146"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\match_skeletal.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\match_skeletal.js",
+      "bytes": 27701,
+      "sha256": "52bf75248def8102d2e2f5e311e494353332e688d243f8a34d76782ce5b12029"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\match_webgl.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\match_webgl.js",
+      "bytes": 43209,
+      "sha256": "92ef7c31b3bad44b0f8cb46cf131f855f5b2afe6dfee474aed5e3782f924931b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\replay_3d.html",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\replay_3d.html",
+      "bytes": 40899,
+      "sha256": "92f88df243a4be309e0d61b2365cba9fa2ab084b95e5a37b31ea9db99b4f27ab"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_01.bvh",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_01.bvh",
+      "bytes": 608740,
+      "sha256": "eae9408ca4e979439700a537ab488e95dfef6b9804936af792c6daafd1ad497d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_02.bvh",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_02.bvh",
+      "bytes": 449876,
+      "sha256": "b1ab89efaaaed74bc9a74a73a3f37227dd471a67c0d035eb6f88d95ca226a136"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_03.bvh",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_03.bvh",
+      "bytes": 278249,
+      "sha256": "f958f4a745c3bba254f006ce8fb78448d8ff71a3559ae9638703008fb84a2611"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_05.bvh",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_05.bvh",
+      "bytes": 334720,
+      "sha256": "0bd83cf7231eb631bf07117ba7fd9c9007afdf13ea8ab4ac9ce7e90e8501e15f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_06.bvh",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_06.bvh",
+      "bytes": 435398,
+      "sha256": "338ef1adcf47bfd684b3474006829e2148b1cb31f424f9010e6f418a36caad04"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\11_01.bvh",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\11_01.bvh",
+      "bytes": 453871,
+      "sha256": "edbc755b10237a9eb3b51076665531766db19eb5ad9f570ffd251395ab0572bd"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\SOURCES.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\SOURCES.json",
+      "bytes": 2677,
+      "sha256": "2d3e04b52fa71b99fd3cb19f7eebf833539883f1ea0230f2197b23259815fd79"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\clips.glb",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\clips.glb",
+      "bytes": 2121256,
+      "sha256": "36ca1f4e140dcc0601ba66e817bf85709c8c6dbd5657ab70435bdfe5f58c614b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\LICENSE",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\LICENSE",
+      "bytes": 1080,
+      "sha256": "cceb73eb6ce58f788211076c9b5df78957844709550f18c0b2458d09e02e3545"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\THIRD_PARTY_NOTICES.md",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\THIRD_PARTY_NOTICES.md",
+      "bytes": 5739,
+      "sha256": "62d93fb80610c3fc9dfca0457c3fbc912d4caf6086a7088ba1021ebc59214943"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\tpose_sculpted.glb",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\tpose_sculpted.glb",
+      "bytes": 1320336,
+      "sha256": "e967b2dd2c596f59d839b1ce7a9540853c64535f679bb542ed5fdeeea45a7ce1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\cmu-kicks.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\cmu-kicks.js",
+      "bytes": 9052,
+      "sha256": "76020cc3c107b4b6e42ecda79698c60fc1d6d008c0318e4cd48009875694fdb8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\cmu-shot.json",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\cmu-shot.json",
+      "bytes": 4330,
+      "sha256": "eae46afd1034062e7d8972e0428f11f41a844b82b6cbaceb7a02e33a24ab7a27"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.core.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.core.js",
+      "bytes": 1401321,
+      "sha256": "3cd45beb4da9ce682bb7f5894dafd8a146379aa4b6b5aa3acd9ef5d47fdaaf92"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.module.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.module.js",
+      "bytes": 603380,
+      "sha256": "ce6be0cb5ead0027e1f6094dd82ad43bba0886c03324a3b21fd9a33ac93fc2b4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\loaders\\GLTFLoader.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\loaders\\GLTFLoader.js",
+      "bytes": 114649,
+      "sha256": "caba6c51cfd8c7d5313bd7705a54b76bc0a7199d9822ecc497c5311eaffe8e5e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\utils\\BufferGeometryUtils.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\utils\\BufferGeometryUtils.js",
+      "bytes": 35538,
+      "sha256": "cbcfe1864abedcc0122cb893373918fe14469491717a34ca6efcc38551805765"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\LICENSE",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\viewer_ui.js",
+      "backup": "workspace\\FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\viewer_ui.js",
+      "bytes": 4971,
+      "sha256": "1e57204ea8fa8a20c8455731bdac180726c841a0a4371ce220c3ee065866350a"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\capture_replay.py",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\capture_replay.py",
+      "bytes": 33883,
+      "sha256": "d283179fc0f53a2134beaa34b62f6bd689ed71460373fbec2a40961e7ed617b1"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\live_replay.py",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\live_replay.py",
+      "bytes": 19225,
+      "sha256": "71499fae31f99fc6d1a44d760f85947442e7365815f521c9f7ad9a336b154d88"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\match_skeletal.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\match_skeletal.js",
+      "bytes": 27939,
+      "sha256": "44806dbed3ce70b8a1b0e55df6cce708a67465c5a95aef13902c16a95eeaef51"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\match_webgl.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\match_webgl.js",
+      "bytes": 43209,
+      "sha256": "92ef7c31b3bad44b0f8cb46cf131f855f5b2afe6dfee474aed5e3782f924931b"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\replay_3d.html",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\replay_3d.html",
+      "bytes": 42566,
+      "sha256": "37bd109f3063315ff4b5f19f9c5d3160da4a308813184530bc5e2b8d83ddb9d6"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_01.bvh",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_01.bvh",
+      "bytes": 608740,
+      "sha256": "eae9408ca4e979439700a537ab488e95dfef6b9804936af792c6daafd1ad497d"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_02.bvh",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_02.bvh",
+      "bytes": 449876,
+      "sha256": "b1ab89efaaaed74bc9a74a73a3f37227dd471a67c0d035eb6f88d95ca226a136"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_03.bvh",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_03.bvh",
+      "bytes": 278249,
+      "sha256": "f958f4a745c3bba254f006ce8fb78448d8ff71a3559ae9638703008fb84a2611"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_05.bvh",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_05.bvh",
+      "bytes": 334720,
+      "sha256": "0bd83cf7231eb631bf07117ba7fd9c9007afdf13ea8ab4ac9ce7e90e8501e15f"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_06.bvh",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\10_06.bvh",
+      "bytes": 435398,
+      "sha256": "338ef1adcf47bfd684b3474006829e2148b1cb31f424f9010e6f418a36caad04"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\11_01.bvh",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\11_01.bvh",
+      "bytes": 453871,
+      "sha256": "edbc755b10237a9eb3b51076665531766db19eb5ad9f570ffd251395ab0572bd"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\SOURCES.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\alternatives\\cmu-soccer-kicks\\SOURCES.json",
+      "bytes": 2677,
+      "sha256": "2d3e04b52fa71b99fd3cb19f7eebf833539883f1ea0230f2197b23259815fd79"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\clips.glb",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\clips.glb",
+      "bytes": 2121256,
+      "sha256": "36ca1f4e140dcc0601ba66e817bf85709c8c6dbd5657ab70435bdfe5f58c614b"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\LICENSE",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\LICENSE",
+      "bytes": 1080,
+      "sha256": "cceb73eb6ce58f788211076c9b5df78957844709550f18c0b2458d09e02e3545"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\THIRD_PARTY_NOTICES.md",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\THIRD_PARTY_NOTICES.md",
+      "bytes": 5739,
+      "sha256": "62d93fb80610c3fc9dfca0457c3fbc912d4caf6086a7088ba1021ebc59214943"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\assets\\tpose_sculpted.glb",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\assets\\tpose_sculpted.glb",
+      "bytes": 1320336,
+      "sha256": "e967b2dd2c596f59d839b1ce7a9540853c64535f679bb542ed5fdeeea45a7ce1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\cmu-kicks.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\cmu-kicks.js",
+      "bytes": 9052,
+      "sha256": "76020cc3c107b4b6e42ecda79698c60fc1d6d008c0318e4cd48009875694fdb8"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\cmu-shot.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\cmu-shot.json",
+      "bytes": 4330,
+      "sha256": "eae46afd1034062e7d8972e0428f11f41a844b82b6cbaceb7a02e33a24ab7a27"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.core.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.core.js",
+      "bytes": 1401321,
+      "sha256": "3cd45beb4da9ce682bb7f5894dafd8a146379aa4b6b5aa3acd9ef5d47fdaaf92"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.module.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\three\\build\\three.module.js",
+      "bytes": 603380,
+      "sha256": "ce6be0cb5ead0027e1f6094dd82ad43bba0886c03324a3b21fd9a33ac93fc2b4"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\loaders\\GLTFLoader.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\loaders\\GLTFLoader.js",
+      "bytes": 114649,
+      "sha256": "caba6c51cfd8c7d5313bd7705a54b76bc0a7199d9822ecc497c5311eaffe8e5e"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\utils\\BufferGeometryUtils.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\three\\examples\\jsm\\utils\\BufferGeometryUtils.js",
+      "bytes": 35538,
+      "sha256": "cbcfe1864abedcc0122cb893373918fe14469491717a34ca6efcc38551805765"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\pkm_playback_29\\skeletal-contact-preview\\three\\LICENSE",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\skeletal-contact-preview\\three\\LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\viewer_ui.js",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\viewer_ui.js",
+      "bytes": 6446,
+      "sha256": "911459664fdc1355c615da9ac37de6a365300479dddeef8a0588c922d5bb07de"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\REPORT.md",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\REPORT.md",
+      "bytes": 46957,
+      "sha256": "2d40018caceba53a487681a0091f3333855edf0e9b31aa0f227074bb54ddb829"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\verify_viewer_updates.cjs",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\verify_viewer_updates.cjs",
+      "bytes": 3254,
+      "sha256": "94a715e1e00cec59c86cf9781809a21e49f00536a6676ad765891fcd76d0e849"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\verify_webgl.cjs",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\verify_webgl.cjs",
+      "bytes": 41469,
+      "sha256": "a7a85471f211bcd352110c3c023ec9ec10f924bb2949c1aef1b5559da12063a9"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\replay-live-v2-motion-20261129-141631833.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\replay-live-v2-motion-20261129-141631833.json",
+      "bytes": 17219010,
+      "sha256": "ecf2f90dedddb16028e2e869c2a4429ffe08d886665cc478ec9126c6d1a25ff2"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_LIVE_ROLES_SAMPLE.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_LIVE_ROLES_SAMPLE.json",
+      "bytes": 224633,
+      "sha256": "dd775d9539668cb5dfc29d4da9f5f42b398a729d580c9525e8a0dadf13d76089"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_CONTACTS_REPLAY_V2.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_CONTACTS_REPLAY_V2.json",
+      "bytes": 1692577,
+      "sha256": "fdb24c7ce5c7a5ebe2e32b55c5cff62731bb52f8c257c23c602bd580dbdaecf8"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_KEEPER_1836_533216321.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_KEEPER_1836_533216321.json",
+      "bytes": 336213,
+      "sha256": "c756148e8e13661e6b1f1772ef6c01d1aaddf26f66013c2768f2b89e3e22d9ac"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_KEEPER_1923_533216321.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_KEEPER_1923_533216321.json",
+      "bytes": 350559,
+      "sha256": "be4064c4e883c72a1956a3424463f70e4cc56ff002d53032e0d9f46e3bc4fc9e"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_SHOT_1191_532388973.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_SHOT_1191_532388973.json",
+      "bytes": 291929,
+      "sha256": "085018146e1f8af5e03877ab73d46020e9320e1423a56eb4783b03088650df8a"
+    },
+    {
+      "source": "FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_SHOT_1254_532388973.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\pkm_playback_29\\WEBGL_NATIVE_SHOT_1254_532388973.json",
+      "bytes": 298802,
+      "sha256": "91a4646f85d4ef214cfc605efc193fa4be5e6caf2bfc6fdab79ee51ed1d0d753"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\viewer-sideline-20261204-a\\MatchViewer\\commentary_event_inventory.json",
+      "backup": "workspace\\FmLauncher\\data\\research\\MATCH_ENGINE_3D_20261123\\commentary_event_inventory.json",
+      "bytes": 166468,
+      "sha256": "2d907369c8a1d53fa5596e79bec87d0b3b94964cac31f2207e0cb5e4f21ab821"
+    },
+    {
+      "source": "reference\\OpenFM2007_20261204.REFERENCE.json",
+      "backup": "OpenFM2007_20261204.REFERENCE.json",
+      "bytes": 264,
+      "sha256": "7b6b0ca9f47c9c5c1d475fa0a85860dcfad21937525966b7cba155af175548c1"
+    },
+    {
+      "source": "FM08-Database-Workbench\\runs\\source-backup-20261204-a\\snapshot.py",
+      "backup": "snapshot.py",
+      "bytes": 6089,
+      "sha256": "b60e17248ff3db8e7d9a3b446bc1a01511691cde575500a53815e769b11b2d00"
+    }
+  ],
+  "excluded": [
+    "game executables and original game data",
+    "database releases and saves",
+    "build outputs and private runtime packages",
+    "raw video/screenshots/browser profiles",
+    "third-party OpenFM checkout (URL+commit recorded instead)"
+  ],
+  "acceptedNativeSource": "workspace/FM08-Database-Workbench/runs/reputation-rankinfo-cold-start-fix-20261203-a/source",
+  "viewerTrial": "workspace/FM08-Database-Workbench/runs/viewer-sideline-20261204-a/MatchViewer"
+}

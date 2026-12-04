@@ -21,8 +21,10 @@ internal static class GameLeagueDiagnosticsPatch
     internal static readonly byte[] SaveOriginal = [0x8B, 0x8C, 0x24, 0xEC, 0x02, 0, 0];
 
     internal static byte[] Build(uint address, uint state, LeagueDiagnosticKind kind, byte[] original,
-        uint changes = 0)
+        uint changes = 0, bool observerOnly = false)
     {
+        if (observerOnly && kind is not (LeagueDiagnosticKind.LoadBegin or LeagueDiagnosticKind.LoadReturn))
+            throw new ArgumentOutOfRangeException(nameof(kind));
         var (site, expected) = kind switch
         {
             LeagueDiagnosticKind.AnnualHistory => (AnnualAddress, AnnualOriginal),
@@ -79,11 +81,19 @@ internal static class GameLeagueDiagnosticsPatch
         code.AddRange([0x89, 0x47, 12, 0x0F, 0xB7, 0x05]); U32(0x01B1EE16);
         code.AddRange([0x89, 0x47, 16]);
         // PUSHAD offsets: saved ECX +24, ESI +4, EAX +28; original stack is +36.
-        code.AddRange([0x8B, 0x44, 0x24, kind == LeagueDiagnosticKind.AnnualHistory ? (byte)4
-            : kind == LeagueDiagnosticKind.SaveCompleted ? (byte)0 : (byte)24,
-            0x89, 0x47, 20]);
+        // Successful LoadReturn still has its original receiver in ESI:
+        //465230 saves ECX there and466980 restores the caller's ESI AFTER
+        // our466978 site. The two intervening ESI writes only reach AL=0
+        // failure returns. ESP+C4C holds the prior SEH chain, NOT this.
+        // A failed return remains rejected by LoadedCareer's Result==1 gate.
+        code.AddRange([0x8B, 0x44, 0x24,
+            kind is LeagueDiagnosticKind.AnnualHistory or LeagueDiagnosticKind.LoadReturn ? (byte)4
+            : kind == LeagueDiagnosticKind.SaveCompleted ? (byte)0 : (byte)24]);
+        code.AddRange([0x89, 0x47, 20]);
         if (kind == LeagueDiagnosticKind.LoadBegin)
-            code.AddRange([0x0F, 0xB6, 0x44, 0x24, 44, 0x89, 0x47, 24]);
+            // An observer is CALLED from the shared entry, adding a return
+            // address. It sees original stack+8 at saved frame+48, not+44.
+            code.AddRange([0x0F, 0xB6, 0x44, 0x24, observerOnly ? (byte)48 : (byte)44, 0x89, 0x47, 24]);
         else if (kind == LeagueDiagnosticKind.SaveCompleted)
         {
             code.Add(0xA1); U32(0x1911160);
@@ -115,7 +125,13 @@ internal static class GameLeagueDiagnosticsPatch
         code.AddRange([0x31, 0xC0, 0xA3]); U32(state);
         code.AddRange([0x61, 0x9D]);
         labels["original"] = code.Count;
-        if (kind == LeagueDiagnosticKind.AnnualHistory)
+        if (observerOnly)
+        {
+            // The shared UEFA entry replays the original instructions once.
+            // A diagnostic observer preserves registers/flags and returns.
+            code.Add(0xC3);
+        }
+        else if (kind == LeagueDiagnosticKind.AnnualHistory)
         {
             code.AddRange([0x8B, 0xCE, 0xE8]);
             U32(unchecked(0x00E23440 - (address + (uint)code.Count + 4)));
@@ -126,8 +142,11 @@ internal static class GameLeagueDiagnosticsPatch
             }
         }
         else code.AddRange(original);
-        code.Add(0xE9);
-        U32(unchecked(site + (uint)original.Length - (address + (uint)code.Count + 4)));
+        if (!observerOnly)
+        {
+            code.Add(0xE9);
+            U32(unchecked(site + (uint)original.Length - (address + (uint)code.Count + 4)));
+        }
         labels["full"] = code.Count;
         Absolute(0x05, state + 8);
         code.Add(0xE9); var unlock = code.Count; U32(0);

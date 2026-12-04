@@ -1,5 +1,9 @@
 # Competitions, country selection and season transitions
 
+## Only-superleague suppression: explicit fallback traps,30November2026
+
+STATIC frozen R5/EXE157f only: generic XML dispatcher D642A0 invokes specialized `_create_comp`,then falls back to D805B0 when absent or returning null. Group dispatcher D68CB0 invokes native `_setup_comps` when XML creation is empty/false. Neither null factory nor empty XML is a disable mechanism. DA12F0 global/continent groups precede domestic-country enumeration;selecting only a host country is not evidence that other world competitions stop. D69200/ D69A90/ D69770 separately construct and initialize/load optional continental seeding,while D64280 handles registration. Preserve group/transfer/discipline bookkeeping and cover both factory fallbacks,seeding,registration,reset/load and eventual callups. No such hook is installed;raw ABI and actual empty-group lifecycle safety remain to prove. Evidence FM08-Database-Workbench/runs/SUPERLEAGUE_GROUP_SUPPRESSION_GATES_20261130.json pins12source functions and79selected registration KEY bindings (not79active groups). No source export,game or database changes.
+
 ## Data does not define every rule
 
 Assigning clubs to an existing COMP is a data change. Increasing a top division's size, adding a national rules module or replacing a stage factory can require different code. The database description XML is not an executable competition host.

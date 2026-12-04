@@ -1,0 +1,12 @@
+{
+  "status": "CHECKS_PASS_LIVE_R3_OPEN_VISUAL_ACCEPTANCE_PENDING",
+  "fmPid": 9548,
+  "viewerPid": 5928,
+  "browserWindow": 1903200,
+  "capture": "live-baseline/RESULT.json",
+  "checks": "CHECKS.json",
+  "assistants": "flag attached to right hand",
+  "warmupsAndMedical": "presentation only",
+  "nativeChanges": false,
+  "launcherButtonStillOld": true
+}

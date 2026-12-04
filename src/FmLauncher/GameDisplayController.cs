@@ -10,6 +10,7 @@ internal sealed class GameDisplayController(uint state, DisplayLaunchSettings se
 {
     private readonly Stopwatch pending = Stopwatch.StartNew();
     internal bool Ready { get; private set; }
+    internal DisplayMode Mode => settings.Mode;
     internal bool HasInitialized { get; private set; }
     internal IntPtr Window { get; private set; }
     internal Resolution? RenderResolution { get; private set; }

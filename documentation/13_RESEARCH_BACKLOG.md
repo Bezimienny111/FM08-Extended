@@ -1,3 +1,32 @@
+## 27 November 2026: internal CLASSIC-to-EXT converter — future scope
+
+USER-APPROVED FUTURE TASK, not current implementation. Build an internal preparation command for the project team; no public converter, installer or end-user UI is requested. Input is a supported FM08 8.0.2 CLASSIC database; output is a separate new EXT copy compatible with the chosen version of our modern UEFA module. Never rewrite, move or delete the input. Existing saves are outside scope; converted data is for NEW careers.
+
+Reuse the existing typed COMP/language/round-name writers, required-club retention, initial-participation builders and strict launcher catalogue checks. Bundle them into one versioned reproducible pipeline with source pins, semantic readback, a change report and collision/conflict refusal. Check supported format/table layouts and every UID relationship. Competition/round-name identifiers, initial participant inputs and retention data must agree with the runtime module. Do not overlay modern squads/people, finances or unrelated domestic competitions on a supplied CLASSIC source. The initial field policy and club identity conflicts must be explicit, never silently substituted. SI re-save and native new-career/season acceptance remain separate from conversion readback; do not promise editor-free operation yet.
+
+This proposed future derivation from CLASSIC supersedes no existing paired-source pipeline today. Until the converter is implemented and accepted, common changes still use one reviewed list applied to separate NEW copies of each OWN CLASSIC/EXT source. Never treat an EXT database as a CLASSIC source. No conversion or broad universal-format support is authorized for immediate execution. User explicitly chose to return to the current implementation first.
+
+Current next work is the full sponsorship proposal decision:308 club rows/306 financial families;3 approved club amounts already piloted, other305club rows/303families REVIEW ONLY. Existing proposal file: data/research/CLUB_SPONSOR_PREPARATION_20261126/full-club-proposals-v1/PROPOZYCJE_KLUBY_PL.csv. Nominal amount approval must not silently approve new agreement dates, replace unrelated income or add opening cash. Completed three-club pilot/save-load checks are reused. Additional-income investigation, including Juventus89,524GBP, remains deferred by user. No new engine finding, conversion, import, native process operation or runtime test is claimed by this backlog update.
+
+# Current UEFA follow-up - user session close18 November2026
+
+Current authority: `17_UEFA_NATIVE_INTEGRATION_20261118.md` and
+`../data/research/UEFA_MODERN_PORT_20261117/NEXT_SESSION_TASKS_20261118.json`.
+First-season3cup execution and fresh-process save/loadPASS; later sections below are historical and do not override this checkpoint.
+
+0. Priority: user-confirmed repeated frozen entrants next year; implement dynamic annual allocation and reset.
+1. Rename cups in database and PL/ENUI, retaining identities.
+2. Hide inactiveIntertoto where possible without breaking its historical/inert object.
+3. Green directR16(1-8), yellowplayoff(9-24) table bands.
+4. Include cup winners/titleholders and vacancy redistribution in European allocation.
+5. Update domestic rules/messages and coefficient quota panel for Conference and correct counts.
+6. Propose realistic contemporary prize amounts.
+7. Propose realistic contemporary TVincome.
+
+Full classic prizes ANDTV are required in the first actual package; currentdiagnosticmoney remains0 and isolatedfinancecore is not integrated. CLfinal7m/4m andPO0 approved; modern amounts not approved numerically. User ended work for today; preserve checkpoints and pause the active continuous goal.
+
+---
+
 # Open research and agreed next work
 
 This is a list of remaining evidence/implementation work, not authorization to start every feature. User corrections override historical proposals.

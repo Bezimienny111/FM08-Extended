@@ -1,0 +1,162 @@
+LIBRARY Fm08UefaDraw
+EXPORTS
+    fm08_uefa_runtime_select_initial_season
+    fm08_uefa_qualifier_side_merge
+    fm08_uefa_qualifier_metadata_valid
+    fm08_uefa_qualifier_field_sides
+    fm08_uefa_qualifier_draw
+    fm08_uefa_game_rng_binding_valid
+    fm08_uefa_game_rng
+    fm08_uefa_qualifying_init
+    fm08_uefa_qualifying_init_forecast
+    fm08_uefa_qualifying_forecast_field
+    fm08_uefa_qualifying_pair_uids
+    fm08_uefa_qualifying_resolve_token
+    fm08_uefa_qualifying_revision
+    fm08_uefa_qualifying_exceptions
+    fm08_uefa_qualifying_failed_node
+    fm08_uefa_qualifying_fail_attempt
+    fm08_uefa_qualifying_draw_marked
+    fm08_uefa_qualifying_validate
+    fm08_uefa_qualifying_node_info
+    fm08_uefa_qualifying_field
+    fm08_uefa_qualifying_draw
+    fm08_uefa_qualifying_complete
+    fm08_uefa_runtime_prepare_qualifying
+    fm08_uefa_runtime_prepare_seeded_qualifying
+    fm08_uefa_runtime_prepare_restore_seeded
+    fm08_uefa_runtime_read_qualifying
+    fm08_uefa_runtime_draw_qualifying
+    fm08_uefa_runtime_acknowledge_qualifying
+    fm08_uefa_draw_abi_version
+    fm08_uefa_draw_minimal
+    fm08_uefa_draw_input_valid
+    fm08_uefa_runtime_activate_phases
+    fm08_uefa_draw
+    fm08_uefa_verify
+    fm08_uefa_bracket_build
+    fm08_uefa_bracket_round
+    fm08_uefa_upgrade_group
+    fm08_uefa_select_entrants
+    fm08_uefa_select_knockout
+    fm08_uefa_select_qualifier
+    fm08_uefa_runtime_configure
+    fm08_uefa_runtime_setup
+    fm08_uefa_runtime_collect=@fm08_uefa_runtime_collect@16
+    @fm08_uefa_runtime_collect@16
+    fm08_uefa_runtime_read_status
+    fm08_uefa_runtime_read_allocation
+    fm08_uefa_runtime_table
+    fm08_uefa_runtime_winners
+    fm08_uefa_runtime_read_knockout
+    fm08_uefa_read_league_order
+    fm08_uefa_read_domestic_table
+    fm08_uefa_read_cup_winners
+    fm08_uefa_read_qualifier_winners
+    fm08_uefa_rank_table
+    fm08_uefa_read_league_statistics
+    fm08_uefa_apply_league_order
+    fm08_uefa_runtime_complete=@fm08_uefa_runtime_complete@12
+    @fm08_uefa_runtime_complete@12
+    fm08_uefa_read_match_cards
+    fm08_uefa_runtime_result=@fm08_uefa_runtime_result@12
+    @fm08_uefa_runtime_result@12
+    fm08_uefa_runtime_result_from_caller
+    fm08_uefa_runtime_read_cards
+    fm08_uefa_runtime_discipline
+    fm08_uefa_runtime_export
+    fm08_uefa_runtime_export_full
+    fm08_uefa_runtime_full_snapshot_size
+    fm08_uefa_runtime_prepare_restore_full
+    fm08_uefa_runtime_begin_world
+    fm08_uefa_runtime_restore
+    fm08_uefa_runtime_snapshot_size
+    fm08_uefa_private_install
+    fm08_uefa_private_install_status
+    fm08_uefa_private_seed_initialization_state
+    fm08_uefa_runtime_single_table_match
+    fm08_uefa_private_match_guard
+    fm08_uefa_private_stage_guard
+    fm08_uefa_private_capture
+    fm08_uefa_private_transport DATA
+    fm08_uefa_private_transport_address
+    fm08_uefa_runtime_prepare_restore
+    fm08_uefa_runtime_finish_load
+    fm08_uefa_runtime_ready
+    fm08_uefa_runtime_stage_ready
+    fm08_uefa_runtime_qualifying_round_size
+    fm08_uefa_runtime_activate_seeded_phases
+    fm08_uefa_private_load_begin
+    fm08_uefa_private_load_open
+    fm08_uefa_private_load_end
+    fm08_uefa_private_load_control DATA
+    fm08_uefa_annual_boundary_control DATA
+    fm08_uefa_coefficient_owner_control DATA
+    fm08_uefa_runtime_enable_initial_qualifying
+    fm08_uefa_runtime_prepare_initial_qualifying
+    fm08_uefa_runtime_prepare_restore_initial
+    fm08_uefa_runtime_bind_initial_cups
+    fm08_uefa_world_validate
+    fm08_uefa_world_wrap
+    fm08_uefa_private_world_mode
+    fm08_uefa_private_world_bootstrap_before_setup
+    fm08_uefa_private_world_bootstrap_after_setup
+    fm08_uefa_private_financial_world_owner
+    fm08_uefa_private_world_capture_now
+    fm08_uefa_private_world_export_full
+    fm08_uefa_private_world_capture_full
+    fm08_uefa_private_world_ack_qualifying
+    fm08_uefa_private_world_begin_load
+    fm08_uefa_private_world_retain_full
+    fm08_uefa_private_world_load_ready
+    fm08_uefa_private_world_prepare_raw
+    fm08_uefa_private_world_finish_raw
+    fm08_uefa_financial_world_restore
+    fm08_uefa_financial_world_retry_finish_load
+    fm08_uefa_financial_world_export
+    fm08_uefa_financial_world_can_advance
+    fm08_uefa_coefficient_init_selected
+    fm08_uefa_coefficient_binding_valid
+    fm08_uefa_read_match_score
+    fm08_uefa_private_world_options DATA
+    fm08_uefa_private_world_capture DATA
+    fm08_uefa_private_world_load_control DATA
+    fm08_uefa_private_modern_capture DATA
+    fm08_uefa_private_modern_load_control DATA
+    fm08_uefa_private_money DATA
+    fm08_uefa_private_modern_policy DATA
+    fm08_uefa_modern_load_begin_with_api
+    fm08_uefa_modern_load_open_with_api
+    fm08_uefa_modern_load_end_with_api
+    fm08_uefa_private_modern_load_bind
+    fm08_uefa_private_modern_log_message
+    fm08_uefa_private_modern_load_stage_scope
+    fm08_uefa_private_coefficient_load_service
+    fm08_uefa_private_qualifier_xml_numbers
+    fm08_uefa_private_phase_xml_year
+    fm08_uefa_private_qualifier_stage_fallback
+    fm08_uefa_private_stage_fallback_guard
+    fm08_uefa_private_load_stage_scope
+    fm08_uefa_runtime_loaded_state_equal
+    fm08_uefa_register_entrant_stats
+    fm08_uefa_completed_dependency
+    fm08_uefa_private_stage_complete_with_api
+    fm08_uefa_private_seed_unloaded_scope
+    fm08_uefa_private_seed_fairplay_scope
+    fm08_uefa_private_retention_dispatch
+    fm08_uefa_private_retain_dispatch
+    fm08_uefa_private_xml_award_dispatch
+    fm08_uefa_private_seed_config
+    fm08_uefa_summary_publication DATA
+    fm08_uefa_club_info_events DATA
+    fm08_uefa_runtime_read_club_info
+    fm08_uefa_runtime_initial_source_pending
+    fm08_uefa_summary_transport_events DATA
+    fm08_uefa_domestic_rules_events DATA
+    fm08_uefa_menu_events DATA
+    fm08_uefa_history_events DATA
+    fm08_uefa_runtime_read_final_pair
+
+    fm08_uefa_supercup_initial_seed DATA
+    fm08_uefa_supercup_events DATA
+    fm08_uefa_supercup_native_sync
